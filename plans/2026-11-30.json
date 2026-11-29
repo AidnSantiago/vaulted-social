@@ -51,8 +51,8 @@
      "calc": "pm(300000,7.28)=2052.64 (footnote)"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b0cb8d43e3c740122f8fb8f"
   },
   {
    "channel": "li",
@@ -104,8 +104,8 @@
      "calc": "definition from source: 90 days or more past due"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b0cb8ff7409e3e862c202c0"
   },
   {
    "channel": "fb",
@@ -134,8 +134,8 @@
      "calc": "graphic footnote reference taken from the backlog quote, no arithmetic"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b0cb8ec29c771e720ea9b25"
   },
   {
    "channel": "fb",
@@ -185,8 +185,8 @@
      "calc": "illustrative rehab budget chosen by us (assignment)"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b0cb8ed29c771e720ea9b66"
   },
   {
    "channel": "fb",
@@ -230,8 +230,8 @@
      "calc": "105000-50000 = 55000"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b0cb8edf3fb62025679ecc7"
   },
   {
    "channel": "li",
@@ -260,8 +260,8 @@
      "calc": "illustrative suggested sequence chosen by author; len(['Money to Lend','Portfolio Health','new deal'])=3; no data"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b0cb9007409e3e862c20497"
   },
   {
    "channel": "fb",
@@ -323,8 +323,8 @@
     }
    ],
    "derived": [],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b0cb8eeccd88670283ee088"
   },
   {
    "channel": "fb",
@@ -392,8 +392,8 @@
      "calc": "illustrative count (assignment)"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b0cb8eeccd88670283ee0bb"
   },
   {
    "channel": "fb",
@@ -469,8 +469,8 @@
      "calc": "160000/230000 = 0.69565 -> 69.6"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b0cb8ef29c771e720ea9ca7"
   },
   {
    "channel": "fb",
@@ -502,15 +502,15 @@
      "calc": "len(['States','Loan types','Amount range','Max LTV or LTC','Minimum experience']) = 5 (count of items in the source quote; not printed as a number)"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b0cb8f0f3fb62025679ed70"
   },
   {
    "channel": "li",
    "slot_local": "2026-12-02T17:09:00-05:00",
    "topic": "vaulted-file-retention-lender-view",
    "kind": "product",
-   "text": "A borrower uploads a document on the first day of a loan. Will it still be there when the loan ends?\n\nIn Vaulted, documents uploaded for a request are deleted one year after upload. A daily scheduled job runs the deletion. Closing an account deletes all of them.\n\nSo the retention clock starts at upload, not at closing. A loan that runs longer than one year can outlast its own paperwork. \n\nLenders may want to check their own record keeping requirements.",
+   "text": "A borrower uploads a document on the first day of a loan. Will it still be there when the loan ends?\n\nIn Vaulted, documents uploaded for a request are deleted one year after upload. A daily scheduled job runs the deletion. Closing an account deletes all of them.\n\nSo the retention clock starts at upload, not at closing. A loan that runs longer than one year can outlast its own paperwork.\n\nLenders may want to check their own record keeping requirements.",
    "alt": "Graphic titled Will the file outlast the loan. A schematic, not to scale, compares a loan term bar with a shorter bar showing an uploaded file kept for one year and then deleted. Cards note the clock starts at upload and that closing an account deletes all uploaded files.",
    "image": "images/2026-12-02/1709-li-vaulted-file-retention-lender-view.png",
    "sources": [
@@ -532,8 +532,8 @@
      "calc": "illustrative schematic, not to scale; no numeric value used"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b0cb901ccd88670283eefd5"
   },
   {
    "channel": "fb",
@@ -572,8 +572,8 @@
      "calc": "illustrative: a file of 12 documents, chosen by us; 12 chips in a 4x3 grid on the graphic"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b0cb8f0fdca5b489413f2d6"
   },
   {
    "channel": "fb",
@@ -733,8 +733,8 @@
      "calc": "75000-22000 = 53000"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b0cb90229c771e720eaab38"
   },
   {
    "channel": "fb",
@@ -940,8 +940,8 @@
      "calc": "taken verbatim from the backlog phrase 'Deals in the last 3 years'; no computation"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b0cb903ccd88670283ef08a"
   },
   {
    "channel": "fb",
