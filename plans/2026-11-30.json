@@ -637,8 +637,8 @@
      "calc": "245000-210700 = 34300"
     }
    ],
-   "status": "held",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b0ed02def034cb13bea3875"
   },
   {
    "channel": "fb",
@@ -677,8 +677,8 @@
      "calc": "step numbers on the graphic show reading order only; no calculation"
     }
    ],
-   "status": "held",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b0ed02def034cb13bea38c1"
   },
   {
    "channel": "li",
@@ -804,8 +804,8 @@
      "calc": "days in an illustrative policy year"
     }
    ],
-   "status": "held",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b0ed02ea7818ac7b2d9256b"
   },
   {
    "channel": "fb",
