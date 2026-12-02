@@ -856,8 +856,8 @@
      "calc": "480/12 = 40"
     }
    ],
-   "status": "held",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b1021de29901c9f7bf640cb"
   },
   {
    "channel": "fb",
@@ -900,8 +900,8 @@
      "calc": "illustrative input chosen by author"
     }
    ],
-   "status": "held",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b1021dff4880db4f6211f9f"
   },
   {
    "channel": "li",
