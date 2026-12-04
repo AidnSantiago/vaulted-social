@@ -1189,8 +1189,8 @@
      "calc": "100 - 89.79 = 10.21"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b12c55760279ccfc2a3f6cb"
   },
   {
    "channel": "fb",
@@ -1233,8 +1233,8 @@
      "calc": "270000*0.08/12 = 1800.0 monthly interest, illustrative"
     }
    ],
-   "status": "held",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b12c4cab8335b08b405f4bb"
   },
   {
    "channel": "fb",
@@ -1282,8 +1282,8 @@
      "calc": "42500-37000 = 5500"
     }
    ],
-   "status": "held",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b12c4cab8335b08b405f4f2"
   }
  ]
 }

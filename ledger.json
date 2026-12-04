@@ -4149,6 +4149,27 @@
     "NCUA (National Credit Union Administration) https://publishedguides.ncua.gov/examiner/Content/ExaminersGuide/Loans/Commercial&MBL/CandD_Loans.htm (2016-11-25)",
     "Scotsman Guide https://www.scotsmanguide.com/Commercial/Articles/2015/02/Construction-Lending-101 (2023-02-08)"
    ]
+  },
+  {
+   "key": "census-construction-spending-oct-2026",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-06",
+   "title": "Census construction spending Oct 2026: monthly gain vs year-over-year",
+   "figures": [
+    "$864.9 billion",
+    "3.1 percent",
+    "6.2 percent",
+    "9.5 percent",
+    "10.3 percent",
+    "100/82/89.8"
+   ],
+   "sources": [
+    "https://www.census.gov/construction/c30/current/index.html",
+    "https://eyeonhousing.org/2026/12/private-residential-construction-increases-as-remodeling-rebounds/",
+    "https://themortgagereports.com/138018/construction-spending-renovations-october-2026"
+   ]
   }
  ]
 }
