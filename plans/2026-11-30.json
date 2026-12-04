@@ -1,1241 +1,1289 @@
 {
-  "week_start": "2026-11-30",
-  "posts": [
+ "week_start": "2026-11-30",
+ "posts": [
+  {
+   "channel": "fb",
+   "slot_local": "2026-11-30T08:42:00-05:00",
+   "topic": "pmms-nov25-2026",
+   "kind": "data",
+   "text": "Freddie Mac says the 30-year fixed rate averaged 7.21 percent as of November 25, 2026, down from 7.28 percent last week. A year ago it was 6.23 percent.\n\nIf a bridge borrower plans to exit through a refinance, the new payment affects whether the refinance works.\n\nIllustration, $300,000 loan, 30 years: about $1,843 a month at 6.23 percent and about $2,038 at 7.21 percent. That is roughly $195 more each month than a year ago. The drop from last week is only about $14.\n\nLenders can re-run the exit payment at a current rate. Rates vary by lender.\n\nvaultedonline.com",
+   "alt": "Freddie Mac 30-year fixed rate as of November 25, 2026: 7.21 percent, down from 7.28 percent last week and up from 6.23 percent a year ago. Bars show payment on an illustrative $300,000 loan: $1,843 a month at 6.23 percent, $2,038 at 7.21 percent, $195 more.",
+   "image": "images/2026-11-30/0842-fb-pmms-nov25-2026.png",
+   "sources": [
     {
-      "channel": "fb",
-      "slot_local": "2026-11-30T08:42:00-05:00",
-      "topic": "pmms-nov25-2026",
-      "kind": "data",
-      "text": "Freddie Mac says the 30-year fixed rate averaged 7.21 percent as of November 25, 2026, down from 7.28 percent last week. A year ago it was 6.23 percent.\n\nIf a bridge borrower plans to exit through a refinance, the new payment affects whether the refinance works.\n\nIllustration, $300,000 loan, 30 years: about $1,843 a month at 6.23 percent and about $2,038 at 7.21 percent. That is roughly $195 more each month than a year ago. The drop from last week is only about $14.\n\nLenders can re-run the exit payment at a current rate. Rates vary by lender.\n\nvaultedonline.com",
-      "alt": "Freddie Mac 30-year fixed rate as of November 25, 2026: 7.21 percent, down from 7.28 percent last week and up from 6.23 percent a year ago. Bars show payment on an illustrative $300,000 loan: $1,843 a month at 6.23 percent, $2,038 at 7.21 percent, $195 more.",
-      "image": "images/2026-11-30/0842-fb-pmms-nov25-2026.png",
-      "sources": [
-        {
-          "title": "Mortgage Rates (PMMS)",
-          "publisher": "Freddie Mac",
-          "url": "https://www.freddiemac.com/pmms",
-          "date": "2026-11-29 (accessed; page undated)",
-          "quote": "The 30-year fixed-rate mortgage averaged 7.21% as of November 25, 2026, down from last week when it averaged 7.28%."
-        },
-        {
-          "title": "Mortgage Rates (PMMS)",
-          "publisher": "Freddie Mac",
-          "url": "https://www.freddiemac.com/pmms",
-          "date": "2026-11-29 (accessed; page undated)",
-          "quote": "A year ago at this time, the 30-year FRM averaged 6.23%."
-        }
-      ],
-      "derived": [
-        {
-          "figure": "$300,000, 30 years",
-          "calc": "illustrative loan, 360 months"
-        },
-        {
-          "figure": "$1,843",
-          "calc": "pm(300000,6.23)=1843.25"
-        },
-        {
-          "figure": "$2,038",
-          "calc": "pm(300000,7.21)=2038.40"
-        },
-        {
-          "figure": "$195",
-          "calc": "2038.40-1843.25=195.14"
-        },
-        {
-          "figure": "$14",
-          "calc": "pm(300000,7.28)-pm(300000,7.21)=2052.64-2038.40=14.24"
-        },
-        {
-          "figure": "$2,053",
-          "calc": "pm(300000,7.28)=2052.64 (footnote)"
-        }
-      ],
-      "status": "queued",
-      "buffer_id": "6b0cb8d43e3c740122f8fb8f"
+     "title": "Mortgage Rates (PMMS)",
+     "publisher": "Freddie Mac",
+     "url": "https://www.freddiemac.com/pmms",
+     "date": "2026-11-29 (accessed; page undated)",
+     "quote": "The 30-year fixed-rate mortgage averaged 7.21% as of November 25, 2026, down from last week when it averaged 7.28%."
     },
     {
-      "channel": "li",
-      "slot_local": "2026-11-30T11:34:00-05:00",
-      "topic": "mba-delinquency-survey-q3-2026",
-      "kind": "data",
-      "text": "Mortgage delinquencies rose in the third quarter of 2026. The Mortgage Bankers Association reports 4.42 percent of one-to-four-unit residential loans were at least one payment past due, up 43 basis points from a year earlier.\n\nConventional loans were at 2.73 percent, VA at 5.00 percent and FHA at 11.74 percent. Loans 90 days or more late or in foreclosure rose for a fifth straight quarter, to 2.12 percent.\n\nThis is a national survey, not any single portfolio. Lenders can use it as context and compare it with their own late payment buckets.",
-      "alt": "Bar chart of Q3 2026 mortgage delinquency rates by loan type versus a year earlier: conventional 2.73 percent (2.62 a year ago), VA 5.00 (4.50), FHA 11.74 (10.78). Cards: 4.42 percent all loans past due, 2.12 percent 90 days or more late or in foreclosure, 0.71 percent in foreclosure.",
-      "image": "images/2026-11-30/1134-li-mba-delinquency-survey-q3-2026.png",
-      "sources": [
-        {
-          "title": "Mortgage delinquencies rise to 4.42% in Q3 2026",
-          "publisher": "HousingWire",
-          "url": "https://www.housingwire.com/articles/mortgage-delinquencies-q3-2026/",
-          "date": "2026-11-19",
-          "quote": "The conventional mortgage delinquency rate increased by 1 basis point from the second quarter to 2.73%... while the FHA rate declined 5 bps to 11.74%. The VA delinquency rate rose 11 bps to 5%. The percentage of loans already in foreclosure reached 0.71%, up 4 bps quarterly and 21 bps year over year."
-        },
-        {
-          "title": "Mortgage Delinquencies Increase in the Third Quarter of 2026",
-          "publisher": "Safeguard Properties (MBA release dated 2026-11-19)",
-          "url": "https://safeguardproperties.com/mortgage-delinquencies-increase-in-the-third-quarter-of-2026/",
-          "date": "2026-11-19",
-          "quote": "increased to a seasonally adjusted rate of 4.42 percent of all loans outstanding. The delinquency rate was up 5 basis points from the second quarter of 2026 and up 43 basis points from one year ago. The percentage of loans that are 90 days or more past due or in the process of foreclosure, was 2.12 percent. It increased 6 basis points from last quarter and increased 51 basis points from last year. Loans 90 days or more late or in foreclosure increased for the fifth consecutive quarter. increased 96 basis points for FHA loans, and increased 50 basis points for VA loans."
-        }
-      ],
-      "derived": [
-        {
-          "figure": "2.62 percent",
-          "calc": "round(2.73-0.11,2)=2.62 (conventional Q3 2025, from reported +11 bps)"
-        },
-        {
-          "figure": "4.50 percent",
-          "calc": "round(5.00-0.50,2)=4.5 (VA Q3 2025)"
-        },
-        {
-          "figure": "10.78 percent",
-          "calc": "round(11.74-0.96,2)=10.78 (FHA Q3 2025)"
-        },
-        {
-          "figure": "3.99 percent",
-          "calc": "round(4.42-0.43,2)=3.99 (headline Q3 2025)"
-        },
-        {
-          "figure": "11 basis points",
-          "calc": "reported conventional year-over-year change (HousingWire): up 11 bps"
-        },
-        {
-          "figure": "90 days",
-          "calc": "definition from source: 90 days or more past due"
-        }
-      ],
-      "status": "queued",
-      "buffer_id": "6b0cb8ff7409e3e862c202c0"
-    },
-    {
-      "channel": "fb",
-      "slot_local": "2026-11-30T12:47:00-05:00",
-      "topic": "vaulted-sidebar-navigation",
-      "kind": "product",
-      "text": "Where is that loan again? As a lender's book grows, finding the right page can become its own task.\n\nA quick test: write down the three places you open most, such as one loan, the whole portfolio, and a tool. Then count the clicks to reach each. A page that feels slow to reach may get checked less often.\n\nVaulted has left sidebar navigation, so navigation sits in a sidebar along the left edge of the screen.\n\nWhat a lender checks daily varies by lender.\n\nvaultedonline.com",
-      "alt": "Schematic of a screen with a highlighted left sidebar column beside content blocks, labeled left sidebar navigation, next to three steps: 1 list the three pages you open most, 2 count the clicks to reach each, 3 note which is slowest to reach.",
-      "image": "images/2026-11-30/1247-fb-vaulted-sidebar-navigation.png",
-      "sources": [
-        {
-          "title": "Vaulted product backlog, Shipped: Left sidebar navigation",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "Left sidebar navigation (PR #58, Nov 7, deployed `92bbd66`)."
-        }
-      ],
-      "derived": [
-        {
-          "figure": "three pages, 1/2/3 steps",
-          "calc": "illustrative inputs chosen by author; no arithmetic"
-        },
-        {
-          "figure": "PR 58, Nov 7 2026",
-          "calc": "graphic footnote reference taken from the backlog quote, no arithmetic"
-        }
-      ],
-      "status": "queued",
-      "buffer_id": "6b0cb8ec29c771e720ea9b25"
-    },
-    {
-      "channel": "fb",
-      "slot_local": "2026-11-30T17:27:00-05:00",
-      "topic": "vaulted-open-permit-condition",
-      "kind": "product+education",
-      "text": "A $140,000 purchase with a $60,000 rehab is set to close. Then a permit shows up that was never finalized.\n\nAn open permit was issued but never closed out with a final inspection. One mortgage guide says the lender may require the issue to be corrected before closing.\n\nA permit check can sit on the closing checklist with a named owner. In Vaulted, each loan has a checklist with an owner for each item. Moving a stage past an open blocking condition is stopped with a list of what is open, and the lender can choose \"Move anyway\".\n\nvaultedonline.com",
-      "alt": "Two cards. Left: an open permit, issued, final inspection a contractor may not request, permit stays open. Right: an illustrative closing checklist with an owner per item, including a permit status check. Panel: a blocking stop with Move anyway. Example: $140,000 purchase, $60,000 rehab.",
-      "image": "images/2026-11-30/1727-fb-vaulted-open-permit-condition.png",
-      "sources": [
-        {
-          "title": "Open permits: What South Florida real estate agents need to know before closing",
-          "publisher": "South Florida Agent Magazine",
-          "url": "https://southfloridaagentmagazine.com/2026/08/10/open-permits-what-south-florida-real-estate-agents-need-to-know-before-closing/",
-          "date": "2026-08-10",
-          "quote": "An open permit was issued but never closed out with a final inspection."
-        },
-        {
-          "title": "Open Permit Blocking a Florida Mortgage?",
-          "publisher": "Lendworth",
-          "url": "https://www.lendworth.com/blog/lendworth-usa-2/open-permit-or-unpermitted-addition-found-before-your-florida-mortgage-closing-how-to-save-the-deal-1428",
-          "date": "2026-09-01",
-          "quote": "the lender may require the issue to be corrected before closing"
-        },
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "A per-loan checklist with an owner for each item. A template can be saved for all loans."
-        },
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "Moving a loan's stage past an open blocking condition is stopped with a list of what's open, and the lender can choose \"Move anyway\"."
-        }
-      ],
-      "derived": [
-        {
-          "figure": "$140,000",
-          "calc": "illustrative purchase price chosen by us (assignment)"
-        },
-        {
-          "figure": "$60,000",
-          "calc": "illustrative rehab budget chosen by us (assignment)"
-        }
-      ],
-      "status": "queued",
-      "buffer_id": "6b0cb8ed29c771e720ea9b66"
-    },
-    {
-      "channel": "fb",
-      "slot_local": "2026-12-01T09:15:00-05:00",
-      "topic": "lien-position-explained-basics",
-      "kind": "evergreen",
-      "text": "A house sells at foreclosure for $300,000. Three liens sit on it: a $190,000 first, a $60,000 second and a $105,000 third. Who gets paid?\n\nPriority sets the order. Nolo says a first lien \"gets first crack at the sale proceeds,\" and any excess goes to the second lien.\n\nHere, the first takes $190,000. The second takes $60,000, leaving $50,000 for the third, which is $55,000 short of its $105,000. This ignores sale costs.\n\nState law can change priority for certain liens, and this is not legal advice. Before funding, a lender can check where its lien would sit.\n\nvaultedonline.com",
-      "alt": "Bar chart of an illustrative $300,000 foreclosure sale paid top down: first lien owed $190,000 is paid $190,000, second lien owed $60,000 is paid $60,000, third lien owed $105,000 is paid $50,000 and is $55,000 short.",
-      "image": "images/2026-12-01/0915-fb-lien-position-explained-basics.png",
-      "sources": [
-        {
-          "title": "What Is Lien Priority?",
-          "publisher": "Nolo",
-          "url": "https://www.nolo.com/legal-encyclopedia/what-is-lien-priority.html",
-          "date": "2026-11-29",
-          "quote": "A first lien has a higher priority than other liens and gets first crack at the sale proceeds. (page undated, accessed 2026-11-29) If any sale proceeds are left after the first lien is paid in full, the excess proceeds go to the second lien. A lien with a low priority might get nothing from a foreclosure sale. Depending on state law, certain liens"
-        },
-        {
-          "title": "How Lien Priority Works",
-          "publisher": "Lawyers.com",
-          "url": "https://legal-info4.lawyers.com/bankruptcy/foreclosures/how-lien-priority-works.html",
-          "date": "2025-02-07",
-          "quote": "A lien with priority gets paid first out of the proceeds from a foreclosure sale. A second lien gets paid before a third lien, and so forth."
-        }
-      ],
-      "derived": [
-        {
-          "figure": "$300,000 / $190,000 / $60,000 / $105,000",
-          "calc": "illustrative inputs chosen by author (sale, first, second, third lien)"
-        },
-        {
-          "figure": "$110,000",
-          "calc": "300000-190000 = 110000"
-        },
-        {
-          "figure": "$50,000",
-          "calc": "300000-190000-60000 = 50000"
-        },
-        {
-          "figure": "$55,000",
-          "calc": "105000-50000 = 55000"
-        }
-      ],
-      "status": "queued",
-      "buffer_id": "6b0cb8edf3fb62025679ecc7"
-    },
-    {
-      "channel": "li",
-      "slot_local": "2026-12-01T10:21:00-05:00",
-      "topic": "vaulted-capital-before-health",
-      "kind": "product",
-      "text": "A new deal arrives and looks good. Two questions can come before a yes. How much is available to lend? And how are the loans already out there doing?\n\nIn Vaulted, Money to Lend is shown above Portfolio Health. Capital comes first, and the condition of the existing loans follows it.\n\nLenders can borrow that order as a habit. Check what is available, then check the health of what is already out, before weighing the new deal itself.\n\nSame two questions, same order, on every deal.",
-      "alt": "Three cards joined by arrows: 1 Money to Lend, how much is available to lend; 2 Portfolio Health, how are the loans already out doing; 3 The new deal, weigh it against both answers. A box notes that in Vaulted, Money to Lend is shown above Portfolio Health.",
-      "image": "images/2026-12-01/1021-li-vaulted-capital-before-health.png",
-      "sources": [
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "Money to Lend above Portfolio Health (PR #59, Nov 7, deployed `f9e9610`)."
-        }
-      ],
-      "derived": [
-        {
-          "figure": "PR 59, Nov 7 2026",
-          "calc": "graphic footnote reference from the backlog quote, no arithmetic"
-        },
-        {
-          "figure": "three steps (Money to Lend, Portfolio Health, new deal) and two questions",
-          "calc": "illustrative suggested sequence chosen by author; len(['Money to Lend','Portfolio Health','new deal'])=3; no data"
-        }
-      ],
-      "status": "queued",
-      "buffer_id": "6b0cb9007409e3e862c20497"
-    },
-    {
-      "channel": "fb",
-      "slot_local": "2026-12-01T12:47:00-05:00",
-      "topic": "vaulted-term-sheet-reader-documents",
-      "kind": "product",
-      "text": "A term sheet lists the rate, the term and more. Someone retypes it into a loan record, and each retyped value is a place for a typo.\n\nIn Vaulted, the Documents tab has a term sheet reader. It shows values for you to tick. They arrive unticked, and a red note counts any ticked value marked \"Unsure\".\n\nSelect all, and \"Select these\" on the other-terms group, help you tick in bulk. An \"N of M ticked\" count shows what you chose. None of it edits a value or saves anything.\n\nLenders can check each ticked value against the sheet first.\n\nvaultedonline.com",
-      "alt": "Three step cards for the Vaulted term sheet reader on the Documents tab: it reads the term sheet, values arrive unticked with Select all and an N of M ticked count, and a red note flags ticked values marked Unsure.",
-      "image": "images/2026-12-01/1247-fb-vaulted-term-sheet-reader-documents.png",
-      "sources": [
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "Term sheet reader on the Documents tab (PR #54, Nov 7)."
-        },
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "A red note counting ticked values that are marked \"Unsure\"."
-        },
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "Pure helpers are in `src/lib/termsheet/selection.ts`, with 9 tests. Values still arrive unticked."
-        },
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "A \"Select all\" checkbox. It shows as indeterminate when some values are ticked, and goes from some to all."
-        },
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "\"Select these\" on the other-terms group."
-        },
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "An \"N of M ticked\" count."
-        },
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "What it never does: Edit a value. Turn on \"Use this for all my loans\". Save anything."
-        }
-      ],
-      "derived": [],
-      "status": "queued",
-      "buffer_id": "6b0cb8eeccd88670283ee088"
-    },
-    {
-      "channel": "fb",
-      "slot_local": "2026-12-01T17:27:00-05:00",
-      "topic": "contractor-docs-request-basics",
-      "kind": "product+education",
-      "text": "Three bids come in on an $85,000 rehab budget: $71,000, $85,000 and $92,000. Is the lowest a bargain?\n\nNot until scopes match. One remodeling guide says all estimates should include a detailed scope of work and a price. Bid leveling organizes bids so they can be easily compared, and the price should cover everything in the scope.\n\nIn Vaulted, one click asks for the standard set for the loan type, or the lender adds their own request with a note and due date. The borrower uploads in the portal. The lender can Accept or Ask again with a note.\n\nvaultedonline.com",
-      "alt": "Three illustrative contractor bids on an $85,000 rehab budget: Bid A $71,000 with permits not itemized and materials not stated, Bid B $85,000 and Bid C $92,000 with both itemized. Below, three steps: lender asks, borrower uploads, lender downloads, accepts or asks again. Panel: level bids first.",
-      "image": "images/2026-12-01/1727-fb-contractor-docs-request-basics.png",
-      "sources": [
-        {
-          "title": "How to Compare Contractor Bids for Your Remodel",
-          "publisher": "Sweeten",
-          "url": "https://sweeten.com/blog/home-renovation-process/compare-estimates-level-bids",
-          "date": "2026-11-29 (accessed; page undated)",
-          "quote": "However, all estimates should include at least two things: a detailed scope of work and a price."
-        },
-        {
-          "title": "Construction Bid Leveling",
-          "publisher": "Procore",
-          "url": "https://www.procore.com/library/construction-bid-leveling",
-          "date": "2024-09-06",
-          "quote": "bid leveling, which is the process of organizing construction bids so they can be easily compared"
-        },
-        {
-          "title": "Construction Bid Leveling",
-          "publisher": "Procore",
-          "url": "https://www.procore.com/library/construction-bid-leveling",
-          "date": "2024-09-06",
-          "quote": "ensure that price includes everything in the scope of work"
-        },
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "One click asks for the standard set for the loan type, or the lender adds their own with a note and due date."
-        },
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "The lender can download, Accept, or Ask again with a note, and can also attach a file."
-        },
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "Borrower: \"Documents for your lender\" in the portal. An upload button on each request."
-        }
-      ],
-      "derived": [
-        {
-          "figure": "$85,000",
-          "calc": "illustrative rehab budget chosen by us (assignment)"
-        },
-        {
-          "figure": "$71,000 / $85,000 / $92,000",
-          "calc": "illustrative three bid amounts chosen by us; Bid A permits/materials labels illustrative"
-        },
-        {
-          "figure": "three bids",
-          "calc": "illustrative count (assignment)"
-        }
-      ],
-      "status": "queued",
-      "buffer_id": "6b0cb8eeccd88670283ee0bb"
-    },
-    {
-      "channel": "fb",
-      "slot_local": "2026-12-02T08:56:00-05:00",
-      "topic": "pending-home-sales-oct-2026",
-      "kind": "data",
-      "text": "Pending home sales fell 4.7 percent in October from September and 16.7 percent from a year earlier, NAR reported on November 18. The index read 63.0, where 100 equals the 2001 average.\n\nA pending sale is a signed contract that has not closed. NAR says closing usually follows within one or two months, so fewer contracts now may mean fewer closings soon.\n\nLenders can stress the exit. Illustrative: a $160,000 loan against a $250,000 ARV is 64 percent. If the sale lands at $230,000, it is 69.6 percent.\n\nvaultedonline.com",
-      "alt": "Three stat cards show the NAR Pending Home Sales Index for October 2026: 63.0, down 4.7 percent from September and 16.7 percent from a year earlier. Two bars show an illustrative $160,000 loan is 64 percent of a $250,000 sale price and 69.6 percent of a $230,000 sale price.",
-      "image": "images/2026-12-02/0856-fb-pending-home-sales-oct-2026.png",
-      "sources": [
-        {
-          "title": "Pending home sales decreased 4.7% in October 2026",
-          "publisher": "National Association of REALTORS",
-          "url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
-          "date": "2026-11-18",
-          "quote": "Pending home sales in October decreased by 4.7% month-over-month and 16.7% year-over-year"
-        },
-        {
-          "title": "Pending home sales decreased 4.7% in October 2026 (index level)",
-          "publisher": "National Association of REALTORS",
-          "url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
-          "date": "2026-11-18",
-          "quote": "The U.S. Pending Home Sales Index was 63.0, down 4.7% month-over-month."
-        },
-        {
-          "title": "Pending home sales decreased 4.7% in October 2026 (index base)",
-          "publisher": "National Association of REALTORS",
-          "url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
-          "date": "2026-11-18",
-          "quote": "An index of 100 is equal to the average level of contract activity during 2001, which was the first year to be examined."
-        },
-        {
-          "title": "Pending home sales decreased 4.7% in October 2026 (definition)",
-          "publisher": "National Association of REALTORS",
-          "url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
-          "date": "2026-11-18",
-          "quote": "A sale is listed as pending when the contract has been signed but the transaction has not closed,"
-        },
-        {
-          "title": "Pending home sales decreased 4.7% in October 2026 (timing)",
-          "publisher": "National Association of REALTORS",
-          "url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
-          "date": "2026-11-18",
-          "quote": "though the sale usually is finalized within one or two months of signing."
-        },
-        {
-          "title": "NAR: Pending home sales fell in October",
-          "publisher": "ABA Banking Journal",
-          "url": "https://bankingjournal.aba.com/2026/11/nar-pending-home-sales-fell-in-october/",
-          "date": "2026-11-18",
-          "quote": "Pending home sales in October decreased by 4.7% month-over-month and 16.7% year-over-year"
-        }
-      ],
-      "derived": [
-        {
-          "figure": "$160,000",
-          "calc": "illustrative loan amount"
-        },
-        {
-          "figure": "$250,000",
-          "calc": "illustrative ARV"
-        },
-        {
-          "figure": "$230,000",
-          "calc": "illustrative lower sale price"
-        },
-        {
-          "figure": "64 percent",
-          "calc": "160000/250000 = 0.64"
-        },
-        {
-          "figure": "69.6 percent",
-          "calc": "160000/230000 = 0.69565 -> 69.6"
-        }
-      ],
-      "status": "queued",
-      "buffer_id": "6b0cb8ef29c771e720ea9ca7"
-    },
-    {
-      "channel": "fb",
-      "slot_local": "2026-12-02T12:47:00-05:00",
-      "topic": "vaulted-inquiry-screen-verdict",
-      "kind": "product",
-      "text": "You open a new inquiry email. Before the borrower story, what do you need to know first? Whether the deal fits your own rules.\n\nIn Vaulted, the owner sets states, loan types, amount range, max LTV or LTC and minimum experience in Settings. Each inquiry card then shows a pass or fail screen against them, and the inquiry email includes a one-line verdict.\n\nSo a first read of an inquiry can start with the screen result. The story, the numbers and the follow-up questions can come after.\n\nWrite the rules down once, then read every inquiry against them.\n\nvaultedonline.com",
-      "alt": "Schematic graphic. Left card: criteria set once in Settings (states, loan types, amount range, max LTV or LTC, minimum experience). An arrow leads to two cards: the inquiry card with a pass or fail screen, and the inquiry email with a one-line verdict.",
-      "image": "images/2026-12-02/1247-fb-vaulted-inquiry-screen-verdict.png",
-      "sources": [
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "The owner sets states, loan types, amount range, max LTV/LTC and minimum experience in Settings."
-        },
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "Each inquiry card shows a pass/fail screen against them, and the inquiry email includes a one-line verdict."
-        }
-      ],
-      "derived": [
-        {
-          "figure": "five criteria listed on graphic",
-          "calc": "len(['States','Loan types','Amount range','Max LTV or LTC','Minimum experience']) = 5 (count of items in the source quote; not printed as a number)"
-        }
-      ],
-      "status": "queued",
-      "buffer_id": "6b0cb8f0f3fb62025679ed70"
-    },
-    {
-      "channel": "li",
-      "slot_local": "2026-12-02T17:09:00-05:00",
-      "topic": "vaulted-file-retention-lender-view",
-      "kind": "product",
-      "text": "A borrower uploads a document on the first day of a loan. Will it still be there when the loan ends?\n\nIn Vaulted, documents uploaded for a request are deleted one year after upload. A daily scheduled job runs the deletion. Closing an account deletes all of them.\n\nSo the retention clock starts at upload, not at closing. A loan that runs longer than one year can outlast its own paperwork.\n\nLenders may want to check their own record keeping requirements.",
-      "alt": "Graphic titled Will the file outlast the loan. A schematic, not to scale, compares a loan term bar with a shorter bar showing an uploaded file kept for one year and then deleted. Cards note the clock starts at upload and that closing an account deletes all uploaded files.",
-      "image": "images/2026-12-02/1709-li-vaulted-file-retention-lender-view.png",
-      "sources": [
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "Deleted one year after upload by the daily cron. Closing an account deletes them all."
-        }
-      ],
-      "derived": [
-        {
-          "figure": "one year",
-          "calc": "from source quote: deleted one year after upload; no arithmetic"
-        },
-        {
-          "figure": "loan longer than one year (graphic bar)",
-          "calc": "illustrative schematic, not to scale; no numeric value used"
-        }
-      ],
-      "status": "queued",
-      "buffer_id": "6b0cb901ccd88670283eefd5"
-    },
-    {
-      "channel": "fb",
-      "slot_local": "2026-12-02T17:27:00-05:00",
-      "topic": "loan-file-notes-vs-documents",
-      "kind": "product+education",
-      "text": "A loan file holds 12 documents. Does it hold the whole story?\n\nOne state banking department says a loan file should tell the complete story of the brokering, lending and/or servicing process, including information kept solely electronically in a servicing system. Fannie Mae's Selling Guide says a loan file includes all records needed to service the loan.\n\nLenders can ask whether calls and promises belong in that story too.\n\nVaulted has team-only notes on each loan. A boundary test checks that no borrower or investor code reads them.\n\nNotes and documents can sit side by side.\n\nvaultedonline.com",
-      "alt": "Two cards side by side. Left: an illustrative loan file of 12 documents, such as promissory note, title policy and payment history. Right: three team-only notes on a loan, a call, a promise and a concern. Panel: team-only notes on each loan.",
-      "image": "images/2026-12-02/1727-fb-loan-file-notes-vs-documents.png",
-      "sources": [
-        {
-          "title": "What documents are required to be kept in a loan file for examination purposes",
-          "publisher": "New Hampshire Banking Department (banking.nh.gov)",
-          "url": "https://www.banking.nh.gov/node/301",
-          "date": "2026-11-29",
-          "quote": "The loan file should tell the complete story of the brokering, lending and/or servicing process. This also includes information that may be kept solely electronically in a processing or servicing system."
-        },
-        {
-          "title": "A2-4.1-01, Establishing Loan Files",
-          "publisher": "Fannie Mae Selling Guide",
-          "url": "https://selling-guide.fanniemae.com/sel/a2-4.1-01/establishing-loan-files",
-          "date": "2024-09-04",
-          "quote": "The loan file includes all records needed to service the loan"
-        },
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "Team-only notes on each loan. A boundary test proves that no borrower or investor code reads them."
-        }
-      ],
-      "derived": [
-        {
-          "figure": "12",
-          "calc": "illustrative: a file of 12 documents, chosen by us; 12 chips in a 4x3 grid on the graphic"
-        }
-      ],
-      "status": "queued",
-      "buffer_id": "6b0cb8f0fdca5b489413f2d6"
-    },
-    {
-      "channel": "fb",
-      "slot_local": "2026-12-03T08:25:00-05:00",
-      "topic": "borrower-experience-tiers",
-      "kind": "evergreen",
-      "text": "Three borrowers want the same loan on a $245,000 purchase. They have 0, 3 and 10 completed deals.\n\nOne lender's published guide ties leverage to completed flips in the last 3 years. 0 flips: lower leverage and stricter pricing. 1 to 4: moderate leverage. 5 or more: higher leverage.\n\nIllustrative advances of 58, 72 and 86 percent of price would be $142,100, $176,400 and $210,700. The borrower brings $102,900, $68,600 or $34,300.\n\nA lender can tier by track record, and less experience may mean more borrower equity. Where the lines fall varies by lender.\n\nvaultedonline.com",
-      "alt": "Three cards compare borrowers with 0, 3 and 10 completed deals on a $245,000 purchase. Illustrative advances of 58, 72 and 86 percent of price are $142,100, $176,400 and $210,700, so the borrower brings $102,900, $68,600 or $34,300.",
-      "image": "images/2026-12-03/0825-fb-borrower-experience-tiers.png",
-      "sources": [
-        {
-          "title": "Fix & Flip Lending for Repeat Investors: How Experience Shapes Loan Terms",
-          "publisher": "RCN Capital",
-          "url": "https://rcncapital.com/blog/fix-flip-lending-for-repeat-investors-how-experience-shapes-loan-terms",
-          "date": "2026-02-20",
-          "quote": "5+ completed flips (last 3 years): Higher purchase leverage, full rehab funding, ARV caps around 70-75%; 1-4 completed flips: Moderate leverage, tighter ARV assumptions; 0 completed flips: Lower leverage, stricter pricing, and higher liquidity requirements"
-        },
-        {
-          "title": "Hard money loan requirements guide",
-          "publisher": "Biz2Credit",
-          "url": "https://www.biz2credit.com/hard-money-loans/requirements-guide",
-          "date": "2026-06-08",
-          "quote": "lenders require borrowers to pay 20% to 30% for investment property deals, have higher equity value for inexperienced investors, or have additional reserves for large renovation projects"
-        }
-      ],
-      "derived": [
-        {
-          "figure": "$245,000",
-          "calc": "illustrative purchase price chosen by author"
-        },
-        {
-          "figure": "0, 3 and 10 completed deals",
-          "calc": "illustrative borrowers chosen per assignment"
-        },
-        {
-          "figure": "58, 72 and 86 percent",
-          "calc": "illustrative advance percentages chosen by author (not from a source)"
-        },
-        {
-          "figure": "$142,100",
-          "calc": "245000*58//100 = 142100"
-        },
-        {
-          "figure": "$102,900",
-          "calc": "245000-142100 = 102900"
-        },
-        {
-          "figure": "$176,400",
-          "calc": "245000*72//100 = 176400"
-        },
-        {
-          "figure": "$68,600",
-          "calc": "245000-176400 = 68600"
-        },
-        {
-          "figure": "$210,700",
-          "calc": "245000*86//100 = 210700"
-        },
-        {
-          "figure": "$34,300",
-          "calc": "245000-210700 = 34300"
-        }
-      ],
-      "status": "queued",
-      "buffer_id": "6b0ed02def034cb13bea3875"
-    },
-    {
-      "channel": "fb",
-      "slot_local": "2026-12-03T12:47:00-05:00",
-      "topic": "vaulted-tax-csv-accountant",
-      "kind": "product",
-      "text": "Where will your accountant's year-end numbers come from?\n\nVaulted has an owner-only Year-end tax page, found under Tools. It shows interest received on each loan, the 1098 figures, and distributions for each investor. There are CSV downloads for the accountant.\n\nThe page does not decide which forms are required. Lenders can ask their accountant what to send, review the per-loan and per-investor lines before the calendar turns, and look over the totals together before January.\n\nvaultedonline.com",
-      "alt": "Three cards: interest received on each loan, including the 1098 figures; distributions for each investor; and CSV downloads for the accountant. A note says the page does not decide which forms are required.",
-      "image": "images/2026-12-03/1247-fb-vaulted-tax-csv-accountant.png",
-      "sources": [
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "Owner-only `/tax` page (\"Year-end tax\" under Tools)."
-        },
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "Per-loan interest received (the 1098 figures) and per-investor distributions."
-        },
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "CSV downloads for the accountant. It doesn't decide which forms are required."
-        }
-      ],
-      "derived": [
-        {
-          "figure": "1, 2, 3",
-          "calc": "step numbers on the graphic show reading order only; no calculation"
-        }
-      ],
-      "status": "queued",
-      "buffer_id": "6b0ed02def034cb13bea38c1"
-    },
-    {
-      "channel": "li",
-      "slot_local": "2026-12-03T15:40:00-05:00",
-      "topic": "loan-loss-reserve-basics",
-      "kind": "evergreen",
-      "text": "A lender with a $5,000,000 loan portfolio may want to plan for the possibility that some loans will not be paid in full. A loan loss reserve is one way to plan for that.\n\nLong-standing bank guidance describes the allowance as an estimate of loans an institution will probably be unable to collect. Illustrative example: a 1.5 percent reserve is $75,000. If a $22,000 loss is charged off against it, $53,000 remains. A provision can then restore the reserve to the level management wants.\n\nWhether a private lender keeps a reserve varies by lender. This is education, not accounting advice.",
-      "alt": "Bar chart of an illustrative loan loss reserve: a 1.5 percent reserve on a $5,000,000 portfolio is $75,000. A $22,000 loss charged off against it leaves $53,000. Setup card shows the arithmetic.",
-      "image": "images/2026-12-03/1540-li-loan-loss-reserve-basics.png",
-      "sources": [
-        {
-          "title": "Interagency Policy Statement on the Allowance for Loan and Lease Losses",
-          "publisher": "Federal Reserve Board",
-          "url": "https://www.federalreserve.gov/frrs/guidance/interagency-policy-statement-allowance-for-loan-and-lease-losses.htm",
-          "date": "2026-11-29",
-          "quote": "an estimate of the current amount of loans that it is probable the institution will be unable to collect; \"charge or credit the PLLL to bring the ALLL to an appropriate level as of each evaluation date.\" (page undated, accessed 2026-11-29)"
-        },
-        {
-          "title": "Comptroller's Handbook, Allowances for Credit Losses, Version 2.0",
-          "publisher": "Office of the Comptroller of the Currency",
-          "url": "https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/allowances-for-credit-losses/pub-ch-allowances-credit-losses.pdf",
-          "date": "2026-07-01",
-          "quote": "Financial asset charge-offs should generally be debited to ACLs. PCL expense should be recognized on the income statement immediately to restore the ACLs"
-        },
-        {
-          "title": "Section 3.2 Loans",
-          "publisher": "FDIC, Risk Management Manual of Examination Policies",
-          "url": "https://www.fdic.gov/regulations/safety/manual/section3-2.pdf",
-          "date": "2026-11-29",
-          "quote": "When an ALLL is deemed inadequate, management will be required to increase the provision for loan and lease loss expense sufficiently to restore the ALLL. (page undated, accessed 2026-11-29)"
-        }
-      ],
-      "derived": [
-        {
-          "figure": "$5,000,000",
-          "calc": "illustrative portfolio size"
-        },
-        {
-          "figure": "1.5 percent",
-          "calc": "illustrative reserve rate"
-        },
-        {
-          "figure": "$75,000",
-          "calc": "5000000*0.015 = 75000.0"
-        },
-        {
-          "figure": "$22,000",
-          "calc": "illustrative loss charged off"
-        },
-        {
-          "figure": "$53,000",
-          "calc": "75000-22000 = 53000"
-        }
-      ],
-      "status": "queued",
-      "buffer_id": "6b0cb90229c771e720eaab38"
-    },
-    {
-      "channel": "fb",
-      "slot_local": "2026-12-03T17:27:00-05:00",
-      "topic": "hazard-insurance-lapse-basics",
-      "kind": "evergreen",
-      "text": "A $320,000 property goes 30 days without hazard insurance.\n\nOne source says a claim dated inside the gap stays uncovered even if the policy is reinstated later. Paying the overdue premium protects going forward, not backward.\n\nIllustrative math: a $2,555 yearly premium is $7 a day, so the 30 day gap skipped about $210 of premium. A loss in that window could go unpaid against $320,000 of collateral.\n\nLenders can check the expiration date, make sure they are listed on the policy, and request proof of renewal before it expires. Notice rules vary by state.\n\nvaultedonline.com",
-      "alt": "Bar showing one illustrative 365 day policy year with a 30 day gold gap and 335 days covered. Cards: $7 a day premium, $210 premium for the 30 day gap, $320,000 collateral value. Lenders can check expiration, mortgagee status and proof of renewal.",
-      "image": "images/2026-12-03/1727-fb-hazard-insurance-lapse-basics.png",
-      "sources": [
-        {
-          "title": "How long do I have until my homeowners insurance policy lapses for nonpayment?",
-          "publisher": "Insure.com",
-          "url": "https://www.insure.com/homeowners-insurance/policy-lapse-for-nonpayment/",
-          "date": "2026-07-29",
-          "quote": "so a claim dated inside the gap stays uncovered even if the same policy is reinstated a week later."
-        },
-        {
-          "title": "How long do I have until my homeowners insurance policy lapses for nonpayment?",
-          "publisher": "Insure.com",
-          "url": "https://www.insure.com/homeowners-insurance/policy-lapse-for-nonpayment/",
-          "date": "2026-07-29",
-          "quote": "Paying the overdue premium afterward protects you going forward but never backward,"
-        },
-        {
-          "title": "Your mortgage company is named on the policy",
-          "publisher": "Insure.com",
-          "url": "https://www.insure.com/homeowners-insurance/policy-lapse-for-nonpayment/",
-          "date": "2026-07-29",
-          "quote": "Your mortgage company is named on the policy and receives the same cancellation paperwork you do"
-        },
-        {
-          "title": "What happens to your mortgage if your home insurance is cancelled?",
-          "publisher": "The Baldwin Group",
-          "url": "https://baldwin.com/insights/what-happens-to-your-mortgage-if-your-home-insurance-is-cancelled/",
-          "date": "2026-04-02",
-          "quote": "Lenders regularly monitor home insurance policies tied to their loans. (Article also says the homeowner would be responsible for repairing or rebuilding after a disaster and the lender's collateral is no longer secure without coverage.)"
-        }
-      ],
-      "derived": [
-        {
-          "figure": "$320,000",
-          "calc": "illustrative property value (assignment)"
-        },
-        {
-          "figure": "30 days",
-          "calc": "illustrative lapse length (assignment)"
-        },
-        {
-          "figure": "$2,555",
-          "calc": "illustrative yearly premium"
-        },
-        {
-          "figure": "$7 a day",
-          "calc": "2555/365 = 7.0"
-        },
-        {
-          "figure": "$210",
-          "calc": "7*30 = 210"
-        },
-        {
-          "figure": "335 days",
-          "calc": "365-30 = 335"
-        },
-        {
-          "figure": "365 days",
-          "calc": "days in an illustrative policy year"
-        }
-      ],
-      "status": "queued",
-      "buffer_id": "6b0ed02ea7818ac7b2d9256b"
-    },
-    {
-      "channel": "fb",
-      "slot_local": "2026-12-04T08:00:00-05:00",
-      "topic": "insurance-cost-trend-2026",
-      "kind": "data",
-      "text": "Home insurance costs rose 12% in 2025 and another 2.2% in the first half of 2026, Insurify reported in September. Its national average is $3,012 a year.\n\nWhy a lender cares: insurance is part of the monthly carry. Take an illustrative $2,400 premium that renews 20% higher. That is $2,880, or $480 more a year, $40 more a month.\n\nIf a quote from origination day goes stale, the carry math can too. Lenders can ask for the current premium and run the numbers on that figure.\n\nvaultedonline.com",
-      "alt": "Light graphic. Three stat cards: home insurance costs up 12% in 2025, up 2.2% in the first half of 2026, national average $3,012 a year. Below, bars for an illustrative $2,400 premium renewing 20% higher at $2,880, a $480 yearly or $40 monthly increase.",
-      "image": "images/2026-12-04/0800-fb-insurance-cost-trend-2026.png",
-      "sources": [
-        {
-          "title": "Home insurance rates increase, first half 2026",
-          "publisher": "Insurify",
-          "url": "https://insurify.com/homeowners-insurance/insights/rates-increase-first-half-2026",
-          "date": "2026-09-15",
-          "quote": "Home insurance costs rose 12% in 2025, and the trend continued this year, with a 2.2% increase in the first half of 2026."
-        },
-        {
-          "title": "Home insurance national average cost",
-          "publisher": "Insurify",
-          "url": "https://insurify.com/homeowners-insurance/insights/rates-increase-first-half-2026",
-          "date": "2026-09-15",
-          "quote": "The national average cost of home insurance is $3,012 per year, according to Insurify data"
-        },
-        {
-          "title": "Homeowners insurance premiums (Bloomberg via Insurance Journal)",
-          "publisher": "Insurance Journal",
-          "url": "https://www.insurancejournal.com/news/national/2026/03/18/862372.htm",
-          "date": "2026-03-18",
-          "quote": "Average premiums are projected to increase 4% ... after jumping 12% in 2025 (Insurify)."
-        }
-      ],
-      "derived": [
-        {
-          "figure": "$2,400 premium, +20%",
-          "calc": "illustrative inputs"
-        },
-        {
-          "figure": "$2,880",
-          "calc": "2400*1.20 = 2880"
-        },
-        {
-          "figure": "$480",
-          "calc": "2880-2400 = 480"
-        },
-        {
-          "figure": "$40",
-          "calc": "480/12 = 40"
-        }
-      ],
-      "status": "queued",
-      "buffer_id": "6b1021de29901c9f7bf640cb"
-    },
-    {
-      "channel": "fb",
-      "slot_local": "2026-12-04T12:47:00-05:00",
-      "topic": "estoppel-certificate-basics",
-      "kind": "evergreen",
-      "text": "A borrower says the tenant pays $2,400 a month and holds a $2,400 deposit. How can a lender check?\n\nA tenant estoppel certificate is a form the tenant signs. Sources describe it as confirming the status of existing leases, including the rent payable, whether prepaid rent or security deposits have been paid, and any unresolved landlord defaults.\n\nLenders can compare it to the borrower's rent roll. If the tenant reports a different rent or no deposit, that gap can be resolved before closing.\n\nRequirements vary by jurisdiction and by lender. Education only, not legal advice.\n\nvaultedonline.com",
-      "alt": "Two cards compare a borrower rent roll and a tenant estoppel certificate, each showing illustrative $2,400 monthly rent and a $2,400 security deposit, with an equals sign. Below, three cards list what sources say a certificate can cover: rent, deposits, and lease status.",
-      "image": "images/2026-12-04/1247-fb-estoppel-certificate-basics.png",
-      "sources": [
-        {
-          "title": "What Is a Tenant Estoppel Certificate and Why Are They Used?",
-          "publisher": "Reinhart Boerner Van Deuren",
-          "url": "https://www.reinhartlaw.com/knowledge/tenant-estoppel-certificate-used/",
-          "date": "2008-09-14",
-          "quote": "The amount of rent payable by the tenant and whether any prepaid rent or security deposits have been paid;"
-        },
-        {
-          "title": "What Is a Tenant Estoppel Certificate and Why Are They Used? (status of leases)",
-          "publisher": "Reinhart Boerner Van Deuren",
-          "url": "https://www.reinhartlaw.com/knowledge/tenant-estoppel-certificate-used/",
-          "date": "2008-09-14",
-          "quote": "This confirms the status of existing leases for the purpose of providing additional security for the financial operation"
-        },
-        {
-          "title": "Tenant Estoppel Certificates: Understanding Their Role in Real Estate Transactions",
-          "publisher": "Blakes",
-          "url": "https://www.blakes.com/insights/tenant-estoppel-certificates-understanding-their-role-in-real-estate-transactions/",
-          "date": "2026-01-12",
-          "quote": "They typically confirm whether the lease is in good standing, the amount of rent payable, any unresolved landlord defaults, outstanding improvement allowances and other material lease details."
-        }
-      ],
-      "derived": [
-        {
-          "figure": "$2,400 rent",
-          "calc": "illustrative input chosen by author"
-        },
-        {
-          "figure": "$2,400 deposit",
-          "calc": "illustrative input chosen by author"
-        }
-      ],
-      "status": "queued",
-      "buffer_id": "6b1021dff4880db4f6211f9f"
-    },
-    {
-      "channel": "li",
-      "slot_local": "2026-12-04T14:00:00-05:00",
-      "topic": "vaulted-apply-guarantor-exit-plan",
-      "kind": "product",
-      "text": "A borrower sends an inquiry. Which answers would you want in hand before the first call?\n\nIn Vaulted, inquiries now include optional questions, including the entity name and type, the guarantor, the close-by date, the exit plan and the number of deals in the last 3 years.\n\nThe answers appear on the inquiry card and in the lender email. A converted inquiry uses the entity as the borrower name and fills in the exit plan.\n\nLenders can read those answers first and use the call to ask about what is missing.",
-      "alt": "Schematic graphic titled Read the answers first, then make the call. Four cards list optional apply page questions: person or entity with name, type and guarantor; exit plan; deals in last 3 years; close-by date. A panel says answers show on the inquiry card and in the lender email.",
-      "image": "images/2026-12-04/1400-li-vaulted-apply-guarantor-exit-plan.png",
-      "sources": [
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "Optional questions added: Person or entity: name, type, guarantor. Property type and purpose. Close-by date and exit plan. Deals in the last 3 years."
-        },
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "The answers appear on the inquiry card and in the lender email."
-        },
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "A converted inquiry uses the entity as the borrower name and fills in the exit plan."
-        }
-      ],
-      "derived": [
-        {
-          "figure": "3 (years)",
-          "calc": "taken verbatim from the backlog phrase 'Deals in the last 3 years'; no computation"
-        }
-      ],
-      "status": "queued",
-      "buffer_id": "6b0cb903ccd88670283ef08a"
-    },
-    {
-      "channel": "fb",
-      "slot_local": "2026-12-04T17:27:00-05:00",
-      "topic": "vaulted-dashboard-rate-ltv-readout",
-      "kind": "product+education",
-      "text": "Three loans: $100,000 at 11 percent, $200,000 at 12 percent, $300,000 at 10 percent. What is the portfolio rate?\n\nThe simple average of the rates is 11 percent. Weighted by balance, annual interest is $11,000 plus $24,000 plus $30,000, or $65,000, on $600,000 lent. That is 10.83 percent.\n\nThe largest loan carries the lowest rate, so it pulls the portfolio rate down.\n\nVaulted dashboard analytics includes a chart and a year-to-date tile, plus a rate and an LTV.\n\nA lender can read that rate and LTV on the same dashboard, and weight each loan by its balance.\n\nvaultedonline.com",
-      "alt": "Three illustrative loans: $100,000 at 11 percent, $200,000 at 12 percent, $300,000 at 10 percent. Simple average rate 11.00 percent; weighted by balance 10.83 percent ($65,000 interest on $600,000). Note: Vaulted dashboard analytics includes a rate and an LTV.",
-      "image": "images/2026-12-04/1727-fb-vaulted-dashboard-rate-ltv-readout.png",
-      "sources": [
-        {
-          "title": "Vaulted product backlog",
-          "publisher": "Vaulted (vaultedonline.com)",
-          "url": "https://vaultedonline.com",
-          "date": "2026-11-08",
-          "quote": "Dashboard analytics (PR #57, Nov 7, deployed `62517a8`): checked live. Both pages show an 11.14% rate and 60.0% LTV, and the chart totals the YTD tile ($99,497.93)."
-        }
-      ],
-      "derived": [
-        {
-          "figure": "$100,000 at 11 percent, $200,000 at 12 percent, $300,000 at 10 percent",
-          "calc": "illustrative inputs from assignment"
-        },
-        {
-          "figure": "$11,000",
-          "calc": "100000*0.11 = 11000.0"
-        },
-        {
-          "figure": "$24,000",
-          "calc": "200000*0.12 = 24000.0"
-        },
-        {
-          "figure": "$30,000",
-          "calc": "300000*0.10 = 30000.0"
-        },
-        {
-          "figure": "$65,000",
-          "calc": "11000+24000+30000 = 65000"
-        },
-        {
-          "figure": "$600,000",
-          "calc": "100000+200000+300000 = 600000"
-        },
-        {
-          "figure": "10.83 percent",
-          "calc": "65000/600000*100 = 10.8333"
-        },
-        {
-          "figure": "11 percent / 11.00%",
-          "calc": "(11+12+10)/3 = 11.0"
-        },
-        {
-          "figure": "PR 57, Nov 7 2026",
-          "calc": "graphic footnote reference from backlog quote, no arithmetic"
-        }
-      ],
-      "status": "queued",
-      "buffer_id": "6b11735c856820aba05aa748"
-    },
-    {
-      "channel": "fb",
-      "slot_local": "2026-12-05T09:32:00-05:00",
-      "topic": "realtor-inventory-nov-2026",
-      "kind": "data",
-      "text": "Active listings hit 1,183,500 in October, up 7.4 percent from a year earlier, Realtor.com reports. About 20.5 percent of those listings had a price cut, and homes under contract fell 10.5 percent year over year.\n\nWhat it means for a flip exit: more listings can mean more competition for the buyer a borrower needs. National data does not set a local timeline, but a lender can test a longer hold.\n\nIllustrative: a $230,000 loan at 12 percent interest-only costs $2,300 a month. A 90 day hold is $6,900. Each extra 30 days adds $2,300.\n\nvaultedonline.com",
-      "alt": "Light infographic of Realtor.com October 2026 data: 1,183,500 active listings, up 7.4 percent; 20.5 percent with price cuts; homes under contract down 10.5 percent. Illustrative interest on a $230,000 loan at 12 percent: $2,300 a month, $6,900 for 90 days.",
-      "image": "images/2026-12-05/0932-fb-realtor-inventory-nov-2026.png",
-      "sources": [
-        {
-          "title": "Active Inventory Grows as Sellers Keep Homes on the Market: Realtor.com October Housing Report",
-          "publisher": "Realtor.com (via PR Newswire/Finviz)",
-          "url": "https://finviz.com/news/415117/active-inventory-grows-as-sellers-keep-homes-on-the-market-realtorcom-october-housing-report",
-          "date": "2026-11-04",
-          "quote": "Despite fewer new listings, active inventory reached 1,183,500 homes, up 7.4% year over year. 20.5% of active listings saw their prices reduced in October, down 0.3 percentage points from the prior month. the number of homes under contract fell 10.5% year over year."
-        },
-        {
-          "title": "October housing inventory grows as buyer demand cools",
-          "publisher": "Mortgage Professional America",
-          "url": "https://www.mpamag.com/us/mortgage-industry/market-updates/october-housing-inventory-grows-as-buyer-demand-cools/596210",
-          "date": "2026-11-04",
-          "quote": "Active inventory grew 7.4% year over year to 1,183,500 homes nationally; the preliminary share of active listings with price cuts reached 20.5%; Homes under contract fell 10.5%."
-        }
-      ],
-      "derived": [
-        {
-          "figure": "$230,000 at 12 percent",
-          "calc": "illustrative input"
-        },
-        {
-          "figure": "$2,300",
-          "calc": "230000*0.12/12 = 2300.0"
-        },
-        {
-          "figure": "$6,900",
-          "calc": "230000*0.12/12*3 = 6900.0"
-        },
-        {
-          "figure": "90 day hold",
-          "calc": "illustrative input; 90/30 = 3 months"
-        },
-        {
-          "figure": "30 days",
-          "calc": "each extra 30 days = one month = $2,300"
-        }
-      ],
-      "status": "queued",
-      "buffer_id": "6b11735db513ce2087206d39"
-    },
-    {
-      "channel": "fb",
-      "slot_local": "2026-12-05T13:47:00-05:00",
-      "topic": "rent-roll-review-basics",
-      "kind": "evergreen",
-      "text": "A seller shows a rent roll for an 8-unit building: 7 units occupied, $1,150 average rent. What can a lender check?\n\nA rent roll is a record of a property's occupancy and the rental income it can generate. 7 x $1,150 = $8,050 a month, $96,600 a year.\n\nFannie Mae's multifamily guide describes a lease audit, which validates lease terms against the rent roll. One way to confirm rent collections is at least 3 months of bank statements showing deposits. A lender can ask about lower deposits.\n\nA rent roll is a claim. Leases and deposits are the proof.\n\nvaultedonline.com",
-      "alt": "Graphic titled Reading a rent roll, before you lend on it. Illustrative example: 7 occupied units x $1,150 = $8,050 a month, $96,600 a year. Three cards: lease audit, at least 3 months of bank statements, then compare deposits to the roll.",
-      "image": "images/2026-12-05/1347-fb-rent-roll-review-basics.png",
-      "sources": [
-        {
-          "title": "401.03 Validating Rent Collections, Bad Debt, and Secondary Income (Multifamily Selling and Servicing Guide)",
-          "publisher": "Fannie Mae",
-          "url": "https://mfguide.fanniemae.com/fnmf-pdf/download/22181",
-          "date": "2026-11-16",
-          "quote": "compile a lease audit form or record to validate the lease terms against the Property's rent roll; and ... at least 3 months of bank statements confirming the rent deposits; or"
-        },
-        {
-          "title": "What is a rent roll",
-          "publisher": "J.P. Morgan",
-          "url": "https://www.jpmorgan.com/insights/real-estate/payments/what-is-a-rent-roll",
-          "date": "2024-11-18",
-          "quote": "A rent roll provides a record of a multifamily property's occupancy and the rental income it can generate."
-        }
-      ],
-      "derived": [
-        {
-          "figure": "8 units, 7 occupied, $1,150",
-          "calc": "illustrative inputs chosen from assignment"
-        },
-        {
-          "figure": "$8,050",
-          "calc": "7*1150 = 8050"
-        },
-        {
-          "figure": "$96,600",
-          "calc": "8050*12 = 96600"
-        }
-      ],
-      "status": "queued",
-      "buffer_id": "6b11735ea4f6933b6cbf392d"
-    },
-    {
-      "channel": "fb",
-      "slot_local": "2026-12-05T17:27:00-05:00",
-      "topic": "property-inspection-pre-funding-basics",
-      "kind": "evergreen",
-      "text": "Does anyone look at the house before a $130,000 purchase loan funds?\n\nOne private lending blog says many hard money lenders require a certified home inspection in due diligence. It can find structural, electrical or plumbing problems.\n\nFor multifamily loans, Fannie Mae's guide has an inspector confirm whether sampled units are occupied or vacant.\n\nIllustrative: an inspection finds $13,500 of repairs and the price is cut to $116,500. A 70 percent loan on price drops from $91,000 to $81,550.\n\nEyes on the property can change the file before money moves. Requirements vary.\n\nvaultedonline.com",
-      "alt": "Worked example, illustrative: a $130,000 price with a 70 percent loan of $91,000 becomes a $116,500 price and an $81,550 loan after an inspection finds $13,500 of repairs. Cards list what inspection can show: condition, unit status, cost to fix.",
-      "image": "images/2026-12-05/1727-fb-property-inspection-pre-funding-basics.png",
-      "sources": [
-        {
-          "title": "Certified Home Inspections: A Critical Step In Funding Hard Money Loans",
-          "publisher": "HardMoneyHome.com",
-          "url": "https://hardmoneyhome.com/blog/?p=876",
-          "date": "2023-10-26",
-          "quote": "Many hard money lenders require a certified home inspection as part of their due diligence process. These could range from structural deficiencies, electrical problems, plumbing issues, to mold or pest infestations. If significant issues are uncovered, you can use this information to renegotiate the terms of the deal."
-        },
-        {
-          "title": "Physical Inspections (Section 402.01 A)",
-          "publisher": "Fannie Mae Multifamily Selling and Servicing Guide",
-          "url": "https://mfguide.fanniemae.com/node/22191",
-          "date": "2026-11-29 (accessed; page undated)",
-          "quote": "confirms the status of all units selected for inspection below (e.g., whether occupied or vacant), per a current rent roll;"
-        }
-      ],
-      "derived": [
-        {
-          "figure": "$130,000",
-          "calc": "illustrative purchase price chosen from assignment"
-        },
-        {
-          "figure": "$13,500",
-          "calc": "illustrative repair finding chosen by author"
-        },
-        {
-          "figure": "70 percent",
-          "calc": "illustrative loan to price ratio chosen by author"
-        },
-        {
-          "figure": "$116,500",
-          "calc": "130000 - 13500 = 116500"
-        },
-        {
-          "figure": "$91,000",
-          "calc": "0.70 * 130000 = 91000"
-        },
-        {
-          "figure": "$81,550",
-          "calc": "0.70 * 116500 = 81550"
-        }
-      ],
-      "status": "queued",
-      "buffer_id": "6b11735e50865cf0573efc7d"
-    },
-    {
-      "channel": "fb",
-      "slot_local": "2026-12-06T13:47:00-05:00",
-      "topic": "assumption-vs-novation-basics",
-      "kind": "evergreen",
-      "text": "A borrower hands off a $270,000 loan at 8 percent. What must the lender approve?\n\nIn an assumption, a new person takes over the existing loan. If terms stay as they are, interest still runs $1,800 a month. The lender may check the new person's credit and income. The original borrower is released in some assumptions, not all.\n\nA novation substitutes a new party and excuses the old one. Both original parties must agree.\n\nLenders can ask two questions: does the new borrower qualify, and is the old one released? Varies by state and lender. Not legal advice.\n\nvaultedonline.com",
-      "alt": "Comparison graphic. An illustrative $270,000 loan at 8 percent costs $1,800 a month in interest. Assumption: a new person takes over the existing loan, the lender may check credit and income, original borrower released in some cases. Novation: a new party is substituted, the old one excused, both original parties must agree.",
-      "image": "images/2026-12-06/1347-fb-assumption-vs-novation-basics.png",
-      "sources": [
-        {
-          "title": "Avoiding Foreclosure: Can Someone Else Assume (Take Over) the Mortgage?",
-          "publisher": "Nolo",
-          "url": "https://www.nolo.com/legal-encyclopedia/avoiding-foreclosure-can-someone-else-assume-take-over-the-mortgage.html",
-          "date": "2023-03-21",
-          "quote": "The lender will probably run a credit check on the buyer and verify the buyer's employment and income. In some assumptions, the lender will release the original borrower from the obligation created by the promissory note. When the new owner assumes the loan, that person becomes responsible for the mortgage debt."
-        },
-        {
-          "title": "Assuming a Mortgage",
-          "publisher": "Justia",
-          "url": "https://justia.com/foreclosure/alternatives-to-foreclosure/assuming-a-mortgage",
-          "date": "2026-11-29 (accessed; page undated)",
-          "quote": "However, the new owner will need to establish their eligibility to assume the mortgage and get approval from the lender. This involves passing a credit check and providing proof of employment, among other things. Sometimes the lender releases the original homeowner entirely, but more often it does not."
-        },
-        {
-          "title": "novation",
-          "publisher": "Cornell Law School Legal Information Institute (Wex)",
-          "url": "https://www.law.cornell.edu/wex/novation",
-          "date": "2023-08-01",
-          "quote": "A novation is an agreement made between two contracting parties to allow for the substitution of a new party for an existing one. The original contracting party who is replaced by the new party with the novation is excused by the novation. Both original contracting parties must agree to the novation."
-        }
-      ],
-      "derived": [
-        {
-          "figure": "$270,000 and 8 percent",
-          "calc": "illustrative inputs chosen from assignment"
-        },
-        {
-          "figure": "$1,800",
-          "calc": "270000*0.08/12 = 1800.0 monthly interest, illustrative"
-        }
-      ],
-      "status": "held",
-      "buffer_id": null
-    },
-    {
-      "channel": "fb",
-      "slot_local": "2026-12-06T17:27:00-05:00",
-      "topic": "cost-to-complete-estimate-basics",
-      "kind": "evergreen",
-      "text": "A rehab has an $86,000 budget and $49,000 already spent. That leaves $37,000. Then the contractor says finishing will cost $42,500.\n\nThat is a $5,500 gap, and it is better to see it before the next draw than after.\n\nThe check compares two numbers: money left to fund and the estimated cost of the work left. A federal NCUA guide for construction loans says an inspector will determine if the remaining budget is sufficient to complete the project.\n\nIf the gap is real, a lender can ask who covers it before releasing more. Terms vary by lender.\n\nvaultedonline.com",
-      "alt": "Illustrative rehab drawn to scale. An $86,000 budget splits into $49,000 spent and $37,000 left. The estimated cost to finish is $42,500, so the $37,000 left covers it with a $5,500 gap. A panel shows $42,500 minus $37,000 equals $5,500.",
-      "image": "images/2026-12-06/1727-fb-cost-to-complete-estimate-basics.png",
-      "sources": [
-        {
-          "title": "Examiner's Guide: Construction and Development Loans",
-          "publisher": "NCUA (National Credit Union Administration)",
-          "url": "https://publishedguides.ncua.gov/examiner/Content/ExaminersGuide/Loans/Commercial&MBL/CandD_Loans.htm",
-          "date": "2016-11-25",
-          "quote": "The inspector will determine if: Remaining budget is sufficient to complete the project"
-        },
-        {
-          "title": "Construction Lending 101",
-          "publisher": "Scotsman Guide",
-          "url": "https://www.scotsmanguide.com/Commercial/Articles/2015/02/Construction-Lending-101",
-          "date": "2023-02-08",
-          "quote": "the lender no longer believes that the undisbursed loan proceeds will be sufficient to complete the project"
-        }
-      ],
-      "derived": [
-        {
-          "figure": "$86,000",
-          "calc": "illustrative total rehab budget"
-        },
-        {
-          "figure": "$49,000",
-          "calc": "illustrative amount spent"
-        },
-        {
-          "figure": "$42,500",
-          "calc": "illustrative contractor estimate to finish"
-        },
-        {
-          "figure": "$37,000",
-          "calc": "86000-49000 = 37000"
-        },
-        {
-          "figure": "$5,500",
-          "calc": "42500-37000 = 5500"
-        }
-      ],
-      "status": "held",
-      "buffer_id": null
+     "title": "Mortgage Rates (PMMS)",
+     "publisher": "Freddie Mac",
+     "url": "https://www.freddiemac.com/pmms",
+     "date": "2026-11-29 (accessed; page undated)",
+     "quote": "A year ago at this time, the 30-year FRM averaged 6.23%."
     }
-  ]
+   ],
+   "derived": [
+    {
+     "figure": "$300,000, 30 years",
+     "calc": "illustrative loan, 360 months"
+    },
+    {
+     "figure": "$1,843",
+     "calc": "pm(300000,6.23)=1843.25"
+    },
+    {
+     "figure": "$2,038",
+     "calc": "pm(300000,7.21)=2038.40"
+    },
+    {
+     "figure": "$195",
+     "calc": "2038.40-1843.25=195.14"
+    },
+    {
+     "figure": "$14",
+     "calc": "pm(300000,7.28)-pm(300000,7.21)=2052.64-2038.40=14.24"
+    },
+    {
+     "figure": "$2,053",
+     "calc": "pm(300000,7.28)=2052.64 (footnote)"
+    }
+   ],
+   "status": "queued",
+   "buffer_id": "6b0cb8d43e3c740122f8fb8f"
+  },
+  {
+   "channel": "li",
+   "slot_local": "2026-11-30T11:34:00-05:00",
+   "topic": "mba-delinquency-survey-q3-2026",
+   "kind": "data",
+   "text": "Mortgage delinquencies rose in the third quarter of 2026. The Mortgage Bankers Association reports 4.42 percent of one-to-four-unit residential loans were at least one payment past due, up 43 basis points from a year earlier.\n\nConventional loans were at 2.73 percent, VA at 5.00 percent and FHA at 11.74 percent. Loans 90 days or more late or in foreclosure rose for a fifth straight quarter, to 2.12 percent.\n\nThis is a national survey, not any single portfolio. Lenders can use it as context and compare it with their own late payment buckets.",
+   "alt": "Bar chart of Q3 2026 mortgage delinquency rates by loan type versus a year earlier: conventional 2.73 percent (2.62 a year ago), VA 5.00 (4.50), FHA 11.74 (10.78). Cards: 4.42 percent all loans past due, 2.12 percent 90 days or more late or in foreclosure, 0.71 percent in foreclosure.",
+   "image": "images/2026-11-30/1134-li-mba-delinquency-survey-q3-2026.png",
+   "sources": [
+    {
+     "title": "Mortgage delinquencies rise to 4.42% in Q3 2026",
+     "publisher": "HousingWire",
+     "url": "https://www.housingwire.com/articles/mortgage-delinquencies-q3-2026/",
+     "date": "2026-11-19",
+     "quote": "The conventional mortgage delinquency rate increased by 1 basis point from the second quarter to 2.73%... while the FHA rate declined 5 bps to 11.74%. The VA delinquency rate rose 11 bps to 5%. The percentage of loans already in foreclosure reached 0.71%, up 4 bps quarterly and 21 bps year over year."
+    },
+    {
+     "title": "Mortgage Delinquencies Increase in the Third Quarter of 2026",
+     "publisher": "Safeguard Properties (MBA release dated 2026-11-19)",
+     "url": "https://safeguardproperties.com/mortgage-delinquencies-increase-in-the-third-quarter-of-2026/",
+     "date": "2026-11-19",
+     "quote": "increased to a seasonally adjusted rate of 4.42 percent of all loans outstanding. The delinquency rate was up 5 basis points from the second quarter of 2026 and up 43 basis points from one year ago. The percentage of loans that are 90 days or more past due or in the process of foreclosure, was 2.12 percent. It increased 6 basis points from last quarter and increased 51 basis points from last year. Loans 90 days or more late or in foreclosure increased for the fifth consecutive quarter. increased 96 basis points for FHA loans, and increased 50 basis points for VA loans."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "2.62 percent",
+     "calc": "round(2.73-0.11,2)=2.62 (conventional Q3 2025, from reported +11 bps)"
+    },
+    {
+     "figure": "4.50 percent",
+     "calc": "round(5.00-0.50,2)=4.5 (VA Q3 2025)"
+    },
+    {
+     "figure": "10.78 percent",
+     "calc": "round(11.74-0.96,2)=10.78 (FHA Q3 2025)"
+    },
+    {
+     "figure": "3.99 percent",
+     "calc": "round(4.42-0.43,2)=3.99 (headline Q3 2025)"
+    },
+    {
+     "figure": "11 basis points",
+     "calc": "reported conventional year-over-year change (HousingWire): up 11 bps"
+    },
+    {
+     "figure": "90 days",
+     "calc": "definition from source: 90 days or more past due"
+    }
+   ],
+   "status": "queued",
+   "buffer_id": "6b0cb8ff7409e3e862c202c0"
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-11-30T12:47:00-05:00",
+   "topic": "vaulted-sidebar-navigation",
+   "kind": "product",
+   "text": "Where is that loan again? As a lender's book grows, finding the right page can become its own task.\n\nA quick test: write down the three places you open most, such as one loan, the whole portfolio, and a tool. Then count the clicks to reach each. A page that feels slow to reach may get checked less often.\n\nVaulted has left sidebar navigation, so navigation sits in a sidebar along the left edge of the screen.\n\nWhat a lender checks daily varies by lender.\n\nvaultedonline.com",
+   "alt": "Schematic of a screen with a highlighted left sidebar column beside content blocks, labeled left sidebar navigation, next to three steps: 1 list the three pages you open most, 2 count the clicks to reach each, 3 note which is slowest to reach.",
+   "image": "images/2026-11-30/1247-fb-vaulted-sidebar-navigation.png",
+   "sources": [
+    {
+     "title": "Vaulted product backlog, Shipped: Left sidebar navigation",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "Left sidebar navigation (PR #58, Nov 7, deployed `92bbd66`)."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "three pages, 1/2/3 steps",
+     "calc": "illustrative inputs chosen by author; no arithmetic"
+    },
+    {
+     "figure": "PR 58, Nov 7 2026",
+     "calc": "graphic footnote reference taken from the backlog quote, no arithmetic"
+    }
+   ],
+   "status": "queued",
+   "buffer_id": "6b0cb8ec29c771e720ea9b25"
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-11-30T17:27:00-05:00",
+   "topic": "vaulted-open-permit-condition",
+   "kind": "product+education",
+   "text": "A $140,000 purchase with a $60,000 rehab is set to close. Then a permit shows up that was never finalized.\n\nAn open permit was issued but never closed out with a final inspection. One mortgage guide says the lender may require the issue to be corrected before closing.\n\nA permit check can sit on the closing checklist with a named owner. In Vaulted, each loan has a checklist with an owner for each item. Moving a stage past an open blocking condition is stopped with a list of what is open, and the lender can choose \"Move anyway\".\n\nvaultedonline.com",
+   "alt": "Two cards. Left: an open permit, issued, final inspection a contractor may not request, permit stays open. Right: an illustrative closing checklist with an owner per item, including a permit status check. Panel: a blocking stop with Move anyway. Example: $140,000 purchase, $60,000 rehab.",
+   "image": "images/2026-11-30/1727-fb-vaulted-open-permit-condition.png",
+   "sources": [
+    {
+     "title": "Open permits: What South Florida real estate agents need to know before closing",
+     "publisher": "South Florida Agent Magazine",
+     "url": "https://southfloridaagentmagazine.com/2026/08/10/open-permits-what-south-florida-real-estate-agents-need-to-know-before-closing/",
+     "date": "2026-08-10",
+     "quote": "An open permit was issued but never closed out with a final inspection."
+    },
+    {
+     "title": "Open Permit Blocking a Florida Mortgage?",
+     "publisher": "Lendworth",
+     "url": "https://www.lendworth.com/blog/lendworth-usa-2/open-permit-or-unpermitted-addition-found-before-your-florida-mortgage-closing-how-to-save-the-deal-1428",
+     "date": "2026-09-01",
+     "quote": "the lender may require the issue to be corrected before closing"
+    },
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "A per-loan checklist with an owner for each item. A template can be saved for all loans."
+    },
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "Moving a loan's stage past an open blocking condition is stopped with a list of what's open, and the lender can choose \"Move anyway\"."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$140,000",
+     "calc": "illustrative purchase price chosen by us (assignment)"
+    },
+    {
+     "figure": "$60,000",
+     "calc": "illustrative rehab budget chosen by us (assignment)"
+    }
+   ],
+   "status": "queued",
+   "buffer_id": "6b0cb8ed29c771e720ea9b66"
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-01T09:15:00-05:00",
+   "topic": "lien-position-explained-basics",
+   "kind": "evergreen",
+   "text": "A house sells at foreclosure for $300,000. Three liens sit on it: a $190,000 first, a $60,000 second and a $105,000 third. Who gets paid?\n\nPriority sets the order. Nolo says a first lien \"gets first crack at the sale proceeds,\" and any excess goes to the second lien.\n\nHere, the first takes $190,000. The second takes $60,000, leaving $50,000 for the third, which is $55,000 short of its $105,000. This ignores sale costs.\n\nState law can change priority for certain liens, and this is not legal advice. Before funding, a lender can check where its lien would sit.\n\nvaultedonline.com",
+   "alt": "Bar chart of an illustrative $300,000 foreclosure sale paid top down: first lien owed $190,000 is paid $190,000, second lien owed $60,000 is paid $60,000, third lien owed $105,000 is paid $50,000 and is $55,000 short.",
+   "image": "images/2026-12-01/0915-fb-lien-position-explained-basics.png",
+   "sources": [
+    {
+     "title": "What Is Lien Priority?",
+     "publisher": "Nolo",
+     "url": "https://www.nolo.com/legal-encyclopedia/what-is-lien-priority.html",
+     "date": "2026-11-29",
+     "quote": "A first lien has a higher priority than other liens and gets first crack at the sale proceeds. (page undated, accessed 2026-11-29) If any sale proceeds are left after the first lien is paid in full, the excess proceeds go to the second lien. A lien with a low priority might get nothing from a foreclosure sale. Depending on state law, certain liens"
+    },
+    {
+     "title": "How Lien Priority Works",
+     "publisher": "Lawyers.com",
+     "url": "https://legal-info4.lawyers.com/bankruptcy/foreclosures/how-lien-priority-works.html",
+     "date": "2025-02-07",
+     "quote": "A lien with priority gets paid first out of the proceeds from a foreclosure sale. A second lien gets paid before a third lien, and so forth."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$300,000 / $190,000 / $60,000 / $105,000",
+     "calc": "illustrative inputs chosen by author (sale, first, second, third lien)"
+    },
+    {
+     "figure": "$110,000",
+     "calc": "300000-190000 = 110000"
+    },
+    {
+     "figure": "$50,000",
+     "calc": "300000-190000-60000 = 50000"
+    },
+    {
+     "figure": "$55,000",
+     "calc": "105000-50000 = 55000"
+    }
+   ],
+   "status": "queued",
+   "buffer_id": "6b0cb8edf3fb62025679ecc7"
+  },
+  {
+   "channel": "li",
+   "slot_local": "2026-12-01T10:21:00-05:00",
+   "topic": "vaulted-capital-before-health",
+   "kind": "product",
+   "text": "A new deal arrives and looks good. Two questions can come before a yes. How much is available to lend? And how are the loans already out there doing?\n\nIn Vaulted, Money to Lend is shown above Portfolio Health. Capital comes first, and the condition of the existing loans follows it.\n\nLenders can borrow that order as a habit. Check what is available, then check the health of what is already out, before weighing the new deal itself.\n\nSame two questions, same order, on every deal.",
+   "alt": "Three cards joined by arrows: 1 Money to Lend, how much is available to lend; 2 Portfolio Health, how are the loans already out doing; 3 The new deal, weigh it against both answers. A box notes that in Vaulted, Money to Lend is shown above Portfolio Health.",
+   "image": "images/2026-12-01/1021-li-vaulted-capital-before-health.png",
+   "sources": [
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "Money to Lend above Portfolio Health (PR #59, Nov 7, deployed `f9e9610`)."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "PR 59, Nov 7 2026",
+     "calc": "graphic footnote reference from the backlog quote, no arithmetic"
+    },
+    {
+     "figure": "three steps (Money to Lend, Portfolio Health, new deal) and two questions",
+     "calc": "illustrative suggested sequence chosen by author; len(['Money to Lend','Portfolio Health','new deal'])=3; no data"
+    }
+   ],
+   "status": "queued",
+   "buffer_id": "6b0cb9007409e3e862c20497"
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-01T12:47:00-05:00",
+   "topic": "vaulted-term-sheet-reader-documents",
+   "kind": "product",
+   "text": "A term sheet lists the rate, the term and more. Someone retypes it into a loan record, and each retyped value is a place for a typo.\n\nIn Vaulted, the Documents tab has a term sheet reader. It shows values for you to tick. They arrive unticked, and a red note counts any ticked value marked \"Unsure\".\n\nSelect all, and \"Select these\" on the other-terms group, help you tick in bulk. An \"N of M ticked\" count shows what you chose. None of it edits a value or saves anything.\n\nLenders can check each ticked value against the sheet first.\n\nvaultedonline.com",
+   "alt": "Three step cards for the Vaulted term sheet reader on the Documents tab: it reads the term sheet, values arrive unticked with Select all and an N of M ticked count, and a red note flags ticked values marked Unsure.",
+   "image": "images/2026-12-01/1247-fb-vaulted-term-sheet-reader-documents.png",
+   "sources": [
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "Term sheet reader on the Documents tab (PR #54, Nov 7)."
+    },
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "A red note counting ticked values that are marked \"Unsure\"."
+    },
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "Pure helpers are in `src/lib/termsheet/selection.ts`, with 9 tests. Values still arrive unticked."
+    },
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "A \"Select all\" checkbox. It shows as indeterminate when some values are ticked, and goes from some to all."
+    },
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "\"Select these\" on the other-terms group."
+    },
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "An \"N of M ticked\" count."
+    },
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "What it never does: Edit a value. Turn on \"Use this for all my loans\". Save anything."
+    }
+   ],
+   "derived": [],
+   "status": "queued",
+   "buffer_id": "6b0cb8eeccd88670283ee088"
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-01T17:27:00-05:00",
+   "topic": "contractor-docs-request-basics",
+   "kind": "product+education",
+   "text": "Three bids come in on an $85,000 rehab budget: $71,000, $85,000 and $92,000. Is the lowest a bargain?\n\nNot until scopes match. One remodeling guide says all estimates should include a detailed scope of work and a price. Bid leveling organizes bids so they can be easily compared, and the price should cover everything in the scope.\n\nIn Vaulted, one click asks for the standard set for the loan type, or the lender adds their own request with a note and due date. The borrower uploads in the portal. The lender can Accept or Ask again with a note.\n\nvaultedonline.com",
+   "alt": "Three illustrative contractor bids on an $85,000 rehab budget: Bid A $71,000 with permits not itemized and materials not stated, Bid B $85,000 and Bid C $92,000 with both itemized. Below, three steps: lender asks, borrower uploads, lender downloads, accepts or asks again. Panel: level bids first.",
+   "image": "images/2026-12-01/1727-fb-contractor-docs-request-basics.png",
+   "sources": [
+    {
+     "title": "How to Compare Contractor Bids for Your Remodel",
+     "publisher": "Sweeten",
+     "url": "https://sweeten.com/blog/home-renovation-process/compare-estimates-level-bids",
+     "date": "2026-11-29 (accessed; page undated)",
+     "quote": "However, all estimates should include at least two things: a detailed scope of work and a price."
+    },
+    {
+     "title": "Construction Bid Leveling",
+     "publisher": "Procore",
+     "url": "https://www.procore.com/library/construction-bid-leveling",
+     "date": "2024-09-06",
+     "quote": "bid leveling, which is the process of organizing construction bids so they can be easily compared"
+    },
+    {
+     "title": "Construction Bid Leveling",
+     "publisher": "Procore",
+     "url": "https://www.procore.com/library/construction-bid-leveling",
+     "date": "2024-09-06",
+     "quote": "ensure that price includes everything in the scope of work"
+    },
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "One click asks for the standard set for the loan type, or the lender adds their own with a note and due date."
+    },
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "The lender can download, Accept, or Ask again with a note, and can also attach a file."
+    },
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "Borrower: \"Documents for your lender\" in the portal. An upload button on each request."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$85,000",
+     "calc": "illustrative rehab budget chosen by us (assignment)"
+    },
+    {
+     "figure": "$71,000 / $85,000 / $92,000",
+     "calc": "illustrative three bid amounts chosen by us; Bid A permits/materials labels illustrative"
+    },
+    {
+     "figure": "three bids",
+     "calc": "illustrative count (assignment)"
+    }
+   ],
+   "status": "queued",
+   "buffer_id": "6b0cb8eeccd88670283ee0bb"
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-02T08:56:00-05:00",
+   "topic": "pending-home-sales-oct-2026",
+   "kind": "data",
+   "text": "Pending home sales fell 4.7 percent in October from September and 16.7 percent from a year earlier, NAR reported on November 18. The index read 63.0, where 100 equals the 2001 average.\n\nA pending sale is a signed contract that has not closed. NAR says closing usually follows within one or two months, so fewer contracts now may mean fewer closings soon.\n\nLenders can stress the exit. Illustrative: a $160,000 loan against a $250,000 ARV is 64 percent. If the sale lands at $230,000, it is 69.6 percent.\n\nvaultedonline.com",
+   "alt": "Three stat cards show the NAR Pending Home Sales Index for October 2026: 63.0, down 4.7 percent from September and 16.7 percent from a year earlier. Two bars show an illustrative $160,000 loan is 64 percent of a $250,000 sale price and 69.6 percent of a $230,000 sale price.",
+   "image": "images/2026-12-02/0856-fb-pending-home-sales-oct-2026.png",
+   "sources": [
+    {
+     "title": "Pending home sales decreased 4.7% in October 2026",
+     "publisher": "National Association of REALTORS",
+     "url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
+     "date": "2026-11-18",
+     "quote": "Pending home sales in October decreased by 4.7% month-over-month and 16.7% year-over-year"
+    },
+    {
+     "title": "Pending home sales decreased 4.7% in October 2026 (index level)",
+     "publisher": "National Association of REALTORS",
+     "url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
+     "date": "2026-11-18",
+     "quote": "The U.S. Pending Home Sales Index was 63.0, down 4.7% month-over-month."
+    },
+    {
+     "title": "Pending home sales decreased 4.7% in October 2026 (index base)",
+     "publisher": "National Association of REALTORS",
+     "url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
+     "date": "2026-11-18",
+     "quote": "An index of 100 is equal to the average level of contract activity during 2001, which was the first year to be examined."
+    },
+    {
+     "title": "Pending home sales decreased 4.7% in October 2026 (definition)",
+     "publisher": "National Association of REALTORS",
+     "url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
+     "date": "2026-11-18",
+     "quote": "A sale is listed as pending when the contract has been signed but the transaction has not closed,"
+    },
+    {
+     "title": "Pending home sales decreased 4.7% in October 2026 (timing)",
+     "publisher": "National Association of REALTORS",
+     "url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
+     "date": "2026-11-18",
+     "quote": "though the sale usually is finalized within one or two months of signing."
+    },
+    {
+     "title": "NAR: Pending home sales fell in October",
+     "publisher": "ABA Banking Journal",
+     "url": "https://bankingjournal.aba.com/2026/11/nar-pending-home-sales-fell-in-october/",
+     "date": "2026-11-18",
+     "quote": "Pending home sales in October decreased by 4.7% month-over-month and 16.7% year-over-year"
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$160,000",
+     "calc": "illustrative loan amount"
+    },
+    {
+     "figure": "$250,000",
+     "calc": "illustrative ARV"
+    },
+    {
+     "figure": "$230,000",
+     "calc": "illustrative lower sale price"
+    },
+    {
+     "figure": "64 percent",
+     "calc": "160000/250000 = 0.64"
+    },
+    {
+     "figure": "69.6 percent",
+     "calc": "160000/230000 = 0.69565 -> 69.6"
+    }
+   ],
+   "status": "queued",
+   "buffer_id": "6b0cb8ef29c771e720ea9ca7"
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-02T12:47:00-05:00",
+   "topic": "vaulted-inquiry-screen-verdict",
+   "kind": "product",
+   "text": "You open a new inquiry email. Before the borrower story, what do you need to know first? Whether the deal fits your own rules.\n\nIn Vaulted, the owner sets states, loan types, amount range, max LTV or LTC and minimum experience in Settings. Each inquiry card then shows a pass or fail screen against them, and the inquiry email includes a one-line verdict.\n\nSo a first read of an inquiry can start with the screen result. The story, the numbers and the follow-up questions can come after.\n\nWrite the rules down once, then read every inquiry against them.\n\nvaultedonline.com",
+   "alt": "Schematic graphic. Left card: criteria set once in Settings (states, loan types, amount range, max LTV or LTC, minimum experience). An arrow leads to two cards: the inquiry card with a pass or fail screen, and the inquiry email with a one-line verdict.",
+   "image": "images/2026-12-02/1247-fb-vaulted-inquiry-screen-verdict.png",
+   "sources": [
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "The owner sets states, loan types, amount range, max LTV/LTC and minimum experience in Settings."
+    },
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "Each inquiry card shows a pass/fail screen against them, and the inquiry email includes a one-line verdict."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "five criteria listed on graphic",
+     "calc": "len(['States','Loan types','Amount range','Max LTV or LTC','Minimum experience']) = 5 (count of items in the source quote; not printed as a number)"
+    }
+   ],
+   "status": "queued",
+   "buffer_id": "6b0cb8f0f3fb62025679ed70"
+  },
+  {
+   "channel": "li",
+   "slot_local": "2026-12-02T17:09:00-05:00",
+   "topic": "vaulted-file-retention-lender-view",
+   "kind": "product",
+   "text": "A borrower uploads a document on the first day of a loan. Will it still be there when the loan ends?\n\nIn Vaulted, documents uploaded for a request are deleted one year after upload. A daily scheduled job runs the deletion. Closing an account deletes all of them.\n\nSo the retention clock starts at upload, not at closing. A loan that runs longer than one year can outlast its own paperwork.\n\nLenders may want to check their own record keeping requirements.",
+   "alt": "Graphic titled Will the file outlast the loan. A schematic, not to scale, compares a loan term bar with a shorter bar showing an uploaded file kept for one year and then deleted. Cards note the clock starts at upload and that closing an account deletes all uploaded files.",
+   "image": "images/2026-12-02/1709-li-vaulted-file-retention-lender-view.png",
+   "sources": [
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "Deleted one year after upload by the daily cron. Closing an account deletes them all."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "one year",
+     "calc": "from source quote: deleted one year after upload; no arithmetic"
+    },
+    {
+     "figure": "loan longer than one year (graphic bar)",
+     "calc": "illustrative schematic, not to scale; no numeric value used"
+    }
+   ],
+   "status": "queued",
+   "buffer_id": "6b0cb901ccd88670283eefd5"
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-02T17:27:00-05:00",
+   "topic": "loan-file-notes-vs-documents",
+   "kind": "product+education",
+   "text": "A loan file holds 12 documents. Does it hold the whole story?\n\nOne state banking department says a loan file should tell the complete story of the brokering, lending and/or servicing process, including information kept solely electronically in a servicing system. Fannie Mae's Selling Guide says a loan file includes all records needed to service the loan.\n\nLenders can ask whether calls and promises belong in that story too.\n\nVaulted has team-only notes on each loan. A boundary test checks that no borrower or investor code reads them.\n\nNotes and documents can sit side by side.\n\nvaultedonline.com",
+   "alt": "Two cards side by side. Left: an illustrative loan file of 12 documents, such as promissory note, title policy and payment history. Right: three team-only notes on a loan, a call, a promise and a concern. Panel: team-only notes on each loan.",
+   "image": "images/2026-12-02/1727-fb-loan-file-notes-vs-documents.png",
+   "sources": [
+    {
+     "title": "What documents are required to be kept in a loan file for examination purposes",
+     "publisher": "New Hampshire Banking Department (banking.nh.gov)",
+     "url": "https://www.banking.nh.gov/node/301",
+     "date": "2026-11-29",
+     "quote": "The loan file should tell the complete story of the brokering, lending and/or servicing process. This also includes information that may be kept solely electronically in a processing or servicing system."
+    },
+    {
+     "title": "A2-4.1-01, Establishing Loan Files",
+     "publisher": "Fannie Mae Selling Guide",
+     "url": "https://selling-guide.fanniemae.com/sel/a2-4.1-01/establishing-loan-files",
+     "date": "2024-09-04",
+     "quote": "The loan file includes all records needed to service the loan"
+    },
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "Team-only notes on each loan. A boundary test proves that no borrower or investor code reads them."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "12",
+     "calc": "illustrative: a file of 12 documents, chosen by us; 12 chips in a 4x3 grid on the graphic"
+    }
+   ],
+   "status": "queued",
+   "buffer_id": "6b0cb8f0fdca5b489413f2d6"
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-03T08:25:00-05:00",
+   "topic": "borrower-experience-tiers",
+   "kind": "evergreen",
+   "text": "Three borrowers want the same loan on a $245,000 purchase. They have 0, 3 and 10 completed deals.\n\nOne lender's published guide ties leverage to completed flips in the last 3 years. 0 flips: lower leverage and stricter pricing. 1 to 4: moderate leverage. 5 or more: higher leverage.\n\nIllustrative advances of 58, 72 and 86 percent of price would be $142,100, $176,400 and $210,700. The borrower brings $102,900, $68,600 or $34,300.\n\nA lender can tier by track record, and less experience may mean more borrower equity. Where the lines fall varies by lender.\n\nvaultedonline.com",
+   "alt": "Three cards compare borrowers with 0, 3 and 10 completed deals on a $245,000 purchase. Illustrative advances of 58, 72 and 86 percent of price are $142,100, $176,400 and $210,700, so the borrower brings $102,900, $68,600 or $34,300.",
+   "image": "images/2026-12-03/0825-fb-borrower-experience-tiers.png",
+   "sources": [
+    {
+     "title": "Fix & Flip Lending for Repeat Investors: How Experience Shapes Loan Terms",
+     "publisher": "RCN Capital",
+     "url": "https://rcncapital.com/blog/fix-flip-lending-for-repeat-investors-how-experience-shapes-loan-terms",
+     "date": "2026-02-20",
+     "quote": "5+ completed flips (last 3 years): Higher purchase leverage, full rehab funding, ARV caps around 70-75%; 1-4 completed flips: Moderate leverage, tighter ARV assumptions; 0 completed flips: Lower leverage, stricter pricing, and higher liquidity requirements"
+    },
+    {
+     "title": "Hard money loan requirements guide",
+     "publisher": "Biz2Credit",
+     "url": "https://www.biz2credit.com/hard-money-loans/requirements-guide",
+     "date": "2026-06-08",
+     "quote": "lenders require borrowers to pay 20% to 30% for investment property deals, have higher equity value for inexperienced investors, or have additional reserves for large renovation projects"
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$245,000",
+     "calc": "illustrative purchase price chosen by author"
+    },
+    {
+     "figure": "0, 3 and 10 completed deals",
+     "calc": "illustrative borrowers chosen per assignment"
+    },
+    {
+     "figure": "58, 72 and 86 percent",
+     "calc": "illustrative advance percentages chosen by author (not from a source)"
+    },
+    {
+     "figure": "$142,100",
+     "calc": "245000*58//100 = 142100"
+    },
+    {
+     "figure": "$102,900",
+     "calc": "245000-142100 = 102900"
+    },
+    {
+     "figure": "$176,400",
+     "calc": "245000*72//100 = 176400"
+    },
+    {
+     "figure": "$68,600",
+     "calc": "245000-176400 = 68600"
+    },
+    {
+     "figure": "$210,700",
+     "calc": "245000*86//100 = 210700"
+    },
+    {
+     "figure": "$34,300",
+     "calc": "245000-210700 = 34300"
+    }
+   ],
+   "status": "queued",
+   "buffer_id": "6b0ed02def034cb13bea3875"
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-03T12:47:00-05:00",
+   "topic": "vaulted-tax-csv-accountant",
+   "kind": "product",
+   "text": "Where will your accountant's year-end numbers come from?\n\nVaulted has an owner-only Year-end tax page, found under Tools. It shows interest received on each loan, the 1098 figures, and distributions for each investor. There are CSV downloads for the accountant.\n\nThe page does not decide which forms are required. Lenders can ask their accountant what to send, review the per-loan and per-investor lines before the calendar turns, and look over the totals together before January.\n\nvaultedonline.com",
+   "alt": "Three cards: interest received on each loan, including the 1098 figures; distributions for each investor; and CSV downloads for the accountant. A note says the page does not decide which forms are required.",
+   "image": "images/2026-12-03/1247-fb-vaulted-tax-csv-accountant.png",
+   "sources": [
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "Owner-only `/tax` page (\"Year-end tax\" under Tools)."
+    },
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "Per-loan interest received (the 1098 figures) and per-investor distributions."
+    },
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "CSV downloads for the accountant. It doesn't decide which forms are required."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "1, 2, 3",
+     "calc": "step numbers on the graphic show reading order only; no calculation"
+    }
+   ],
+   "status": "queued",
+   "buffer_id": "6b0ed02def034cb13bea38c1"
+  },
+  {
+   "channel": "li",
+   "slot_local": "2026-12-03T15:40:00-05:00",
+   "topic": "loan-loss-reserve-basics",
+   "kind": "evergreen",
+   "text": "A lender with a $5,000,000 loan portfolio may want to plan for the possibility that some loans will not be paid in full. A loan loss reserve is one way to plan for that.\n\nLong-standing bank guidance describes the allowance as an estimate of loans an institution will probably be unable to collect. Illustrative example: a 1.5 percent reserve is $75,000. If a $22,000 loss is charged off against it, $53,000 remains. A provision can then restore the reserve to the level management wants.\n\nWhether a private lender keeps a reserve varies by lender. This is education, not accounting advice.",
+   "alt": "Bar chart of an illustrative loan loss reserve: a 1.5 percent reserve on a $5,000,000 portfolio is $75,000. A $22,000 loss charged off against it leaves $53,000. Setup card shows the arithmetic.",
+   "image": "images/2026-12-03/1540-li-loan-loss-reserve-basics.png",
+   "sources": [
+    {
+     "title": "Interagency Policy Statement on the Allowance for Loan and Lease Losses",
+     "publisher": "Federal Reserve Board",
+     "url": "https://www.federalreserve.gov/frrs/guidance/interagency-policy-statement-allowance-for-loan-and-lease-losses.htm",
+     "date": "2026-11-29",
+     "quote": "an estimate of the current amount of loans that it is probable the institution will be unable to collect; \"charge or credit the PLLL to bring the ALLL to an appropriate level as of each evaluation date.\" (page undated, accessed 2026-11-29)"
+    },
+    {
+     "title": "Comptroller's Handbook, Allowances for Credit Losses, Version 2.0",
+     "publisher": "Office of the Comptroller of the Currency",
+     "url": "https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/allowances-for-credit-losses/pub-ch-allowances-credit-losses.pdf",
+     "date": "2026-07-01",
+     "quote": "Financial asset charge-offs should generally be debited to ACLs. PCL expense should be recognized on the income statement immediately to restore the ACLs"
+    },
+    {
+     "title": "Section 3.2 Loans",
+     "publisher": "FDIC, Risk Management Manual of Examination Policies",
+     "url": "https://www.fdic.gov/regulations/safety/manual/section3-2.pdf",
+     "date": "2026-11-29",
+     "quote": "When an ALLL is deemed inadequate, management will be required to increase the provision for loan and lease loss expense sufficiently to restore the ALLL. (page undated, accessed 2026-11-29)"
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$5,000,000",
+     "calc": "illustrative portfolio size"
+    },
+    {
+     "figure": "1.5 percent",
+     "calc": "illustrative reserve rate"
+    },
+    {
+     "figure": "$75,000",
+     "calc": "5000000*0.015 = 75000.0"
+    },
+    {
+     "figure": "$22,000",
+     "calc": "illustrative loss charged off"
+    },
+    {
+     "figure": "$53,000",
+     "calc": "75000-22000 = 53000"
+    }
+   ],
+   "status": "queued",
+   "buffer_id": "6b0cb90229c771e720eaab38"
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-03T17:27:00-05:00",
+   "topic": "hazard-insurance-lapse-basics",
+   "kind": "evergreen",
+   "text": "A $320,000 property goes 30 days without hazard insurance.\n\nOne source says a claim dated inside the gap stays uncovered even if the policy is reinstated later. Paying the overdue premium protects going forward, not backward.\n\nIllustrative math: a $2,555 yearly premium is $7 a day, so the 30 day gap skipped about $210 of premium. A loss in that window could go unpaid against $320,000 of collateral.\n\nLenders can check the expiration date, make sure they are listed on the policy, and request proof of renewal before it expires. Notice rules vary by state.\n\nvaultedonline.com",
+   "alt": "Bar showing one illustrative 365 day policy year with a 30 day gold gap and 335 days covered. Cards: $7 a day premium, $210 premium for the 30 day gap, $320,000 collateral value. Lenders can check expiration, mortgagee status and proof of renewal.",
+   "image": "images/2026-12-03/1727-fb-hazard-insurance-lapse-basics.png",
+   "sources": [
+    {
+     "title": "How long do I have until my homeowners insurance policy lapses for nonpayment?",
+     "publisher": "Insure.com",
+     "url": "https://www.insure.com/homeowners-insurance/policy-lapse-for-nonpayment/",
+     "date": "2026-07-29",
+     "quote": "so a claim dated inside the gap stays uncovered even if the same policy is reinstated a week later."
+    },
+    {
+     "title": "How long do I have until my homeowners insurance policy lapses for nonpayment?",
+     "publisher": "Insure.com",
+     "url": "https://www.insure.com/homeowners-insurance/policy-lapse-for-nonpayment/",
+     "date": "2026-07-29",
+     "quote": "Paying the overdue premium afterward protects you going forward but never backward,"
+    },
+    {
+     "title": "Your mortgage company is named on the policy",
+     "publisher": "Insure.com",
+     "url": "https://www.insure.com/homeowners-insurance/policy-lapse-for-nonpayment/",
+     "date": "2026-07-29",
+     "quote": "Your mortgage company is named on the policy and receives the same cancellation paperwork you do"
+    },
+    {
+     "title": "What happens to your mortgage if your home insurance is cancelled?",
+     "publisher": "The Baldwin Group",
+     "url": "https://baldwin.com/insights/what-happens-to-your-mortgage-if-your-home-insurance-is-cancelled/",
+     "date": "2026-04-02",
+     "quote": "Lenders regularly monitor home insurance policies tied to their loans. (Article also says the homeowner would be responsible for repairing or rebuilding after a disaster and the lender's collateral is no longer secure without coverage.)"
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$320,000",
+     "calc": "illustrative property value (assignment)"
+    },
+    {
+     "figure": "30 days",
+     "calc": "illustrative lapse length (assignment)"
+    },
+    {
+     "figure": "$2,555",
+     "calc": "illustrative yearly premium"
+    },
+    {
+     "figure": "$7 a day",
+     "calc": "2555/365 = 7.0"
+    },
+    {
+     "figure": "$210",
+     "calc": "7*30 = 210"
+    },
+    {
+     "figure": "335 days",
+     "calc": "365-30 = 335"
+    },
+    {
+     "figure": "365 days",
+     "calc": "days in an illustrative policy year"
+    }
+   ],
+   "status": "queued",
+   "buffer_id": "6b0ed02ea7818ac7b2d9256b"
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-04T08:00:00-05:00",
+   "topic": "insurance-cost-trend-2026",
+   "kind": "data",
+   "text": "Home insurance costs rose 12% in 2025 and another 2.2% in the first half of 2026, Insurify reported in September. Its national average is $3,012 a year.\n\nWhy a lender cares: insurance is part of the monthly carry. Take an illustrative $2,400 premium that renews 20% higher. That is $2,880, or $480 more a year, $40 more a month.\n\nIf a quote from origination day goes stale, the carry math can too. Lenders can ask for the current premium and run the numbers on that figure.\n\nvaultedonline.com",
+   "alt": "Light graphic. Three stat cards: home insurance costs up 12% in 2025, up 2.2% in the first half of 2026, national average $3,012 a year. Below, bars for an illustrative $2,400 premium renewing 20% higher at $2,880, a $480 yearly or $40 monthly increase.",
+   "image": "images/2026-12-04/0800-fb-insurance-cost-trend-2026.png",
+   "sources": [
+    {
+     "title": "Home insurance rates increase, first half 2026",
+     "publisher": "Insurify",
+     "url": "https://insurify.com/homeowners-insurance/insights/rates-increase-first-half-2026",
+     "date": "2026-09-15",
+     "quote": "Home insurance costs rose 12% in 2025, and the trend continued this year, with a 2.2% increase in the first half of 2026."
+    },
+    {
+     "title": "Home insurance national average cost",
+     "publisher": "Insurify",
+     "url": "https://insurify.com/homeowners-insurance/insights/rates-increase-first-half-2026",
+     "date": "2026-09-15",
+     "quote": "The national average cost of home insurance is $3,012 per year, according to Insurify data"
+    },
+    {
+     "title": "Homeowners insurance premiums (Bloomberg via Insurance Journal)",
+     "publisher": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/national/2026/03/18/862372.htm",
+     "date": "2026-03-18",
+     "quote": "Average premiums are projected to increase 4% ... after jumping 12% in 2025 (Insurify)."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$2,400 premium, +20%",
+     "calc": "illustrative inputs"
+    },
+    {
+     "figure": "$2,880",
+     "calc": "2400*1.20 = 2880"
+    },
+    {
+     "figure": "$480",
+     "calc": "2880-2400 = 480"
+    },
+    {
+     "figure": "$40",
+     "calc": "480/12 = 40"
+    }
+   ],
+   "status": "queued",
+   "buffer_id": "6b1021de29901c9f7bf640cb"
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-04T12:47:00-05:00",
+   "topic": "estoppel-certificate-basics",
+   "kind": "evergreen",
+   "text": "A borrower says the tenant pays $2,400 a month and holds a $2,400 deposit. How can a lender check?\n\nA tenant estoppel certificate is a form the tenant signs. Sources describe it as confirming the status of existing leases, including the rent payable, whether prepaid rent or security deposits have been paid, and any unresolved landlord defaults.\n\nLenders can compare it to the borrower's rent roll. If the tenant reports a different rent or no deposit, that gap can be resolved before closing.\n\nRequirements vary by jurisdiction and by lender. Education only, not legal advice.\n\nvaultedonline.com",
+   "alt": "Two cards compare a borrower rent roll and a tenant estoppel certificate, each showing illustrative $2,400 monthly rent and a $2,400 security deposit, with an equals sign. Below, three cards list what sources say a certificate can cover: rent, deposits, and lease status.",
+   "image": "images/2026-12-04/1247-fb-estoppel-certificate-basics.png",
+   "sources": [
+    {
+     "title": "What Is a Tenant Estoppel Certificate and Why Are They Used?",
+     "publisher": "Reinhart Boerner Van Deuren",
+     "url": "https://www.reinhartlaw.com/knowledge/tenant-estoppel-certificate-used/",
+     "date": "2008-09-14",
+     "quote": "The amount of rent payable by the tenant and whether any prepaid rent or security deposits have been paid;"
+    },
+    {
+     "title": "What Is a Tenant Estoppel Certificate and Why Are They Used? (status of leases)",
+     "publisher": "Reinhart Boerner Van Deuren",
+     "url": "https://www.reinhartlaw.com/knowledge/tenant-estoppel-certificate-used/",
+     "date": "2008-09-14",
+     "quote": "This confirms the status of existing leases for the purpose of providing additional security for the financial operation"
+    },
+    {
+     "title": "Tenant Estoppel Certificates: Understanding Their Role in Real Estate Transactions",
+     "publisher": "Blakes",
+     "url": "https://www.blakes.com/insights/tenant-estoppel-certificates-understanding-their-role-in-real-estate-transactions/",
+     "date": "2026-01-12",
+     "quote": "They typically confirm whether the lease is in good standing, the amount of rent payable, any unresolved landlord defaults, outstanding improvement allowances and other material lease details."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$2,400 rent",
+     "calc": "illustrative input chosen by author"
+    },
+    {
+     "figure": "$2,400 deposit",
+     "calc": "illustrative input chosen by author"
+    }
+   ],
+   "status": "queued",
+   "buffer_id": "6b1021dff4880db4f6211f9f"
+  },
+  {
+   "channel": "li",
+   "slot_local": "2026-12-04T14:00:00-05:00",
+   "topic": "vaulted-apply-guarantor-exit-plan",
+   "kind": "product",
+   "text": "A borrower sends an inquiry. Which answers would you want in hand before the first call?\n\nIn Vaulted, inquiries now include optional questions, including the entity name and type, the guarantor, the close-by date, the exit plan and the number of deals in the last 3 years.\n\nThe answers appear on the inquiry card and in the lender email. A converted inquiry uses the entity as the borrower name and fills in the exit plan.\n\nLenders can read those answers first and use the call to ask about what is missing.",
+   "alt": "Schematic graphic titled Read the answers first, then make the call. Four cards list optional apply page questions: person or entity with name, type and guarantor; exit plan; deals in last 3 years; close-by date. A panel says answers show on the inquiry card and in the lender email.",
+   "image": "images/2026-12-04/1400-li-vaulted-apply-guarantor-exit-plan.png",
+   "sources": [
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "Optional questions added: Person or entity: name, type, guarantor. Property type and purpose. Close-by date and exit plan. Deals in the last 3 years."
+    },
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "The answers appear on the inquiry card and in the lender email."
+    },
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "A converted inquiry uses the entity as the borrower name and fills in the exit plan."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "3 (years)",
+     "calc": "taken verbatim from the backlog phrase 'Deals in the last 3 years'; no computation"
+    }
+   ],
+   "status": "queued",
+   "buffer_id": "6b0cb903ccd88670283ef08a"
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-04T17:27:00-05:00",
+   "topic": "vaulted-dashboard-rate-ltv-readout",
+   "kind": "product+education",
+   "text": "Three loans: $100,000 at 11 percent, $200,000 at 12 percent, $300,000 at 10 percent. What is the portfolio rate?\n\nThe simple average of the rates is 11 percent. Weighted by balance, annual interest is $11,000 plus $24,000 plus $30,000, or $65,000, on $600,000 lent. That is 10.83 percent.\n\nThe largest loan carries the lowest rate, so it pulls the portfolio rate down.\n\nVaulted dashboard analytics includes a chart and a year-to-date tile, plus a rate and an LTV.\n\nA lender can read that rate and LTV on the same dashboard, and weight each loan by its balance.\n\nvaultedonline.com",
+   "alt": "Three illustrative loans: $100,000 at 11 percent, $200,000 at 12 percent, $300,000 at 10 percent. Simple average rate 11.00 percent; weighted by balance 10.83 percent ($65,000 interest on $600,000). Note: Vaulted dashboard analytics includes a rate and an LTV.",
+   "image": "images/2026-12-04/1727-fb-vaulted-dashboard-rate-ltv-readout.png",
+   "sources": [
+    {
+     "title": "Vaulted product backlog",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "Dashboard analytics (PR #57, Nov 7, deployed `62517a8`): checked live. Both pages show an 11.14% rate and 60.0% LTV, and the chart totals the YTD tile ($99,497.93)."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$100,000 at 11 percent, $200,000 at 12 percent, $300,000 at 10 percent",
+     "calc": "illustrative inputs from assignment"
+    },
+    {
+     "figure": "$11,000",
+     "calc": "100000*0.11 = 11000.0"
+    },
+    {
+     "figure": "$24,000",
+     "calc": "200000*0.12 = 24000.0"
+    },
+    {
+     "figure": "$30,000",
+     "calc": "300000*0.10 = 30000.0"
+    },
+    {
+     "figure": "$65,000",
+     "calc": "11000+24000+30000 = 65000"
+    },
+    {
+     "figure": "$600,000",
+     "calc": "100000+200000+300000 = 600000"
+    },
+    {
+     "figure": "10.83 percent",
+     "calc": "65000/600000*100 = 10.8333"
+    },
+    {
+     "figure": "11 percent / 11.00%",
+     "calc": "(11+12+10)/3 = 11.0"
+    },
+    {
+     "figure": "PR 57, Nov 7 2026",
+     "calc": "graphic footnote reference from backlog quote, no arithmetic"
+    }
+   ],
+   "status": "queued",
+   "buffer_id": "6b11735c856820aba05aa748"
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-05T09:32:00-05:00",
+   "topic": "realtor-inventory-nov-2026",
+   "kind": "data",
+   "text": "Active listings hit 1,183,500 in October, up 7.4 percent from a year earlier, Realtor.com reports. About 20.5 percent of those listings had a price cut, and homes under contract fell 10.5 percent year over year.\n\nWhat it means for a flip exit: more listings can mean more competition for the buyer a borrower needs. National data does not set a local timeline, but a lender can test a longer hold.\n\nIllustrative: a $230,000 loan at 12 percent interest-only costs $2,300 a month. A 90 day hold is $6,900. Each extra 30 days adds $2,300.\n\nvaultedonline.com",
+   "alt": "Light infographic of Realtor.com October 2026 data: 1,183,500 active listings, up 7.4 percent; 20.5 percent with price cuts; homes under contract down 10.5 percent. Illustrative interest on a $230,000 loan at 12 percent: $2,300 a month, $6,900 for 90 days.",
+   "image": "images/2026-12-05/0932-fb-realtor-inventory-nov-2026.png",
+   "sources": [
+    {
+     "title": "Active Inventory Grows as Sellers Keep Homes on the Market: Realtor.com October Housing Report",
+     "publisher": "Realtor.com (via PR Newswire/Finviz)",
+     "url": "https://finviz.com/news/415117/active-inventory-grows-as-sellers-keep-homes-on-the-market-realtorcom-october-housing-report",
+     "date": "2026-11-04",
+     "quote": "Despite fewer new listings, active inventory reached 1,183,500 homes, up 7.4% year over year. 20.5% of active listings saw their prices reduced in October, down 0.3 percentage points from the prior month. the number of homes under contract fell 10.5% year over year."
+    },
+    {
+     "title": "October housing inventory grows as buyer demand cools",
+     "publisher": "Mortgage Professional America",
+     "url": "https://www.mpamag.com/us/mortgage-industry/market-updates/october-housing-inventory-grows-as-buyer-demand-cools/596210",
+     "date": "2026-11-04",
+     "quote": "Active inventory grew 7.4% year over year to 1,183,500 homes nationally; the preliminary share of active listings with price cuts reached 20.5%; Homes under contract fell 10.5%."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$230,000 at 12 percent",
+     "calc": "illustrative input"
+    },
+    {
+     "figure": "$2,300",
+     "calc": "230000*0.12/12 = 2300.0"
+    },
+    {
+     "figure": "$6,900",
+     "calc": "230000*0.12/12*3 = 6900.0"
+    },
+    {
+     "figure": "90 day hold",
+     "calc": "illustrative input; 90/30 = 3 months"
+    },
+    {
+     "figure": "30 days",
+     "calc": "each extra 30 days = one month = $2,300"
+    }
+   ],
+   "status": "queued",
+   "buffer_id": "6b11735db513ce2087206d39"
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-05T13:47:00-05:00",
+   "topic": "rent-roll-review-basics",
+   "kind": "evergreen",
+   "text": "A seller shows a rent roll for an 8-unit building: 7 units occupied, $1,150 average rent. What can a lender check?\n\nA rent roll is a record of a property's occupancy and the rental income it can generate. 7 x $1,150 = $8,050 a month, $96,600 a year.\n\nFannie Mae's multifamily guide describes a lease audit, which validates lease terms against the rent roll. One way to confirm rent collections is at least 3 months of bank statements showing deposits. A lender can ask about lower deposits.\n\nA rent roll is a claim. Leases and deposits are the proof.\n\nvaultedonline.com",
+   "alt": "Graphic titled Reading a rent roll, before you lend on it. Illustrative example: 7 occupied units x $1,150 = $8,050 a month, $96,600 a year. Three cards: lease audit, at least 3 months of bank statements, then compare deposits to the roll.",
+   "image": "images/2026-12-05/1347-fb-rent-roll-review-basics.png",
+   "sources": [
+    {
+     "title": "401.03 Validating Rent Collections, Bad Debt, and Secondary Income (Multifamily Selling and Servicing Guide)",
+     "publisher": "Fannie Mae",
+     "url": "https://mfguide.fanniemae.com/fnmf-pdf/download/22181",
+     "date": "2026-11-16",
+     "quote": "compile a lease audit form or record to validate the lease terms against the Property's rent roll; and ... at least 3 months of bank statements confirming the rent deposits; or"
+    },
+    {
+     "title": "What is a rent roll",
+     "publisher": "J.P. Morgan",
+     "url": "https://www.jpmorgan.com/insights/real-estate/payments/what-is-a-rent-roll",
+     "date": "2024-11-18",
+     "quote": "A rent roll provides a record of a multifamily property's occupancy and the rental income it can generate."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "8 units, 7 occupied, $1,150",
+     "calc": "illustrative inputs chosen from assignment"
+    },
+    {
+     "figure": "$8,050",
+     "calc": "7*1150 = 8050"
+    },
+    {
+     "figure": "$96,600",
+     "calc": "8050*12 = 96600"
+    }
+   ],
+   "status": "queued",
+   "buffer_id": "6b11735ea4f6933b6cbf392d"
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-05T17:27:00-05:00",
+   "topic": "property-inspection-pre-funding-basics",
+   "kind": "evergreen",
+   "text": "Does anyone look at the house before a $130,000 purchase loan funds?\n\nOne private lending blog says many hard money lenders require a certified home inspection in due diligence. It can find structural, electrical or plumbing problems.\n\nFor multifamily loans, Fannie Mae's guide has an inspector confirm whether sampled units are occupied or vacant.\n\nIllustrative: an inspection finds $13,500 of repairs and the price is cut to $116,500. A 70 percent loan on price drops from $91,000 to $81,550.\n\nEyes on the property can change the file before money moves. Requirements vary.\n\nvaultedonline.com",
+   "alt": "Worked example, illustrative: a $130,000 price with a 70 percent loan of $91,000 becomes a $116,500 price and an $81,550 loan after an inspection finds $13,500 of repairs. Cards list what inspection can show: condition, unit status, cost to fix.",
+   "image": "images/2026-12-05/1727-fb-property-inspection-pre-funding-basics.png",
+   "sources": [
+    {
+     "title": "Certified Home Inspections: A Critical Step In Funding Hard Money Loans",
+     "publisher": "HardMoneyHome.com",
+     "url": "https://hardmoneyhome.com/blog/?p=876",
+     "date": "2023-10-26",
+     "quote": "Many hard money lenders require a certified home inspection as part of their due diligence process. These could range from structural deficiencies, electrical problems, plumbing issues, to mold or pest infestations. If significant issues are uncovered, you can use this information to renegotiate the terms of the deal."
+    },
+    {
+     "title": "Physical Inspections (Section 402.01 A)",
+     "publisher": "Fannie Mae Multifamily Selling and Servicing Guide",
+     "url": "https://mfguide.fanniemae.com/node/22191",
+     "date": "2026-11-29 (accessed; page undated)",
+     "quote": "confirms the status of all units selected for inspection below (e.g., whether occupied or vacant), per a current rent roll;"
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$130,000",
+     "calc": "illustrative purchase price chosen from assignment"
+    },
+    {
+     "figure": "$13,500",
+     "calc": "illustrative repair finding chosen by author"
+    },
+    {
+     "figure": "70 percent",
+     "calc": "illustrative loan to price ratio chosen by author"
+    },
+    {
+     "figure": "$116,500",
+     "calc": "130000 - 13500 = 116500"
+    },
+    {
+     "figure": "$91,000",
+     "calc": "0.70 * 130000 = 91000"
+    },
+    {
+     "figure": "$81,550",
+     "calc": "0.70 * 116500 = 81550"
+    }
+   ],
+   "status": "queued",
+   "buffer_id": "6b11735e50865cf0573efc7d"
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-06T10:15:00-05:00",
+   "topic": "census-construction-spending-oct-2026",
+   "kind": "data",
+   "text": "Census reported October construction spending on December 1. Private residential ran at a seasonally adjusted annual rate of $864.9 billion, up 3.1 percent from September but 6.2 percent below a year ago. Both can be true.\n\nNAHB says remodeling rose 9.5 percent in October yet stayed 10.3 percent below last year.\n\nIllustrative index: 100 a year ago, 82 last month. A 9.5 percent rise gives 89.8, still 10.2 percent below.\n\nLenders reading market data can check whether a headline compares to last month or last year. A monthly gain is not always a recovery.\n\nvaultedonline.com",
+   "alt": "Two cards show private residential construction spending in October 2026 up 3.1 percent from September but down 6.2 percent from a year ago. Bars show an illustrative index: 100 a year ago, 82 last month, 89.8 after a 9.5 percent rise.",
+   "image": "images/2026-12-06/1015-fb-census-construction-spending-oct-2026.png",
+   "sources": [
+    {
+     "title": "Monthly Construction Spending, October 2026",
+     "publisher": "U.S. Census Bureau",
+     "url": "https://www.census.gov/construction/c30/current/index.html",
+     "date": "2026-12-01",
+     "quote": "Residential construction was at a seasonally adjusted annual rate of $864.9 billion in October, 3.1 percent (\u00b11.3 percent) above the revised September estimate of $838.9 billion."
+    },
+    {
+     "title": "Private Residential Construction Increases as Remodeling Rebounds",
+     "publisher": "National Association of Home Builders (Eye On Housing)",
+     "url": "https://eyeonhousing.org/2026/12/private-residential-construction-increases-as-remodeling-rebounds/",
+     "date": "2026-12-02",
+     "quote": "Despite the monthly gain, remodeling spending remained 10.3% below its level last year. The increase in spending was driven entirely by remodeling, which rose 9.5% in October. Private residential construction spending came in at a seasonally adjusted annual rate (SAAR) of $864.9 billion in October, up 3.1% from the revised September estimate, but 6.2% lower than a year ago."
+    },
+    {
+     "title": "Home Renovations Lift Construction Spending as New Builds Slip",
+     "publisher": "The Mortgage Reports",
+     "url": "https://themortgagereports.com/138018/construction-spending-renovations-october-2026",
+     "date": "2026-12-02",
+     "quote": "Private residential spending: $864.9 billion, up 3.1% from September and down 6.2% from a year earlier"
+    }
+   ],
+   "derived": [
+    {
+     "figure": "100, 82 (index)",
+     "calc": "illustrative inputs chosen by author"
+    },
+    {
+     "figure": "89.8",
+     "calc": "82 * 1.095 = 89.79"
+    },
+    {
+     "figure": "10.2 percent",
+     "calc": "100 - 89.79 = 10.21"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-06T13:47:00-05:00",
+   "topic": "assumption-vs-novation-basics",
+   "kind": "evergreen",
+   "text": "A borrower hands off a $270,000 loan at 8 percent. What must the lender approve?\n\nIn an assumption, a new person takes over the existing loan. If terms stay as they are, interest still runs $1,800 a month. The lender may check the new person's credit and income. The original borrower is released in some assumptions, not all.\n\nA novation substitutes a new party and excuses the old one. Both original parties must agree.\n\nLenders can ask two questions: does the new borrower qualify, and is the old one released? Varies by state and lender. Not legal advice.\n\nvaultedonline.com",
+   "alt": "Comparison graphic. An illustrative $270,000 loan at 8 percent costs $1,800 a month in interest. Assumption: a new person takes over the existing loan, the lender may check credit and income, original borrower released in some cases. Novation: a new party is substituted, the old one excused, both original parties must agree.",
+   "image": "images/2026-12-06/1347-fb-assumption-vs-novation-basics.png",
+   "sources": [
+    {
+     "title": "Avoiding Foreclosure: Can Someone Else Assume (Take Over) the Mortgage?",
+     "publisher": "Nolo",
+     "url": "https://www.nolo.com/legal-encyclopedia/avoiding-foreclosure-can-someone-else-assume-take-over-the-mortgage.html",
+     "date": "2023-03-21",
+     "quote": "The lender will probably run a credit check on the buyer and verify the buyer's employment and income. In some assumptions, the lender will release the original borrower from the obligation created by the promissory note. When the new owner assumes the loan, that person becomes responsible for the mortgage debt."
+    },
+    {
+     "title": "Assuming a Mortgage",
+     "publisher": "Justia",
+     "url": "https://justia.com/foreclosure/alternatives-to-foreclosure/assuming-a-mortgage",
+     "date": "2026-11-29 (accessed; page undated)",
+     "quote": "However, the new owner will need to establish their eligibility to assume the mortgage and get approval from the lender. This involves passing a credit check and providing proof of employment, among other things. Sometimes the lender releases the original homeowner entirely, but more often it does not."
+    },
+    {
+     "title": "novation",
+     "publisher": "Cornell Law School Legal Information Institute (Wex)",
+     "url": "https://www.law.cornell.edu/wex/novation",
+     "date": "2023-08-01",
+     "quote": "A novation is an agreement made between two contracting parties to allow for the substitution of a new party for an existing one. The original contracting party who is replaced by the new party with the novation is excused by the novation. Both original contracting parties must agree to the novation."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$270,000 and 8 percent",
+     "calc": "illustrative inputs chosen from assignment"
+    },
+    {
+     "figure": "$1,800",
+     "calc": "270000*0.08/12 = 1800.0 monthly interest, illustrative"
+    }
+   ],
+   "status": "held",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-06T17:27:00-05:00",
+   "topic": "cost-to-complete-estimate-basics",
+   "kind": "evergreen",
+   "text": "A rehab has an $86,000 budget and $49,000 already spent. That leaves $37,000. Then the contractor says finishing will cost $42,500.\n\nThat is a $5,500 gap, and it is better to see it before the next draw than after.\n\nThe check compares two numbers: money left to fund and the estimated cost of the work left. A federal NCUA guide for construction loans says an inspector will determine if the remaining budget is sufficient to complete the project.\n\nIf the gap is real, a lender can ask who covers it before releasing more. Terms vary by lender.\n\nvaultedonline.com",
+   "alt": "Illustrative rehab drawn to scale. An $86,000 budget splits into $49,000 spent and $37,000 left. The estimated cost to finish is $42,500, so the $37,000 left covers it with a $5,500 gap. A panel shows $42,500 minus $37,000 equals $5,500.",
+   "image": "images/2026-12-06/1727-fb-cost-to-complete-estimate-basics.png",
+   "sources": [
+    {
+     "title": "Examiner's Guide: Construction and Development Loans",
+     "publisher": "NCUA (National Credit Union Administration)",
+     "url": "https://publishedguides.ncua.gov/examiner/Content/ExaminersGuide/Loans/Commercial&MBL/CandD_Loans.htm",
+     "date": "2016-11-25",
+     "quote": "The inspector will determine if: Remaining budget is sufficient to complete the project"
+    },
+    {
+     "title": "Construction Lending 101",
+     "publisher": "Scotsman Guide",
+     "url": "https://www.scotsmanguide.com/Commercial/Articles/2015/02/Construction-Lending-101",
+     "date": "2023-02-08",
+     "quote": "the lender no longer believes that the undisbursed loan proceeds will be sufficient to complete the project"
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$86,000",
+     "calc": "illustrative total rehab budget"
+    },
+    {
+     "figure": "$49,000",
+     "calc": "illustrative amount spent"
+    },
+    {
+     "figure": "$42,500",
+     "calc": "illustrative contractor estimate to finish"
+    },
+    {
+     "figure": "$37,000",
+     "calc": "86000-49000 = 37000"
+    },
+    {
+     "figure": "$5,500",
+     "calc": "42500-37000 = 5500"
+    }
+   ],
+   "status": "held",
+   "buffer_id": null
+  }
+ ]
 }
