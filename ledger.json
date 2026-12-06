@@ -4170,6 +4170,481 @@
     "https://eyeonhousing.org/2026/12/private-residential-construction-increases-as-remodeling-rebounds/",
     "https://themortgagereports.com/138018/construction-spending-renovations-october-2026"
    ]
+  },
+  {
+   "key": "assignment-of-mortgage-recording-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-06",
+   "title": "assignment-of-mortgage-recording-basics",
+   "figures": [
+    "3 steps"
+   ],
+   "sources": [
+    "https://www.nolo.com/legal-encyclopedia/foreclosure-defenses-was-there-proper-assignment-the-mortgage.html",
+    "https://www.quickenloans.com/learn/assignment-of-mortgage"
+   ]
+  },
+  {
+   "key": "vaulted-li-maturity-alerts",
+   "channels": [
+    "li"
+   ],
+   "date": "2026-12-06",
+   "title": "vaulted-li-maturity-alerts",
+   "figures": [
+    "$375,000, 10 percent, 15 percent default, 365 day year",
+    "$102.74",
+    "$154.11",
+    "$3,082.19",
+    "$4,623.29",
+    "$1,541.10",
+    "30 days"
+   ],
+   "sources": [
+    "https://vaultedonline.com/insights/default-interest-and-late-fees"
+   ]
+  },
+  {
+   "key": "vaulted-draw-request-hard-stop",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-06",
+   "title": "vaulted-draw-request-hard-stop",
+   "figures": [],
+   "sources": [
+    "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw"
+   ]
+  },
+  {
+   "key": "budget-vs-actual-variance-example",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-06",
+   "title": "budget-vs-actual-variance-example",
+   "figures": [
+    "$180,000",
+    "$42,000",
+    "$47,800",
+    "$5,800",
+    "13.8 percent",
+    "3.2 percent",
+    "3"
+   ],
+   "sources": [
+    "https://vaultedonline.com"
+   ]
+  },
+  {
+   "key": "bls-construction-jobs-nov-2026",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-06",
+   "title": "bls-construction-jobs-nov-2026",
+   "figures": [
+    "3,700 = 3,400 + 300"
+   ],
+   "sources": [
+    "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+    "https://eyeonhousing.org/2026/12/u-s-labor-market-softens-in-november/",
+    "https://www.agc.org/news/2026/12/04/contractors-add-8000-jobs-november-industry-unemployment-rate-falls-record-november-low-32-politics"
+   ]
+  },
+  {
+   "key": "cmbs-delinquency-nov-2026",
+   "channels": [
+    "li"
+   ],
+   "date": "2026-12-06",
+   "title": "cmbs-delinquency-nov-2026",
+   "figures": [
+    "basis points",
+    "30 or more days"
+   ],
+   "sources": [
+    "https://www.connectcre.com/stories/cmbs-delinquencies-ease-downward-in-november-as-resolutions-predominate/",
+    "https://www.connectcre.com/stories/cmbs-delinquencies-ease-downward-in-november-as-resolutions-predominate/",
+    "https://finance.yahoo.com/real-estate/articles/cmbs-delinquency-rate-falls-14-172245123.html",
+    "https://finance.yahoo.com/real-estate/articles/cmbs-delinquency-rate-falls-14-172245123.html",
+    "https://yieldpro.com/2026/12/multifamily-cmbs-delinquency-rate-continues-rise-in-november/",
+    "https://yieldpro.com/2026/12/multifamily-cmbs-delinquency-rate-continues-rise-in-november/",
+    "https://wrenews.com/trepp-november-2026-cmbs-delinquency-7-73/"
+   ]
+  },
+  {
+   "key": "vaulted-inspection-records",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-06",
+   "title": "vaulted-inspection-records",
+   "figures": [],
+   "sources": [
+    "https://vaultedonline.com",
+    "https://vaultedonline.com"
+   ]
+  },
+  {
+   "key": "loan-status-categories-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-06",
+   "title": "loan-status-categories-basics",
+   "figures": [
+    "$250,000 and 11.5 percent",
+    "$2,395.83"
+   ],
+   "sources": [
+    "https://www.rocketmortgage.com/learn/what-is-mortgage-maturity-date",
+    "https://www.rocketmortgage.com/learn/what-is-mortgage-maturity-date",
+    "https://www.upstart.com/learn/delinquent-loans"
+   ]
+  },
+  {
+   "key": "pmms-dec3-2026",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-06",
+   "title": "pmms-dec3-2026",
+   "figures": [
+    "$375,000",
+    "$2,548",
+    "$2,294",
+    "$254",
+    "30 years"
+   ],
+   "sources": [
+    "https://www.freddiemac.com/pmms",
+    "https://www.freddiemac.com/pmms"
+   ]
+  },
+  {
+   "key": "vaulted-borrower-portal-draws",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-06",
+   "title": "vaulted-borrower-portal-draws",
+   "figures": [],
+   "sources": [
+    "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
+    "https://vaultedonline.com/security"
+   ]
+  },
+  {
+   "key": "vaulted-li-investor-reporting",
+   "channels": [
+    "li"
+   ],
+   "date": "2026-12-06",
+   "title": "vaulted-li-investor-reporting",
+   "figures": [
+    "$14,500",
+    "$500"
+   ],
+   "sources": [
+    "https://vaultedonline.com/insights/what-investors-expect-in-a-monthly-statement",
+    "https://vaultedonline.com/insights/what-investors-expect-in-a-monthly-statement",
+    "https://vaultedonline.com/insights/what-investors-expect-in-a-monthly-statement",
+    "https://vaultedonline.com/insights/what-investors-expect-in-a-monthly-statement",
+    "https://vaultedonline.com/insights/what-investors-expect-in-a-monthly-statement"
+   ]
+  },
+  {
+   "key": "investor-pro-rata-distribution-example",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-06",
+   "title": "investor-pro-rata-distribution-example",
+   "figures": [
+    "$120,000 loan; $60,000/$40,000/$20,000; $12,000 interest",
+    "50 percent",
+    "33.3 percent",
+    "16.7 percent",
+    "$6,000",
+    "$4,000",
+    "$2,000",
+    "100 percent / $12,000 total"
+   ],
+   "sources": [
+    "https://vaultedonline.com"
+   ]
+  },
+  {
+   "key": "lender-reserve-account-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-06",
+   "title": "lender-reserve-account-basics",
+   "figures": [
+    "$5,100 and $3,300",
+    "$8,400",
+    "$700",
+    "$1,400",
+    "12",
+    "one-sixth"
+   ],
+   "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-if-im-having-problems-with-my-escrow-or-impound-account-en-2082/",
+    "https://www.consumerfinance.gov/rules-policy/regulations/1024/17/-",
+    "https://www.law.cornell.edu/cfr/text/12/1024.17",
+    "https://www.consumerfinance.gov/rules-policy/regulations/1024/2021-08-31/5/",
+    "https://www.law.cornell.edu/cfr/text/12/1024.5"
+   ]
+  },
+  {
+   "key": "vaulted-portfolio-health",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-06",
+   "title": "vaulted-portfolio-health",
+   "figures": [
+    "two checks"
+   ],
+   "sources": [
+    "https://vaultedonline.com/",
+    "https://vaultedonline.com/",
+    "https://vaultedonline.com/",
+    "https://vaultedonline.com/glossary"
+   ]
+  },
+  {
+   "key": "federal-tax-lien-foreclosure-basics",
+   "channels": [
+    "li"
+   ],
+   "date": "2026-12-06",
+   "title": "federal-tax-lien-foreclosure-basics",
+   "figures": [
+    "30, 25, 120 days"
+   ],
+   "sources": [
+    "https://www.irs.gov/irm/part5/irm_05-012-004",
+    "https://www.irs.gov/node/31666",
+    "https://www.law.cornell.edu/uscode/text/26/7425",
+    "https://www.law.cornell.edu/uscode/text/28/2410"
+   ]
+  },
+  {
+   "key": "vaulted-borrower-communication-log",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-06",
+   "title": "vaulted-borrower-communication-log",
+   "figures": [
+    "log fields (date, channel, asked, next)"
+   ],
+   "sources": [
+    "https://vaultedonline.com"
+   ]
+  },
+  {
+   "key": "partial-payment-handling-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-06",
+   "title": "partial-payment-handling-basics",
+   "figures": [
+    "$4,900",
+    "$3,200",
+    "$1,700"
+   ],
+   "sources": [
+    "https://starfieldsmith.com/2026/04/best-practices-a-lenders-response-to-a-partial-cure/",
+    "https://starfieldsmith.com/2026/04/best-practices-a-lenders-response-to-a-partial-cure/",
+    "https://www.seyfarth.com/news-insights/key-considerations-for-default-noticesreservation-of-rights-letters-for-defaulted-commercial-mortgage-loans.html",
+    "https://www.californiamortgageassociation.org/2026/10/05/lender-beware-accepting-a-post-maturity-partial-payment/",
+    "https://www.californiamortgageassociation.org/2026/10/05/lender-beware-accepting-a-post-maturity-partial-payment/"
+   ]
+  },
+  {
+   "key": "vaulted-loan-payments-tracking",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-06",
+   "title": "vaulted-loan-payments-tracking",
+   "figures": [
+    "$250,000 at 12 percent",
+    "$82.19",
+    "$83.33",
+    "365 and 360"
+   ],
+   "sources": [
+    "https://vaultedonline.com/insights/day-count-conventions-private-lending",
+    "https://vaultedonline.com/insights/day-count-conventions-private-lending",
+    "https://vaultedonline.com/",
+    "https://vaultedonline.com/",
+    "https://vaultedonline.com/security",
+    "https://vaultedonline.com/"
+   ]
+  },
+  {
+   "key": "vaulted-li-loan-page-overview",
+   "channels": [
+    "li"
+   ],
+   "date": "2026-12-06",
+   "title": "vaulted-li-loan-page-overview",
+   "figures": [
+    "Closing is Friday, title in, payoff letter not, insurance binder",
+    "six stages"
+   ],
+   "sources": [
+    "https://vaultedonline.com",
+    "https://vaultedonline.com",
+    "https://vaultedonline.com"
+   ]
+  },
+  {
+   "key": "draw-request-package-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-06",
+   "title": "draw-request-package-basics",
+   "figures": [
+    "$35,000 draw",
+    "$210,000 holdback",
+    "one sixth"
+   ],
+   "sources": [
+    "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
+    "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
+    "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
+    "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
+    "https://vaultedonline.com/glossary"
+   ]
+  },
+  {
+   "key": "rehab-scope-vs-budget-sanity-check",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-06",
+   "title": "rehab-scope-vs-budget-sanity-check",
+   "figures": [
+    "$42,900",
+    "1,100",
+    "$39",
+    "$62",
+    "$68,200",
+    "$25,300",
+    "$23"
+   ],
+   "sources": [
+    "https://www.gracegeneralconstruction.com/construction-cost-per-square-foot-guide/",
+    "https://www.gracegeneralconstruction.com/construction-cost-per-square-foot-guide/",
+    "https://constructestimates.com/how-to-calculate-construction-cost-per-square-feet/"
+   ]
+  },
+  {
+   "key": "vaulted-lien-waiver-status",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-06",
+   "title": "vaulted-lien-waiver-status",
+   "figures": [],
+   "sources": [
+    "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
+    "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
+    "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
+    "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
+    "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
+    "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw"
+   ]
+  },
+  {
+   "key": "payoff-request-process-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-06",
+   "title": "payoff-request-process-basics",
+   "figures": [
+    "$90,000, 12 percent, 17 days",
+    "$30",
+    "$510",
+    "$60"
+   ],
+   "sources": [
+    "https://vaultedonline.com/insights/what-a-payoff-letter-should-show",
+    "https://vaultedonline.com/insights/day-count-conventions-private-lending",
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-a-payoff-amount-and-is-it-the-same-as-my-current-balance-en-205/"
+   ]
+  },
+  {
+   "key": "exit-fee-vs-prepayment-penalty-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-06",
+   "title": "exit-fee-vs-prepayment-penalty-basics",
+   "figures": [
+    "$700,000, 1 percent, 2 percent, six months, month 4, month 12",
+    "$7,000",
+    "$14,000",
+    "$0"
+   ],
+   "sources": [
+    "https://www.flowcap.com/glossary/exit-fee",
+    "https://www.flowcap.com/glossary/exit-fee",
+    "https://www.flowcap.com/glossary/exit-fee",
+    "https://www.chase.com/personal/mortgage/education/managing-your-mortgage/prepayment-penalty"
+   ]
+  },
+  {
+   "key": "vaulted-interest-reserve",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-06",
+   "title": "vaulted-interest-reserve",
+   "figures": [],
+   "sources": [
+    "https://vaultedonline.com/insights/interest-reserves-how-they-work",
+    "https://vaultedonline.com/insights/interest-reserves-how-they-work",
+    "https://vaultedonline.com/insights/interest-reserves-how-they-work",
+    "https://vaultedonline.com/insights/interest-reserves-how-they-work",
+    "https://vaultedonline.com/insights/interest-reserves-how-they-work",
+    "https://vaultedonline.com/insights/interest-reserves-how-they-work"
+   ]
+  },
+  {
+   "key": "reserve-balance-burn-down-example",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-06",
+   "title": "reserve-balance-burn-down-example",
+   "figures": [
+    "$200,000 loan, 12 percent, $24,000 reserve",
+    "$100,000 funded first, $50,000 more at month 3 and month 5",
+    "$2,000 a month",
+    "12 months",
+    "$1,000",
+    "$1,500",
+    "$15,000 left after six months",
+    "month 14 short",
+    "month-end balances 23,000 22,000 20,500 19,000 17,000 15,000 13,000 11,000 9,000 7,000 5,000 3,000 1,000"
+   ],
+   "sources": [
+    "https://vaultedonline.com/insights/interest-reserves-how-they-work",
+    "https://vaultedonline.com/insights/interest-reserves-how-they-work",
+    "https://vaultedonline.com/insights/interest-reserves-how-they-work"
+   ]
   }
  ]
 }

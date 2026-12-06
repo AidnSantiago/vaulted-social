@@ -31,8 +31,8 @@
      "calc": "illustrative sequence of three steps, no numeric inputs"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b15f152e73672f5f7cf431f"
   },
   {
    "channel": "li",
@@ -81,8 +81,8 @@
      "calc": "illustrative period"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b15f165e64ea5ccb4f22588"
   },
   {
    "channel": "fb",
@@ -102,8 +102,8 @@
     }
    ],
    "derived": [],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b15f153e73672f5f7cf4346"
   },
   {
    "channel": "fb",
@@ -152,8 +152,8 @@
      "calc": "draw number, illustrative"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b15f153ae5ec0475a7865fc"
   },
   {
    "channel": "fb",
@@ -192,8 +192,8 @@
      "calc": "3400+300 == 3700 (BLS Table B-1 SA changes -3.4k and -0.3k, rounded)"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b15f154e64ea5ccb4f220bc"
   },
   {
    "channel": "li",
@@ -264,8 +264,8 @@
      "calc": "definition quoted from Yield PRO"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b15f166e64ea5ccb4f2261d"
   },
   {
    "channel": "fb",
@@ -292,8 +292,8 @@
     }
    ],
    "derived": [],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b15f15416d4a81b5afe2183"
   },
   {
    "channel": "fb",
@@ -336,8 +336,8 @@
      "calc": "250000*0.115/12 = 2395.8333"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b15f15516d4a81b5afe21f1"
   },
   {
    "channel": "fb",
@@ -385,8 +385,8 @@
      "calc": "illustrative term, 360 months"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b15f156e64ea5ccb4f2219c"
   },
   {
    "channel": "fb",
@@ -413,8 +413,8 @@
     }
    ],
    "derived": [],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b15f156e154bdb5d42f3fe1"
   },
   {
    "channel": "li",
@@ -471,8 +471,8 @@
      "calc": "15000-14500 = 500"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b15f167e154bdb5d42f45a6"
   },
   {
    "channel": "fb",
@@ -525,8 +525,8 @@
      "calc": "6000+4000+2000 = 12000"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b15f157e73672f5f7cf4439"
   },
   {
    "channel": "fb",
@@ -599,7 +599,7 @@
      "calc": "1/6 from 12 CFR 1024.17 quote"
     }
    ],
-   "status": "planned",
+   "status": "held",
    "buffer_id": null
   },
   {
@@ -646,7 +646,7 @@
      "calc": "count of questions in post: late payments, maturing loans = 2"
     }
    ],
-   "status": "planned",
+   "status": "held",
    "buffer_id": null
   },
   {
@@ -693,8 +693,8 @@
      "calc": "statutory and IRM figures quoted in sources; no computation"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b15f16868318216fab82caa"
   },
   {
    "channel": "fb",
@@ -719,7 +719,7 @@
      "calc": "illustrative example chosen by author, not sourced"
     }
    ],
-   "status": "planned",
+   "status": "held",
    "buffer_id": null
   },
   {
@@ -781,7 +781,7 @@
      "calc": "4900 - 3200 = 1700"
     }
    ],
-   "status": "planned",
+   "status": "held",
    "buffer_id": null
   },
   {
@@ -854,7 +854,7 @@
      "calc": "day-count divisors named in the source article"
     }
    ],
-   "status": "planned",
+   "status": "held",
    "buffer_id": null
   },
   {
@@ -898,8 +898,8 @@
      "calc": "len(['Screen the inquiry','Read the term sheet','Clear to close','Fund the draws','Collect and pay off','Report to investors']) = 6"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b15f16868318216fab82cee"
   },
   {
    "channel": "fb",
@@ -960,7 +960,7 @@
      "calc": "210000/35000 = 6.0, so 35000/210000 = 1/6"
     }
    ],
-   "status": "planned",
+   "status": "held",
    "buffer_id": null
   },
   {
@@ -1024,7 +1024,7 @@
      "calc": "62-39 = 23"
     }
    ],
-   "status": "planned",
+   "status": "held",
    "buffer_id": null
   },
   {
@@ -1080,7 +1080,7 @@
     }
    ],
    "derived": [],
-   "status": "planned",
+   "status": "held",
    "buffer_id": null
   },
   {
@@ -1132,7 +1132,7 @@
      "calc": "30*2 = 60 (illustrative two day slip)"
     }
    ],
-   "status": "planned",
+   "status": "held",
    "buffer_id": null
   },
   {
@@ -1191,7 +1191,7 @@
      "calc": "month 12 is outside the 6-month window, so 0"
     }
    ],
-   "status": "planned",
+   "status": "held",
    "buffer_id": null
   },
   {
@@ -1247,7 +1247,7 @@
     }
    ],
    "derived": [],
-   "status": "planned",
+   "status": "held",
    "buffer_id": null
   },
   {
@@ -1319,7 +1319,7 @@
      "calc": "running subtraction of monthly interest, computed in Python"
     }
    ],
-   "status": "planned",
+   "status": "held",
    "buffer_id": null
   }
  ]
