@@ -4176,7 +4176,7 @@
    "channels": [
     "fb"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "title": "assignment-of-mortgage-recording-basics",
    "figures": [
     "3 steps"
@@ -4191,7 +4191,7 @@
    "channels": [
     "li"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "title": "vaulted-li-maturity-alerts",
    "figures": [
     "$375,000, 10 percent, 15 percent default, 365 day year",
@@ -4211,7 +4211,7 @@
    "channels": [
     "fb"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "title": "vaulted-draw-request-hard-stop",
    "figures": [],
    "sources": [
@@ -4223,7 +4223,7 @@
    "channels": [
     "fb"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "title": "budget-vs-actual-variance-example",
    "figures": [
     "$180,000",
@@ -4243,7 +4243,7 @@
    "channels": [
     "fb"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-08",
    "title": "bls-construction-jobs-nov-2026",
    "figures": [
     "3,700 = 3,400 + 300"
@@ -4259,7 +4259,7 @@
    "channels": [
     "li"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-08",
    "title": "cmbs-delinquency-nov-2026",
    "figures": [
     "basis points",
@@ -4280,7 +4280,7 @@
    "channels": [
     "fb"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-08",
    "title": "vaulted-inspection-records",
    "figures": [],
    "sources": [
@@ -4293,7 +4293,7 @@
    "channels": [
     "fb"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-08",
    "title": "loan-status-categories-basics",
    "figures": [
     "$250,000 and 11.5 percent",
@@ -4310,7 +4310,7 @@
    "channels": [
     "fb"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-09",
    "title": "pmms-dec3-2026",
    "figures": [
     "$375,000",
@@ -4329,7 +4329,7 @@
    "channels": [
     "fb"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-09",
    "title": "vaulted-borrower-portal-draws",
    "figures": [],
    "sources": [
@@ -4342,7 +4342,7 @@
    "channels": [
     "li"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-09",
    "title": "vaulted-li-investor-reporting",
    "figures": [
     "$14,500",
@@ -4361,7 +4361,7 @@
    "channels": [
     "fb"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-09",
    "title": "investor-pro-rata-distribution-example",
    "figures": [
     "$120,000 loan; $60,000/$40,000/$20,000; $12,000 interest",
@@ -4382,7 +4382,7 @@
    "channels": [
     "fb"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-10",
    "title": "lender-reserve-account-basics",
    "figures": [
     "$5,100 and $3,300",
@@ -4405,7 +4405,7 @@
    "channels": [
     "fb"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-10",
    "title": "vaulted-portfolio-health",
    "figures": [
     "two checks"
@@ -4422,7 +4422,7 @@
    "channels": [
     "li"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-10",
    "title": "federal-tax-lien-foreclosure-basics",
    "figures": [
     "30, 25, 120 days"
@@ -4439,7 +4439,7 @@
    "channels": [
     "fb"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-10",
    "title": "vaulted-borrower-communication-log",
    "figures": [
     "log fields (date, channel, asked, next)"
@@ -4453,7 +4453,7 @@
    "channels": [
     "fb"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-11",
    "title": "partial-payment-handling-basics",
    "figures": [
     "$4,900",
@@ -4473,7 +4473,7 @@
    "channels": [
     "fb"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-11",
    "title": "vaulted-loan-payments-tracking",
    "figures": [
     "$250,000 at 12 percent",
@@ -4495,7 +4495,7 @@
    "channels": [
     "li"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-11",
    "title": "vaulted-li-loan-page-overview",
    "figures": [
     "Closing is Friday, title in, payoff letter not, insurance binder",
@@ -4512,7 +4512,7 @@
    "channels": [
     "fb"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-11",
    "title": "draw-request-package-basics",
    "figures": [
     "$35,000 draw",
@@ -4532,7 +4532,7 @@
    "channels": [
     "fb"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-12",
    "title": "rehab-scope-vs-budget-sanity-check",
    "figures": [
     "$42,900",
@@ -4554,7 +4554,7 @@
    "channels": [
     "fb"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-12",
    "title": "vaulted-lien-waiver-status",
    "figures": [],
    "sources": [
@@ -4571,7 +4571,7 @@
    "channels": [
     "fb"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-12",
    "title": "payoff-request-process-basics",
    "figures": [
     "$90,000, 12 percent, 17 days",
@@ -4590,7 +4590,7 @@
    "channels": [
     "fb"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-13",
    "title": "exit-fee-vs-prepayment-penalty-basics",
    "figures": [
     "$700,000, 1 percent, 2 percent, six months, month 4, month 12",
@@ -4610,7 +4610,7 @@
    "channels": [
     "fb"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-13",
    "title": "vaulted-interest-reserve",
    "figures": [],
    "sources": [
@@ -4627,7 +4627,7 @@
    "channels": [
     "fb"
    ],
-   "date": "2026-12-06",
+   "date": "2026-12-13",
    "title": "reserve-balance-burn-down-example",
    "figures": [
     "$200,000 loan, 12 percent, $24,000 reserve",
