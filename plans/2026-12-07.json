@@ -1,1326 +1,1326 @@
 {
- "week_start": "2026-12-07",
- "posts": [
-  {
-   "channel": "fb",
-   "slot_local": "2026-12-07T08:42:00-05:00",
-   "topic": "assignment-of-mortgage-recording-basics",
-   "kind": "evergreen",
-   "text": "A lender sells a loan, or a piece of it. What happens at the county office?\n\nAn assignment of mortgage is the document that records the transfer of the mortgage from one holder to another. Some states use a deed of trust instead of a mortgage.\n\nAn outline to review with an attorney:\n\n1. Sign the assignment naming the new holder.\n2. Record it in the county records.\n3. Keep the recorded copy with the loan file.\n\nWhether a recorded assignment is needed depends on state law, so ask an attorney.\n\nvaultedonline.com",
-   "alt": "Three step cards: 1 Sign the assignment naming the new holder, 2 Record it in the county records, 3 Keep the recorded copy with the loan file. A panel notes that whether a recorded assignment is needed varies by state.",
-   "image": "images/2026-12-07/0842-fb-assignment-of-mortgage-recording-basics.png",
-   "sources": [
+  "week_start": "2026-12-07",
+  "posts": [
     {
-     "title": "Foreclosure Defenses: Was There a Proper Assignment of the Mortgage?",
-     "publisher": "Nolo",
-     "url": "https://www.nolo.com/legal-encyclopedia/foreclosure-defenses-was-there-proper-assignment-the-mortgage.html",
-     "date": "2023-11-15",
-     "quote": "An \"assignment\" is the document that's the legal record of the mortgage transfer from one entity to another. Whether a written, recorded assignment is needed depends on state law."
+      "channel": "fb",
+      "slot_local": "2026-12-07T08:42:00-05:00",
+      "topic": "assignment-of-mortgage-recording-basics",
+      "kind": "evergreen",
+      "text": "A lender sells a loan, or a piece of it. What happens at the county office?\n\nAn assignment of mortgage is the document that records the transfer of the mortgage from one holder to another. Some states use a deed of trust instead of a mortgage.\n\nAn outline to review with an attorney:\n\n1. Sign the assignment naming the new holder.\n2. Record it in the county records.\n3. Keep the recorded copy with the loan file.\n\nWhether a recorded assignment is needed depends on state law, so ask an attorney.\n\nvaultedonline.com",
+      "alt": "Three step cards: 1 Sign the assignment naming the new holder, 2 Record it in the county records, 3 Keep the recorded copy with the loan file. A panel notes that whether a recorded assignment is needed varies by state.",
+      "image": "images/2026-12-07/0842-fb-assignment-of-mortgage-recording-basics.png",
+      "sources": [
+        {
+          "title": "Foreclosure Defenses: Was There a Proper Assignment of the Mortgage?",
+          "publisher": "Nolo",
+          "url": "https://www.nolo.com/legal-encyclopedia/foreclosure-defenses-was-there-proper-assignment-the-mortgage.html",
+          "date": "2023-11-15",
+          "quote": "An \"assignment\" is the document that's the legal record of the mortgage transfer from one entity to another. Whether a written, recorded assignment is needed depends on state law."
+        },
+        {
+          "title": "Assignment of Mortgage",
+          "publisher": "Rocket Mortgage",
+          "url": "https://www.quickenloans.com/learn/assignment-of-mortgage",
+          "date": "2024-11-25",
+          "quote": "Assignment of mortgage is the process that records the legal transfer of a mortgage from a lender to another person or an entity. An assignment of mortgage does need to be recorded in a county clerk's office. Note that in some states, deeds of trust are used in place of traditional mortgages."
+        }
+      ],
+      "derived": [
+        {
+          "figure": "3 steps",
+          "calc": "illustrative sequence of three steps, no numeric inputs"
+        }
+      ],
+      "status": "queued",
+      "buffer_id": "6b15f152e73672f5f7cf431f"
     },
     {
-     "title": "Assignment of Mortgage",
-     "publisher": "Rocket Mortgage",
-     "url": "https://www.quickenloans.com/learn/assignment-of-mortgage",
-     "date": "2024-11-25",
-     "quote": "Assignment of mortgage is the process that records the legal transfer of a mortgage from a lender to another person or an entity. An assignment of mortgage does need to be recorded in a county clerk's office. Note that in some states, deeds of trust are used in place of traditional mortgages."
+      "channel": "li",
+      "slot_local": "2026-12-07T11:34:00-05:00",
+      "topic": "vaulted-li-maturity-alerts",
+      "kind": "product",
+      "text": "A loan goes into default. Which interest rate does the payoff use?\n\nTake a $375,000 note at 10 percent with a 15 percent default rate. On a 365 day year, that is $102.74 a day before default and $154.11 after. Over 30 days, the default rate adds $1,541.10.\n\nIn Vaulted, you enter the default rate and the day it applies on each loan. From that day, the loan page and payoff statement use it, and changes to those fields are kept in the change history.\n\nWhat is allowed varies by state. Read the note before quoting a payoff.",
+      "alt": "Two bars compare daily interest on an illustrative $375,000 note: $102.74 a day at the 10 percent note rate and $154.11 a day at a 15 percent default rate. Over 30 days the default rate adds $1,541.10. Vaulted lets a lender enter the default rate and start day.",
+      "image": "images/2026-12-07/1134-li-vaulted-default-interest.png",
+      "sources": [
+        {
+          "title": "Default interest and late fees: setting them in the note and tracking them",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/default-interest-and-late-fees",
+          "date": "2026-12-02",
+          "quote": "On each loan you enter the default rate and the day it applies. From that day, the interest on the loan page and on the payoff statement use the default rate. Every change to those two fields is kept in the loan's change history: who changed it, when, and from what to what. What is allowed for late fees and default rates depends on your state, the loan type and how the note is written."
+        }
+      ],
+      "derived": [
+        {
+          "figure": "$375,000, 10 percent, 15 percent default, 365 day year",
+          "calc": "illustrative inputs chosen by author"
+        },
+        {
+          "figure": "$102.74",
+          "calc": "375000*0.10/365 = 102.7397"
+        },
+        {
+          "figure": "$154.11",
+          "calc": "375000*0.15/365 = 154.1096"
+        },
+        {
+          "figure": "$3,082.19",
+          "calc": "375000*0.10/365*30 = 3082.19"
+        },
+        {
+          "figure": "$4,623.29",
+          "calc": "375000*0.15/365*30 = 4623.29"
+        },
+        {
+          "figure": "$1,541.10",
+          "calc": "(154.1096-102.7397)*30 = 1541.0959"
+        },
+        {
+          "figure": "30 days",
+          "calc": "illustrative period"
+        }
+      ],
+      "status": "queued",
+      "buffer_id": "6b15f165e64ea5ccb4f22588"
+    },
+    {
+      "channel": "fb",
+      "slot_local": "2026-12-07T12:47:00-05:00",
+      "topic": "vaulted-draw-request-hard-stop",
+      "kind": "product",
+      "text": "A borrower asks for the next draw. The work looks about right, so it is tempting to say yes.\n\nCheck the rule first: total funded, including this draw, stays at or below the work verified in place.\n\nOnce an inspection's percent complete is recorded, Vaulted won't approve a draw above the work verified in place. There's no override: you approve less or record a newer inspection.\n\nYou can also set Vaulted to refuse any approval until an inspection is recorded, and to refuse the next draw while the previous one has no lien waiver.\n\nvaultedonline.com",
+      "alt": "Light graphic titled A draw cannot outrun the work, and there is no override. Shows the rule that total funded stays at or below verified work, a draw above verified work is not approved (approve less or record a newer inspection), and two optional refuse settings.",
+      "image": "images/2026-12-07/1247-fb-vaulted-draw-request-hard-stop.png",
+      "sources": [
+        {
+          "title": "Five things to check before you fund a construction draw",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
+          "date": "2026-11-20",
+          "quote": "Once an inspection's percent complete is recorded, Vaulted won't approve a draw above the work verified in place. There's no override: you approve less or record a newer inspection. You can also set Vaulted to refuse any approval until an inspection is recorded, and to refuse the next draw while the previous one has no lien waiver. The rule: total funded, including this draw, stays at or below the work verified in place."
+        }
+      ],
+      "derived": [],
+      "status": "queued",
+      "buffer_id": "6b15f153e73672f5f7cf4346"
+    },
+    {
+      "channel": "fb",
+      "slot_local": "2026-12-07T17:27:00-05:00",
+      "topic": "budget-vs-actual-variance-example",
+      "kind": "product",
+      "text": "At draw 3, a rehab line budgeted at $42,000 shows $47,800 spent. The full rehab budget is $180,000. Is that a problem?\n\nVariance is actual minus budget: $47,800 minus $42,000 is $5,800 over. That is 13.8 percent of the line, but only 3.2 percent of the full budget.\n\nA lender can ask both questions. Is the line trending toward a bigger overrun? And does the work still left on other lines have room to absorb $5,800?\n\nIllustrative numbers only. Vaulted's homepage lists draw budgets by line item.\n\nvaultedonline.com",
+      "alt": "Bar chart of one rehab line at draw 3: budget $42,000, actual spent $47,800, a gold segment showing $5,800 over. Cards show $5,800 over, 13.8 percent of the line, and 3.2 percent of the $180,000 full budget. Illustrative figures.",
+      "image": "images/2026-12-07/1727-fb-budget-vs-actual-variance-example.png",
+      "sources": [
+        {
+          "title": "Vaulted homepage",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com",
+          "date": "2026-12-06 (accessed; page undated)",
+          "quote": "Draw budgets by line item, inspections and lien waivers, and holdbacks that come off your money to lend."
+        }
+      ],
+      "derived": [
+        {
+          "figure": "$180,000",
+          "calc": "illustrative full rehab budget"
+        },
+        {
+          "figure": "$42,000",
+          "calc": "illustrative line budget"
+        },
+        {
+          "figure": "$47,800",
+          "calc": "illustrative actual spent on the line at draw 3"
+        },
+        {
+          "figure": "$5,800",
+          "calc": "47800-42000 = 5800"
+        },
+        {
+          "figure": "13.8 percent",
+          "calc": "round(5800/42000*100,1) = 13.8"
+        },
+        {
+          "figure": "3.2 percent",
+          "calc": "round(5800/180000*100,1) = 3.2"
+        },
+        {
+          "figure": "3",
+          "calc": "draw number, illustrative"
+        }
+      ],
+      "status": "queued",
+      "buffer_id": "6b15f153ae5ec0475a7865fc"
+    },
+    {
+      "channel": "fb",
+      "slot_local": "2026-12-08T09:15:00-05:00",
+      "topic": "bls-construction-jobs-nov-2026",
+      "kind": "data",
+      "text": "Residential construction employment fell by 3,700 jobs in November, its second straight monthly decline, per the BLS jobs report released December 4, 2026 (preliminary data).\n\nOver the last 12 months the sector has shed a net 35,300 jobs. It still employs roughly 3.3 million people.\n\nFor a rehab lender, some contractors may have fewer crews free, though it varies by market and trade. Lenders can ask each contractor how many crews are free and when work can start, then compare that with the budget timeline.\n\nvaultedonline.com",
+      "alt": "Bar chart of November 2026 job changes: all construction up 8,000, residential construction down 3,700 (specialty trade contractors down 3,400, builders and remodelers down 300). Cards show residential down 3,700 in November and down a net 35,300 over 12 months.",
+      "image": "images/2026-12-08/0915-fb-bls-construction-jobs-nov-2026.png",
+      "sources": [
+        {
+          "title": "The Employment Situation News Release, November 2026 (Table B-1)",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+          "date": "2026-12-04",
+          "quote": "Residential specialty trade contractors 2,381.6 2,383.0 2,377.1 2,353.5 2,365.7 2,349.3 2,341.3 2,337.9 -3.4; Residential building construction 932.9 928.5 935.1 925.7 928.4 922.2 921.2 920.9 -0.3; (p) Preliminary"
+        },
+        {
+          "title": "U.S. Labor Market Softens in November",
+          "publisher": "NAHB Eye On Housing (Jing Fu)",
+          "url": "https://eyeonhousing.org/2026/12/u-s-labor-market-softens-in-november/",
+          "date": "2026-12-04",
+          "quote": "Residential construction employment fell by 3,700, its second consecutive monthly decline, Residential construction employment stood at 3.3 million in November, Over the last 12 months, residential construction has shed a net of 35,300 jobs"
+        },
+        {
+          "title": "Contractors add 8,000 jobs in November",
+          "publisher": "Associated General Contractors of America",
+          "url": "https://www.agc.org/news/2026/12/04/contractors-add-8000-jobs-november-industry-unemployment-rate-falls-record-november-low-32-politics",
+          "date": "2026-12-04",
+          "quote": "Employment at residential builders and subcontractors combined declined by 3,700 workers in November"
+        }
+      ],
+      "derived": [
+        {
+          "figure": "3,700 = 3,400 + 300",
+          "calc": "3400+300 == 3700 (BLS Table B-1 SA changes -3.4k and -0.3k, rounded)"
+        }
+      ],
+      "status": "queued",
+      "buffer_id": "6b15f154e64ea5ccb4f220bc"
+    },
+    {
+      "channel": "li",
+      "slot_local": "2026-12-08T10:21:00-05:00",
+      "topic": "cmbs-delinquency-nov-2026",
+      "kind": "data",
+      "text": "The overall CMBS delinquency rate fell to 7.73 percent in November 2026, down 14 basis points, according to Trepp. But one average hides a wide spread.\n\nOffice was 11.87 percent. Multifamily was 8.25 percent and rose 16 basis points. Industrial was just 1.07 percent.\n\nTrepp counts loans that are 30 or more days delinquent, and CMBS is a different market from private loans. Still, it is useful context.\n\nLenders can compare their own late loans against the property types they hold.",
+      "alt": "Bar chart of CMBS delinquency rates by property type for November 2026 from Trepp: office 11.87 percent, multifamily 8.25 percent up 16 basis points, retail 7.39 percent, lodging 5.94 percent, industrial 1.07 percent. A dashed line marks the overall rate of 7.73 percent.",
+      "image": "images/2026-12-08/1021-li-cmbs-delinquency-nov-2026.png",
+      "sources": [
+        {
+          "title": "CMBS Delinquencies Ease Downward in November as Resolutions Predominate",
+          "publisher": "Connect CRE (Trepp data)",
+          "url": "https://www.connectcre.com/stories/cmbs-delinquencies-ease-downward-in-november-as-resolutions-predominate/",
+          "date": "2026-12-02",
+          "quote": "The Trepp CMBS delinquency rate fell 14 basis points to 7.73% overall in November 2026"
+        },
+        {
+          "title": "Office CMBS delinquency fell 46 bps to 11.87%; Multifamily rose 16 bps to 8.25%",
+          "publisher": "Connect CRE (Trepp data)",
+          "url": "https://www.connectcre.com/stories/cmbs-delinquencies-ease-downward-in-november-as-resolutions-predominate/",
+          "date": "2026-12-02",
+          "quote": "Office CMBS delinquency fell 46 bps to 11.87%"
+        },
+        {
+          "title": "CMBS Delinquency Rate Falls 14 bps to 7.73% in November",
+          "publisher": "CRE Daily via Yahoo Finance (Trepp data)",
+          "url": "https://finance.yahoo.com/real-estate/articles/cmbs-delinquency-rate-falls-14-172245123.html",
+          "date": "2026-12-02",
+          "quote": "Apartment delinquencies rose to 8.25%, up 16 basis points, which puts multifamily ahead of retail."
+        },
+        {
+          "title": "CMBS Delinquency Rate Falls 14 bps to 7.73% in November",
+          "publisher": "CRE Daily via Yahoo Finance (Trepp data)",
+          "url": "https://finance.yahoo.com/real-estate/articles/cmbs-delinquency-rate-falls-14-172245123.html",
+          "date": "2026-12-02",
+          "quote": "It remains by far the worst of the five property types, about 10.8 points above industrial, which dipped to 1.07%."
+        },
+        {
+          "title": "Multifamily CMBS delinquency rate continues rise in November",
+          "publisher": "Yield PRO (Trepp data)",
+          "url": "https://yieldpro.com/2026/12/multifamily-cmbs-delinquency-rate-continues-rise-in-november/",
+          "date": "2026-12-02",
+          "quote": "For delinquencies, Trepp focuses on loans that are 30 or more days delinquent with the current CMBS delinquency report"
+        },
+        {
+          "title": "Multifamily CMBS delinquency rate continues rise in November",
+          "publisher": "Yield PRO (Trepp data)",
+          "url": "https://yieldpro.com/2026/12/multifamily-cmbs-delinquency-rate-continues-rise-in-november/",
+          "date": "2026-12-02",
+          "quote": "The delinquency rate for loans on multifamily property was 8.25 percent."
+        },
+        {
+          "title": "Trepp: CMBS Delinquency Rate Falls to 7.73% as Multifamily Stress Increases",
+          "publisher": "Weekly Real Estate News (Trepp data)",
+          "url": "https://wrenews.com/trepp-november-2026-cmbs-delinquency-7-73/",
+          "date": "2026-12-03",
+          "quote": "Retail 7.39%, Lodging 5.94% unchanged, Industrial 1.07% (summary of Trepp December 1 report)"
+        }
+      ],
+      "derived": [
+        {
+          "figure": "basis points",
+          "calc": "unit; 14 bps = 0.14 percentage points, as stated by sources"
+        },
+        {
+          "figure": "30 or more days",
+          "calc": "definition quoted from Yield PRO"
+        }
+      ],
+      "status": "queued",
+      "buffer_id": "6b15f166e64ea5ccb4f2261d"
+    },
+    {
+      "channel": "fb",
+      "slot_local": "2026-12-08T12:47:00-05:00",
+      "topic": "vaulted-inspection-records",
+      "kind": "product",
+      "text": "A contractor says framing is done and asks for the next draw. What does the loan file show about it?\n\nIn Vaulted, construction draws come with inspections and lien waivers. Draw budgets are set by line item, and holdbacks come off your money to lend.\n\nThe sample loan on the site shows how it reads: Draw 2, framing, $40,000 funded. Inspection Nov 12, passed. Holdback left, $60,000.\n\nBefore funding a draw, a lender can ask two things. What was inspected, and what is still held back?\n\nvaultedonline.com",
+      "alt": "Light graphic titled Construction draws with inspection records. A sample loan card shows Draw 2 framing $40,000 funded, Inspection Nov 12 passed, Holdback left $60,000, beside a list: draw budget by line item, inspection, lien waiver.",
+      "image": "images/2026-12-08/1247-fb-vaulted-inspection-records.png",
+      "sources": [
+        {
+          "title": "Vaulted home page, Fund the draws",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com",
+          "date": "2026-12-06",
+          "quote": "Draw budgets by line item, inspections and lien waivers, and holdbacks that come off your money to lend."
+        },
+        {
+          "title": "Vaulted home page, sample loan card (sample values)",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com",
+          "date": "2026-12-06",
+          "quote": "Draw 2 \u00b7 framing $40,000 Funded / Inspection Nov 12 Passed / Holdback left $60,000"
+        }
+      ],
+      "derived": [],
+      "status": "queued",
+      "buffer_id": "6b15f15416d4a81b5afe2183"
+    },
+    {
+      "channel": "fb",
+      "slot_local": "2026-12-08T17:27:00-05:00",
+      "topic": "loan-status-categories-basics",
+      "kind": "product",
+      "text": "A $250,000 loan at 11.5 percent, interest only, bills $2,395.83 a month. Which status does that loan have today?\n\nHere are four plain labels a lender might use. Current: payments are up to date. Late: the borrower is not up to date on payments. Matured: the day the final payment is due has arrived. Paid off: the balance is settled.\n\nA loan can be late and matured at once, and a matured loan can still carry a full balance. Lenders can compare each loan status to its dates.\n\nvaultedonline.com",
+      "alt": "Four cards labeled Current, Late, Matured and Paid off with plain definitions, plus an illustrative $250,000 loan at 11.5 percent paying $2,395.83 a month interest only, and a note that a loan can be late and matured at once.",
+      "image": "images/2026-12-08/1727-fb-loan-status-categories-basics.png",
+      "sources": [
+        {
+          "title": "What is a mortgage maturity date",
+          "publisher": "Rocket Mortgage",
+          "url": "https://www.rocketmortgage.com/learn/what-is-mortgage-maturity-date",
+          "date": "2025-10-15",
+          "quote": "The mortgage maturity date is the specific day your final loan payment is due."
+        },
+        {
+          "title": "What is a mortgage maturity date (balloon)",
+          "publisher": "Rocket Mortgage",
+          "url": "https://www.rocketmortgage.com/learn/what-is-mortgage-maturity-date",
+          "date": "2025-10-15",
+          "quote": "the repayment schedule includes a large lump-sum payment, often at the maturity date."
+        },
+        {
+          "title": "Delinquent loans",
+          "publisher": "Upstart",
+          "url": "https://www.upstart.com/learn/delinquent-loans",
+          "date": "2026-02-24",
+          "quote": "Delinquent loans are any outstanding loan obligations for which the borrower is not up-to-date with their loan payments."
+        }
+      ],
+      "derived": [
+        {
+          "figure": "$250,000 and 11.5 percent",
+          "calc": "illustrative inputs chosen from assignment"
+        },
+        {
+          "figure": "$2,395.83",
+          "calc": "250000*0.115/12 = 2395.8333"
+        }
+      ],
+      "status": "queued",
+      "buffer_id": "6b15f15516d4a81b5afe21f1"
+    },
+    {
+      "channel": "fb",
+      "slot_local": "2026-12-09T08:56:00-05:00",
+      "topic": "pmms-dec3-2026",
+      "kind": "data",
+      "text": "The 30-year fixed rate averaged 7.21 percent as of December 3, 2026, according to Freddie Mac. That is unchanged from last week. A year ago it averaged 6.19 percent.\n\nFor some bridge loans, the exit depends on the borrower refinancing. On an illustrative $375,000 balance over 30 years, principal and interest is about $2,548 a month at 7.21 percent. At 6.19 percent it was about $2,294. That is $254 more every month.\n\nLenders can re-run the exit payment at a current rate before relying on an old plan. Actual rates vary by borrower and loan.\n\nvaultedonline.com",
+      "alt": "Two cards compare a 30-year fixed mortgage rate of 6.19 percent a year ago with 7.21 percent as of December 3, 2026 (Freddie Mac). On an illustrative $375,000 loan, payment rises from $2,294 to $2,548 a month, a difference of $254.",
+      "image": "images/2026-12-09/0856-fb-pmms-dec3-2026.png",
+      "sources": [
+        {
+          "title": "Mortgage Rates (Primary Mortgage Market Survey)",
+          "publisher": "Freddie Mac",
+          "url": "https://www.freddiemac.com/pmms",
+          "date": "2026-12-06 (accessed; page undated)",
+          "quote": "The 30-year fixed-rate mortgage averaged 7.21% as of December 3, 2026, unchanged from last week."
+        },
+        {
+          "title": "Mortgage Rates (Primary Mortgage Market Survey)",
+          "publisher": "Freddie Mac",
+          "url": "https://www.freddiemac.com/pmms",
+          "date": "2026-12-06 (accessed; page undated)",
+          "quote": "A year ago at this time, the 30-year FRM averaged 6.19%."
+        }
+      ],
+      "derived": [
+        {
+          "figure": "$375,000",
+          "calc": "illustrative loan balance, chosen by us"
+        },
+        {
+          "figure": "$2,548",
+          "calc": "P*i/(1-(1+i)**-360), P=375000, i=0.0721/12 -> 2547.99"
+        },
+        {
+          "figure": "$2,294",
+          "calc": "same formula, i=0.0619/12 -> 2294.33"
+        },
+        {
+          "figure": "$254",
+          "calc": "2547.99-2294.33 = 253.67, rounds to 254"
+        },
+        {
+          "figure": "30 years",
+          "calc": "illustrative term, 360 months"
+        }
+      ],
+      "status": "queued",
+      "buffer_id": "6b15f156e64ea5ccb4f2219c"
+    },
+    {
+      "channel": "fb",
+      "slot_local": "2026-12-09T12:47:00-05:00",
+      "topic": "vaulted-borrower-portal-draws",
+      "kind": "product",
+      "text": "A draw request is the borrower's description of the work. Photos help, but they show what the borrower chose to photograph.\n\nIn Vaulted, borrowers send draw requests, with photos, through their portal. A borrower sees only the loans their lender invited them to.\n\nEvery draw carries its own inspection record: the inspector, the day it was ordered and the day it was done. Each draw also tracks its lien waiver as not received, conditional or unconditional.\n\nThe request starts the draw. The inspection and the waiver help a lender check it.\n\nvaultedonline.com",
+      "alt": "Light graphic titled Borrowers send the draw request, the lender checks the work. Three cards: borrower portal request with photos; inspection record with inspector, day ordered and day done; lien waiver status of not received, conditional or unconditional.",
+      "image": "images/2026-12-09/1247-fb-vaulted-borrower-portal-draws.png",
+      "sources": [
+        {
+          "title": "Five things to check before you fund a construction draw",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
+          "date": "2026-11-20",
+          "quote": "A draw request is the borrower's description of the work. Photos from the borrower help, but they show what the borrower chose to photograph. Borrowers send draw requests, with photos, through their portal. In Vaulted, every draw carries its own inspection record: the inspector, the day it was ordered and the day it was done. Each draw also tracks its lien waiver as not received, conditional or unconditional."
+        },
+        {
+          "title": "Security",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/security",
+          "date": "2026-11-01",
+          "quote": "A borrower sees only the loans their lender invited them to, and an investor sees only their own investment."
+        }
+      ],
+      "derived": [],
+      "status": "queued",
+      "buffer_id": "6b15f156e154bdb5d42f3fe1"
+    },
+    {
+      "channel": "li",
+      "slot_local": "2026-12-09T17:09:00-05:00",
+      "topic": "vaulted-li-investor-reporting",
+      "kind": "product",
+      "text": "A fund collects $15,500 of the $18,000 due. After $1,000 of expenses, $14,500 came in and $15,000 went out. Will investors see why payouts ran $500 ahead?\n\nThe Vaulted article on monthly investor statements lists five items a statement can show. Their capital and share of the fund. What they were paid, and for which period. Where the money is. What came in against what went out. Loans that are not paying.\n\nIf distributions run ahead of collections, the article says to say so and say why.\n\nIt notes private investors are largely on their own for information.",
+      "alt": "Four cards from a worked example: $15,500 collected of $18,000 due, $14,500 after $1,000 of expenses, $15,000 distributed, and a $500 gap. Below, five items a monthly investor statement should show, and a note to say why payouts ran ahead of collections.",
+      "image": "images/2026-12-09/1709-li-vaulted-li-investor-statement-gap.png",
+      "sources": [
+        {
+          "title": "What private-money investors expect in a monthly statement",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/what-investors-expect-in-a-monthly-statement",
+          "date": "2026-11-30",
+          "quote": "One $250,000 loan missed its $2,500 payment, so the fund collected $15,500 of the $18,000 due."
+        },
+        {
+          "title": "What private-money investors expect in a monthly statement",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/what-investors-expect-in-a-monthly-statement",
+          "date": "2026-11-30",
+          "quote": "After $1,000 of expenses, $14,500 came in and $15,000 went out: the fund paid $500 more than it took in this month."
+        },
+        {
+          "title": "What private-money investors expect in a monthly statement",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/what-investors-expect-in-a-monthly-statement",
+          "date": "2026-11-30",
+          "quote": "Investors in private deals are largely on their own for information"
+        },
+        {
+          "title": "What private-money investors expect in a monthly statement",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/what-investors-expect-in-a-monthly-statement",
+          "date": "2026-11-30",
+          "quote": "If distributions run ahead of collections, say so and say why, for example cash held from an earlier month."
+        },
+        {
+          "title": "What private-money investors expect in a monthly statement",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/what-investors-expect-in-a-monthly-statement",
+          "date": "2026-11-30",
+          "quote": "Their capital and their share of the fund; What they were paid, and for which period; Where the money is; What came in against what went out; Loans that are not paying"
+        }
+      ],
+      "derived": [
+        {
+          "figure": "$14,500",
+          "calc": "15500-1000 = 14500"
+        },
+        {
+          "figure": "$500",
+          "calc": "15000-14500 = 500"
+        }
+      ],
+      "status": "queued",
+      "buffer_id": "6b15f167e154bdb5d42f45a6"
+    },
+    {
+      "channel": "fb",
+      "slot_local": "2026-12-09T17:27:00-05:00",
+      "topic": "investor-pro-rata-distribution-example",
+      "kind": "product",
+      "text": "Three investors fund one $120,000 loan: $60,000, $40,000 and $20,000. The loan pays $12,000 in interest. Who gets what? (Illustrative numbers.)\n\nPro rata means each investor's share of the interest matches their share of the loan.\n\n$60,000 / $120,000 = 50 percent, so $6,000.\n$40,000 / $120,000 = 33.3 percent, so $4,000.\n$20,000 / $120,000 = 16.7 percent, so $2,000.\n\nThose add back to $12,000. Fees or servicing splits would change the math, and terms vary by lender.\n\nVaulted describes investor reporting as statements, distributions and year-end figures for every investor, from their own portal.\n\nvaultedonline.com",
+      "alt": "Table splitting $12,000 of interest on a $120,000 loan among three investors: $60,000 is 50 percent and gets $6,000, $40,000 is 33.3 percent and gets $4,000, $20,000 is 16.7 percent and gets $2,000. Illustrative figures.",
+      "image": "images/2026-12-09/1727-fb-investor-pro-rata-distribution-example.png",
+      "sources": [
+        {
+          "title": "Vaulted homepage",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com",
+          "date": "2026-12-06",
+          "quote": "Statements, distributions and year-end figures for every investor, from their own portal."
+        }
+      ],
+      "derived": [
+        {
+          "figure": "$120,000 loan; $60,000/$40,000/$20,000; $12,000 interest",
+          "calc": "illustrative inputs chosen by assignment; 60000+40000+20000 = 120000"
+        },
+        {
+          "figure": "50 percent",
+          "calc": "60000/120000*100 = 50.0"
+        },
+        {
+          "figure": "33.3 percent",
+          "calc": "40000/120000*100 = 33.33"
+        },
+        {
+          "figure": "16.7 percent",
+          "calc": "20000/120000*100 = 16.67"
+        },
+        {
+          "figure": "$6,000",
+          "calc": "12000*60000/120000 = 6000"
+        },
+        {
+          "figure": "$4,000",
+          "calc": "12000*40000/120000 = 4000"
+        },
+        {
+          "figure": "$2,000",
+          "calc": "12000*20000/120000 = 2000"
+        },
+        {
+          "figure": "100 percent / $12,000 total",
+          "calc": "6000+4000+2000 = 12000"
+        }
+      ],
+      "status": "queued",
+      "buffer_id": "6b15f157e73672f5f7cf4439"
+    },
+    {
+      "channel": "fb",
+      "slot_local": "2026-12-10T08:25:00-05:00",
+      "topic": "lender-reserve-account-basics",
+      "kind": "evergreen",
+      "text": "Say a lender collects a monthly reserve for a $5,100 tax bill and a $3,300 insurance premium. How much should each deposit be?\n\nIllustrative math: $5,100 plus $3,300 is $8,400 a year. Divided by 12, that is $700 a month.\n\nOn loans the federal escrow rule covers, a cushion can be no greater than one-sixth of annual disbursements. Here that is $1,400.\n\nThe coverage rules exempt credit primarily for a business, commercial, or agricultural purpose, so terms vary by lender. Not legal advice.\n\nvaultedonline.com",
+      "alt": "Cards showing illustrative property taxes of $5,100 plus insurance of $3,300 equal $8,400 a year, a $700 monthly deposit, and a $1,400 cushion cap of one-sixth for covered loans, with a note that business purpose loans vary by lender.",
+      "image": "images/2026-12-10/0825-fb-lender-reserve-account-basics.png",
+      "sources": [
+        {
+          "title": "What should I do if I'm having problems with my escrow or impound account?",
+          "publisher": "Consumer Financial Protection Bureau",
+          "url": "https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-if-im-having-problems-with-my-escrow-or-impound-account-en-2082/",
+          "date": "2024-05-28",
+          "quote": "An escrow account is an account set up by your mortgage lender to pay certain property-related expenses on your behalf."
+        },
+        {
+          "title": "12 CFR 1024.17 Escrow accounts",
+          "publisher": "Consumer Financial Protection Bureau (regulations page)",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1024/17/-",
+          "date": "2026-12-06",
+          "quote": "The cushion must be no greater than one-sixth (1/6) of the estimated total annual disbursements from the escrow account. (page undated, accessed 2026-12-06)"
+        },
+        {
+          "title": "12 CFR 1024.17 Escrow accounts",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/cfr/text/12/1024.17",
+          "date": "2026-12-06",
+          "quote": "This section sets out the requirements for an escrow account that a lender establishes in connection with a federally related mortgage loan. (page undated, accessed 2026-12-06)"
+        },
+        {
+          "title": "12 CFR 1024.5 Coverage of RESPA",
+          "publisher": "Consumer Financial Protection Bureau (regulations page)",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1024/2021-08-31/5/",
+          "date": "2021-08-31",
+          "quote": "An extension of credit primarily for a business, commercial, or agricultural purpose"
+        },
+        {
+          "title": "12 CFR 1024.5 Coverage of RESPA",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/cfr/text/12/1024.5",
+          "date": "2026-12-06",
+          "quote": "An extension of credit primarily for a business, commercial, or agricultural purpose. (page undated, accessed 2026-12-06)"
+        }
+      ],
+      "derived": [
+        {
+          "figure": "$5,100 and $3,300",
+          "calc": "illustrative inputs chosen by author (annual property taxes and insurance premium)"
+        },
+        {
+          "figure": "$8,400",
+          "calc": "5100 + 3300 = 8400"
+        },
+        {
+          "figure": "$700",
+          "calc": "8400 / 12 = 700"
+        },
+        {
+          "figure": "$1,400",
+          "calc": "8400 / 6 = 1400 (one-sixth cushion cap)"
+        },
+        {
+          "figure": "12",
+          "calc": "months per year"
+        },
+        {
+          "figure": "one-sixth",
+          "calc": "1/6 from 12 CFR 1024.17 quote"
+        }
+      ],
+      "status": "queued",
+      "buffer_id": "6b180be94a6c874807ea0b88"
+    },
+    {
+      "channel": "fb",
+      "slot_local": "2026-12-10T12:47:00-05:00",
+      "topic": "vaulted-portfolio-health",
+      "kind": "product",
+      "text": "A loan can look fine for months and still hit trouble on one date: maturity. The Vaulted glossary says the maturity date is the day a loan's remaining principal and interest are due in full.\n\nThat makes portfolio health two checks, not one. Which payments are late? Which loans mature soon?\n\nThe Vaulted site lists reminders and late tracking under collecting and paying off. It also lists maturity alerts, and shows a dashboard with portfolio health for a sample lender.\n\nReview late payments and upcoming maturities together, so maturity dates get checked early.\n\nvaultedonline.com",
+      "alt": "Timeline of a loan with regular payments leading to a maturity date, above two cards: Check 1, which payments are late, and Check 2, which loans mature soon. Notes the site lists maturity alerts and a portfolio health dashboard for a sample lender.",
+      "image": "images/2026-12-10/1247-fb-vaulted-portfolio-health.png",
+      "sources": [
+        {
+          "title": "Vaulted home page",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/",
+          "date": "2026-12-06",
+          "quote": "Payments with interest that follows the note, reminders and late tracking, and a printable payoff to the day."
+        },
+        {
+          "title": "Vaulted home page, features list",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/",
+          "date": "2026-12-06",
+          "quote": "Payoff statements, reminders and maturity alerts"
+        },
+        {
+          "title": "Vaulted home page, dashboard image alt text",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/",
+          "date": "2026-12-06",
+          "quote": "The Vaulted dashboard: portfolio earnings, money to lend, and portfolio health for a sample lender"
+        },
+        {
+          "title": "Vaulted glossary",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/glossary",
+          "date": "2026-12-06",
+          "quote": "The maturity date is the day a loan's remaining principal and interest are due in full."
+        }
+      ],
+      "derived": [
+        {
+          "figure": "two checks",
+          "calc": "count of questions in post: late payments, maturing loans = 2"
+        }
+      ],
+      "status": "held",
+      "buffer_id": null
+    },
+    {
+      "channel": "li",
+      "slot_local": "2026-12-10T15:40:00-05:00",
+      "topic": "federal-tax-lien-foreclosure-basics",
+      "kind": "evergreen",
+      "text": "A lender forecloses without going to court. Then a federal tax lien turns up.\n\nFor a non-judicial sale, the foreclosing party must give the IRS written notice at least 25 days ahead if the lien was filed more than 30 days before the sale. Without it, the lien is not discharged.\n\nAfter a properly noticed sale, the IRS has a redemption right of 120 days or the state period, whichever is longer.\n\nIf the lien search shows a federal tax lien, count the days. General information, not legal advice. Rules vary by state.",
+      "alt": "Timeline around a nonjudicial foreclosure sale. A federal tax lien filed more than 30 days before the sale, written notice to the IRS at least 25 days before, the sale on day 0, and IRS redemption ending at day 120 or the state period if longer. Three cards explain skipped notice, given notice and the post-sale window.",
+      "image": "images/2026-12-10/1540-li-federal-tax-lien-foreclosure-basics.png",
+      "sources": [
+        {
+          "title": "5.12.4 Judicial/Non-Judicial Foreclosures",
+          "publisher": "IRS (Internal Revenue Manual)",
+          "url": "https://www.irs.gov/irm/part5/irm_05-012-004",
+          "date": "2026-04-30",
+          "quote": "No less than twenty-five (25) calendar days prior to the sale. The period for redemption is 120 calendar days or the period provided by State law, whichever is longer. If either of these two factors is not satisfied, the NFTL is undisturbed."
+        },
+        {
+          "title": "5.12.5 Redemptions",
+          "publisher": "IRS (Internal Revenue Manual)",
+          "url": "https://www.irs.gov/node/31666",
+          "date": "2026-04-30",
+          "quote": "The time period for a redemption after a foreclosure sale, with respect to either a non-judicial or judicial foreclosure, is 120 calendar days or the period allowable for redemption under State law, whichever is longer."
+        },
+        {
+          "title": "26 U.S. Code 7425 - Discharge of liens",
+          "publisher": "Cornell Law School Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/26/7425",
+          "date": "2026-12-06 (accessed; page undated)",
+          "quote": "more than 30 days before such sale; Notice of a sale to which subsection (b) applies shall be given not less than 25 days prior to such sale, to the Secretary."
+        },
+        {
+          "title": "28 U.S. Code 2410",
+          "publisher": "Cornell Law School Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/28/2410",
+          "date": "2026-12-06 (accessed; page undated)",
+          "quote": "the period shall be 120 days or the period allowable for redemption under State law, whichever is longer."
+        }
+      ],
+      "derived": [
+        {
+          "figure": "30, 25, 120 days",
+          "calc": "statutory and IRM figures quoted in sources; no computation"
+        }
+      ],
+      "status": "queued",
+      "buffer_id": "6b15f16868318216fab82caa"
+    },
+    {
+      "channel": "fb",
+      "slot_local": "2026-12-10T17:27:00-05:00",
+      "topic": "vaulted-borrower-communication-log",
+      "kind": "product",
+      "text": "A borrower says they sent the insurance page last week. You do not remember seeing it. Now what?\n\nA dated log can settle that. For each contact, a lender can record the date, the channel, what was requested and what happens next. Writing it down the same day can keep a dispute from becoming memory against memory.\n\nIn Vaulted, you ask once and borrowers upload from their own secure login, on their phone. You accept it or ask again with a note.\n\nKeep a record of what was asked, and what came back.\n\nvaultedonline.com",
+      "alt": "Light graphic titled Write it down when it happens. Compares memory against memory with a dated log entry that can hold date, channel, what was asked and what happens next, then shows Vaulted document requests: ask once, accept it or ask again with a note.",
+      "image": "images/2026-12-10/1727-fb-vaulted-borrower-communication-log.png",
+      "sources": [
+        {
+          "title": "Vaulted home page",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com",
+          "date": "2026-12-06",
+          "quote": "Ask once. Borrowers upload from their own secure login, on their phone. You accept it or ask again with a note, and they only ever see their own loans."
+        }
+      ],
+      "derived": [
+        {
+          "figure": "log fields (date, channel, asked, next)",
+          "calc": "illustrative example chosen by author, not sourced"
+        }
+      ],
+      "status": "held",
+      "buffer_id": null
+    },
+    {
+      "channel": "fb",
+      "slot_local": "2026-12-11T08:00:00-05:00",
+      "topic": "partial-payment-handling-basics",
+      "kind": "evergreen",
+      "text": "A borrower owes $4,900 and sends $3,200. Take it? Ask your attorney.\n\nA lender would not want accepting a partial payment to be deemed an implied waiver of what is still owed. Law firm guidance says a letter can state that the payment does not cure the default, spell out what remains outstanding ($1,700 here), and reserve all rights.\n\nOne California-focused firm advises a reservation of rights letter after each post-maturity payment, since accepting several without one can mislead a borrower.\n\nMany loan documents say accepting partial payments does not modify the loan. Law varies by state.\n\nvaultedonline.com",
+      "alt": "Light graphic titled When only part arrives, put it in writing. A bar shows an illustrative $4,900 payment due: $3,200 received and $1,700 still outstanding. Three cards list what a written letter can say: not cured, what remains, rights reserved.",
+      "image": "images/2026-12-11/0800-fb-partial-payment-handling-basics.png",
+      "sources": [
+        {
+          "title": "Best Practices: A Lenders Response to a Partial Cure",
+          "publisher": "Starfield & Smith",
+          "url": "https://starfieldsmith.com/2026/04/best-practices-a-lenders-response-to-a-partial-cure/",
+          "date": "2026-04-22",
+          "quote": "A lender would not want its action to be deemed an implied waiver of rights to any payments."
+        },
+        {
+          "title": "Best Practices: A Lenders Response to a Partial Cure",
+          "publisher": "Starfield & Smith",
+          "url": "https://starfieldsmith.com/2026/04/best-practices-a-lenders-response-to-a-partial-cure/",
+          "date": "2026-04-22",
+          "quote": "best practice is for the lender to issue a follow-up reservation of rights letter clearly stating that the default has not been cured despite the obligor's partial efforts; reaffirm that all rights and remedies remain reserved; eliminate ambiguity by specifying what remains outstanding and what is required to achieve a full cure."
+        },
+        {
+          "title": "Key Considerations for Default Notices/Reservation of Rights Letters for Defaulted Commercial Mortgage Loans",
+          "publisher": "Seyfarth Shaw LLP",
+          "url": "https://www.seyfarth.com/news-insights/key-considerations-for-default-noticesreservation-of-rights-letters-for-defaulted-commercial-mortgage-loans.html",
+          "date": "2020-03-19",
+          "quote": "If a lender is to accept partial payments while a loan remains in default, the default letter should make clear that such acceptance does not cure the default."
+        },
+        {
+          "title": "Lender Beware: Accepting a Post-Maturity Partial Payment",
+          "publisher": "California Mortgage Association (Wright Finlay & Zak)",
+          "url": "https://www.californiamortgageassociation.org/2026/10/05/lender-beware-accepting-a-post-maturity-partial-payment/",
+          "date": "2026-10-05",
+          "quote": "Send the borrower a Reservation of Rights letter after accepting EACH and every post-maturity payment. ... accepting multi payments over an extended period of time without a ROR letter can legitimately mislead the borrower"
+        },
+        {
+          "title": "Lender Beware: Accepting a Post-Maturity Partial Payment",
+          "publisher": "California Mortgage Association (Wright Finlay & Zak)",
+          "url": "https://www.californiamortgageassociation.org/2026/10/05/lender-beware-accepting-a-post-maturity-partial-payment/",
+          "date": "2026-10-05",
+          "quote": "Many also specifically provide that acceptance of late or partial payments does not extend or modify the loan."
+        }
+      ],
+      "derived": [
+        {
+          "figure": "$4,900",
+          "calc": "illustrative payment due, chosen by author"
+        },
+        {
+          "figure": "$3,200",
+          "calc": "illustrative amount received, chosen by author"
+        },
+        {
+          "figure": "$1,700",
+          "calc": "4900 - 3200 = 1700"
+        }
+      ],
+      "status": "queued",
+      "buffer_id": "6b195d7d313d50c2da10a9ee"
+    },
+    {
+      "channel": "fb",
+      "slot_local": "2026-12-11T12:47:00-05:00",
+      "topic": "vaulted-loan-payments-tracking",
+      "kind": "product",
+      "text": "Two notes, both 12 percent on $250,000. One counts a year as 365 days, the other as 360. Daily interest is $82.19 on one and $83.33 on the other, so a payoff depends on what the note says.\n\nVaulted says it calculates interest and payoffs the way your note says. The site lists loans, payments and interest that follow the note, and a printable payoff to the day.\n\nIt records the payments your borrowers make. It does not collect or move that money.\n\nRead the day count in the note before you quote a payoff.\n\nvaultedonline.com",
+      "alt": "Two cards compare daily interest on $250,000 at 12 percent: $82.19 under Actual/365 and $83.33 under Actual/360. Below, three notes from the Vaulted site: loans, payments and interest that follow the note; a printable payoff to the day; records payments, never holds money.",
+      "image": "images/2026-12-11/1247-fb-vaulted-loan-payments-tracking.png",
+      "sources": [
+        {
+          "title": "Actual/365, Actual/360 or 30/360: how day count changes what a borrower owes",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/day-count-conventions-private-lending",
+          "date": "2026-11-15",
+          "quote": "Vaulted calculates interest and payoffs the way your note says."
+        },
+        {
+          "title": "Same article, per-diem sentence",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/day-count-conventions-private-lending",
+          "date": "2026-11-15",
+          "quote": "The per-diem figure on a payoff letter is the balance times the rate divided by 365 or 360."
+        },
+        {
+          "title": "Vaulted home page",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/",
+          "date": "2026-12-06",
+          "quote": "Payments with interest that follows the note, reminders and late tracking, and a printable payoff to the day."
+        },
+        {
+          "title": "Vaulted home page, plan features",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/",
+          "date": "2026-12-06",
+          "quote": "Loans, payments and interest that follow the note"
+        },
+        {
+          "title": "Vaulted security page",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/security",
+          "date": "2026-11-30",
+          "quote": "Vaulted records the payments your borrowers make. It does not collect or move that money."
+        },
+        {
+          "title": "Vaulted home page, never holds money",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/",
+          "date": "2026-12-06",
+          "quote": "Vaulted records payments and never holds money."
+        }
+      ],
+      "derived": [
+        {
+          "figure": "$250,000 at 12 percent",
+          "calc": "illustrative loan figures taken from the Vaulted day-count article table caption: $250,000 at 12% simple interest, 2026"
+        },
+        {
+          "figure": "$82.19",
+          "calc": "250000*0.12/365 = 82.19"
+        },
+        {
+          "figure": "$83.33",
+          "calc": "250000*0.12/360 = 83.33"
+        },
+        {
+          "figure": "365 and 360",
+          "calc": "day-count divisors named in the source article"
+        }
+      ],
+      "status": "held",
+      "buffer_id": null
+    },
+    {
+      "channel": "li",
+      "slot_local": "2026-12-11T14:00:00-05:00",
+      "topic": "vaulted-li-loan-page-overview",
+      "kind": "product",
+      "text": "Closing is Friday. Title is in, the payoff letter is not, and two people each assume the other is chasing the insurance binder. Whose item was it?\n\nThe Vaulted site walks a sample $285,000 bridge loan at 1550 Pine Ave through every stage on one page. At the clear to close stage, it shows a checklist per loan with an owner for every item, and says blocking items stop the loan moving to closing.\n\nThe site then covers draws, payoff and investor reporting.\n\nBefore the clock starts, put one name next to every closing item.",
+      "alt": "Light graphic titled Every stage of one loan and who owns each item. Sample loan 1550 Pine Ave, a $285,000 bridge. Six numbered stage cards: screen the inquiry, read the term sheet, clear to close (highlighted), fund the draws, collect and pay off, report to investors. Callout: a checklist per loan with an owner for every item.",
+      "image": "images/2026-12-11/1400-li-vaulted-loan-page-overview.png",
+      "sources": [
+        {
+          "title": "Vaulted home page, Every stage of the loan, on the same page",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com",
+          "date": "2026-12-06",
+          "quote": "A checklist per loan with an owner for every item."
+        },
+        {
+          "title": "Vaulted home page, Clear to close",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com",
+          "date": "2026-12-06",
+          "quote": "Blocking items stop the loan moving to closing."
+        },
+        {
+          "title": "Vaulted home page, sample loan",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com",
+          "date": "2026-12-06",
+          "quote": "Sample loan: 1550 Pine Ave, a $285,000 bridge."
+        }
+      ],
+      "derived": [
+        {
+          "figure": "Closing is Friday, title in, payoff letter not, insurance binder",
+          "calc": "illustrative opening scenario, not a Vaulted claim"
+        },
+        {
+          "figure": "six stages",
+          "calc": "len(['Screen the inquiry','Read the term sheet','Clear to close','Fund the draws','Collect and pay off','Report to investors']) = 6"
+        }
+      ],
+      "status": "queued",
+      "buffer_id": "6b15f16868318216fab82cee"
+    },
+    {
+      "channel": "fb",
+      "slot_local": "2026-12-11T17:27:00-05:00",
+      "topic": "draw-request-package-basics",
+      "kind": "product",
+      "text": "A borrower asks for a $35,000 draw from a $210,000 rehab holdback. That is one sixth of the holdback. What should come with it?\n\nWhat a lender asks for varies by lender. A lender can ask which budget line the draw belongs to, photos of the work, and the lien waiver for the last payment.\n\nIn Vaulted, borrowers send draw requests, with photos, through their portal. Draws are tied to the loan's budget categories, and each draw tracks its lien waiver as not received, conditional or unconditional.\n\nA lender can ask for the same short list on every request.\n\nvaultedonline.com",
+      "alt": "Light graphic titled What to ask for with a draw request. A bar split into six segments with one highlighted shows a $35,000 draw is one sixth of a $210,000 rehab holdback (illustrative). Three cards: the budget line, photos of the work, the last lien waiver. A panel describes draw requests in Vaulted.",
+      "image": "images/2026-12-11/1727-fb-vaulted-draw-request-package-basics.png",
+      "sources": [
+        {
+          "title": "Five checks before you fund a construction draw",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
+          "date": "2026-11-20",
+          "quote": "Borrowers send draw requests, with photos, through their portal."
+        },
+        {
+          "title": "Five checks before you fund a construction draw",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
+          "date": "2026-11-20",
+          "quote": "Draws are tied to the loan's budget categories, so you can see what each line was budgeted and what's been drawn against it."
+        },
+        {
+          "title": "Five checks before you fund a construction draw",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
+          "date": "2026-11-20",
+          "quote": "Each draw also tracks its lien waiver as not received, conditional or unconditional."
+        },
+        {
+          "title": "Five checks before you fund a construction draw",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
+          "date": "2026-11-20",
+          "quote": "Before you release the next draw, you want the waiver for the money you already sent."
+        },
+        {
+          "title": "Glossary: Holdback",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/glossary",
+          "date": "2026-12-06",
+          "quote": "A holdback is the part of a loan the lender keeps back at closing, usually the renovation or construction budget"
+        }
+      ],
+      "derived": [
+        {
+          "figure": "$35,000 draw",
+          "calc": "illustrative input chosen by assignment"
+        },
+        {
+          "figure": "$210,000 holdback",
+          "calc": "illustrative input chosen by assignment"
+        },
+        {
+          "figure": "one sixth",
+          "calc": "210000/35000 = 6.0, so 35000/210000 = 1/6"
+        }
+      ],
+      "status": "held",
+      "buffer_id": null
+    },
+    {
+      "channel": "fb",
+      "slot_local": "2026-12-12T09:32:00-05:00",
+      "topic": "rehab-scope-vs-budget-sanity-check",
+      "kind": "evergreen",
+      "text": "A rehab budget says $42,900 for a 1,100 square foot house. Does that scope hold up?\n\nOne quick screen: divide the budget by the square feet being renovated. $42,900 divided by 1,100 is $39 per square foot.\n\nLenders can then compare that to the borrower's finished rehabs or the contractor's other bids. If those landed near $62 per square foot, the same scope would be about $68,200. A $25,300 gap is a question to ask, not an answer.\n\nTreat it as a rough screen and confirm it with a detailed estimate. Costs vary by location. Figures are illustrative.\n\nvaultedonline.com",
+      "alt": "Formula and bar chart: a $42,900 rehab budget divided by 1,100 square feet is $39 per square foot, against an illustrative $62 per square foot for comparable rehabs, a $23 difference. Cards show $68,200 implied cost and a $25,300 gap. Illustrative figures.",
+      "image": "images/2026-12-12/0932-fb-rehab-scope-vs-budget-sanity-check.png",
+      "sources": [
+        {
+          "title": "Construction Cost Per Square Foot Guide",
+          "publisher": "Grace General Construction",
+          "url": "https://www.gracegeneralconstruction.com/construction-cost-per-square-foot-guide/",
+          "date": "2026-03-20",
+          "quote": "Cost per square foot estimates are helpful for early planning but should always be confirmed with detailed project estimates."
+        },
+        {
+          "title": "Construction Cost Per Square Foot Guide (location)",
+          "publisher": "Grace General Construction",
+          "url": "https://www.gracegeneralconstruction.com/construction-cost-per-square-foot-guide/",
+          "date": "2026-03-20",
+          "quote": "Construction costs vary significantly depending on location."
+        },
+        {
+          "title": "How to calculate construction cost per square feet",
+          "publisher": "Construct Estimates",
+          "url": "https://constructestimates.com/how-to-calculate-construction-cost-per-square-feet/",
+          "date": "2025-05-22",
+          "quote": "Now comes the last step: divide that total cost by the square footage."
+        }
+      ],
+      "derived": [
+        {
+          "figure": "$42,900",
+          "calc": "illustrative rehab budget"
+        },
+        {
+          "figure": "1,100",
+          "calc": "illustrative square feet renovated"
+        },
+        {
+          "figure": "$39",
+          "calc": "42900/1100 = 39.0"
+        },
+        {
+          "figure": "$62",
+          "calc": "illustrative per square foot figure from comparable rehabs"
+        },
+        {
+          "figure": "$68,200",
+          "calc": "62*1100 = 68200"
+        },
+        {
+          "figure": "$25,300",
+          "calc": "68200-42900 = 25300"
+        },
+        {
+          "figure": "$23",
+          "calc": "62-39 = 23"
+        }
+      ],
+      "status": "queued",
+      "buffer_id": "6b195d7e313d50c2da10aa30"
+    },
+    {
+      "channel": "fb",
+      "slot_local": "2026-12-12T13:47:00-05:00",
+      "topic": "vaulted-lien-waiver-status",
+      "kind": "product",
+      "text": "The last draw went out last week. The next one is requested. Which waiver is on file for the money already sent?\n\nThe answer changes the risk. A conditional waiver only takes effect once the contractor is actually paid. An unconditional waiver is effective as soon as it is signed, so it is the one you want once the payment has cleared.\n\nIn Vaulted, each draw tracks its lien waiver as not received, conditional or unconditional.\n\nA general contractor waiver does not cover unpaid subcontractors and suppliers. Forms and rules vary by state.\n\nvaultedonline.com",
+      "alt": "Three cards show the lien waiver statuses tracked on each draw: not received, conditional (takes effect once the contractor is actually paid) and unconditional (effective as soon as it is signed). A note says a general contractor waiver does not cover unpaid subcontractors and suppliers.",
+      "image": "images/2026-12-12/1347-fb-vaulted-lien-waiver-status.png",
+      "sources": [
+        {
+          "title": "Five things to check before you fund a construction draw",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
+          "date": "2026-11-20",
+          "quote": "Each draw also tracks its lien waiver as not received, conditional or unconditional."
+        },
+        {
+          "title": "Five things to check before you fund a construction draw",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
+          "date": "2026-11-20",
+          "quote": "An unconditional waiver is effective as soon as it's signed, so it's the one you want once the payment has cleared."
+        },
+        {
+          "title": "Five things to check before you fund a construction draw",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
+          "date": "2026-11-20",
+          "quote": "A conditional waiver only takes effect once the contractor is actually paid,"
+        },
+        {
+          "title": "Five things to check before you fund a construction draw",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
+          "date": "2026-11-20",
+          "quote": "Before you release the next draw, you want the waiver for the money you already sent."
+        },
+        {
+          "title": "Five things to check before you fund a construction draw",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
+          "date": "2026-11-20",
+          "quote": "Also remember that a waiver from the general contractor doesn't cover subcontractors and suppliers who haven't been paid."
+        },
+        {
+          "title": "Five things to check before you fund a construction draw",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
+          "date": "2026-11-20",
+          "quote": "Waiver forms and rules vary by state, and some states require specific wording"
+        }
+      ],
+      "derived": [],
+      "status": "held",
+      "buffer_id": null
+    },
+    {
+      "channel": "fb",
+      "slot_local": "2026-12-12T17:27:00-05:00",
+      "topic": "payoff-request-process-basics",
+      "kind": "product",
+      "text": "A title company asks for a payoff on a $90,000 loan at 12 percent. Interest has accrued for 17 days. What is the figure?\n\nPer day interest on Actual/360 is $90,000 times 12 percent divided by 360, or $30. Seventeen days is $510, before any fees.\n\nEvery payoff figure is true for one day only. If closing slips two days, add $60.\n\nA lender can show the good-through date and the per-day amount on the statement. In Vaulted, you pick a payoff date on the loan and get a payoff statement for that day.\n\nvaultedonline.com",
+      "alt": "Worked payoff example. $90,000 times 12 percent divided by 360 equals $30 a day. 17 days of interest is $510 before fees. If closing slips two days, add $60. Every payoff figure is true for one day only.",
+      "image": "images/2026-12-12/1727-fb-payoff-request-process-basics.png",
+      "sources": [
+        {
+          "title": "What a payoff letter should show, and why borrowers dispute them",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/what-a-payoff-letter-should-show",
+          "date": "2026-11-23",
+          "quote": "Every payoff figure is true for one day only. In Vaulted, you pick a payoff date on the loan and get a payoff statement for that day. Every plan can print the statement or save it as a PDF."
+        },
+        {
+          "title": "Actual/365, Actual/360 or 30/360: how day count changes what a borrower owes",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/day-count-conventions-private-lending",
+          "date": "2026-11-15",
+          "quote": "The per-diem figure on a payoff letter is the balance times the rate divided by 365 or 360."
+        },
+        {
+          "title": "What is a payoff amount and is it the same as my current balance?",
+          "publisher": "Consumer Financial Protection Bureau",
+          "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-payoff-amount-and-is-it-the-same-as-my-current-balance-en-205/",
+          "date": "2026-08-28",
+          "quote": "Your payoff amount includes the payment of any interest due through the day you intend to pay off your loan."
+        }
+      ],
+      "derived": [
+        {
+          "figure": "$90,000, 12 percent, 17 days",
+          "calc": "illustrative inputs chosen by assignment"
+        },
+        {
+          "figure": "$30",
+          "calc": "90000*0.12/360 = 30.0"
+        },
+        {
+          "figure": "$510",
+          "calc": "30*17 = 510"
+        },
+        {
+          "figure": "$60",
+          "calc": "30*2 = 60 (illustrative two day slip)"
+        }
+      ],
+      "status": "held",
+      "buffer_id": null
+    },
+    {
+      "channel": "fb",
+      "slot_local": "2026-12-13T10:15:00-05:00",
+      "topic": "exit-fee-vs-prepayment-penalty-basics",
+      "kind": "evergreen",
+      "text": "Two loans, both $700,000. Loan A has a 1 percent exit fee. Loan B has a 2 percent prepayment penalty on payoffs in the first six months.\n\nPayoff at month 4: Loan A owes $7,000. Loan B owes $14,000.\n\nPayoff at month 12: Loan A still owes $7,000. Loan B owes $0.\n\nOne lender glossary describes an exit fee as generally due regardless of timing. A prepayment penalty specifically discourages early repayment. Some agreements blend the two, so read the term sheet to see which applies. Terms vary by lender.\n\nvaultedonline.com",
+      "alt": "Two cards compare a 1 percent exit fee and a 2 percent prepayment penalty on an illustrative $700,000 loan: at month 4 the fees are $7,000 and $14,000; at month 12 they are $7,000 and $0.",
+      "image": "images/2026-12-13/1015-fb-exit-fee-vs-prepayment-penalty.png",
+      "sources": [
+        {
+          "title": "Exit Fee",
+          "publisher": "Flow Capital",
+          "url": "https://www.flowcap.com/glossary/exit-fee",
+          "date": "2026-12-06 (accessed; page undated)",
+          "quote": "An exit fee is generally due regardless of timing, though some agreements blend the two."
+        },
+        {
+          "title": "Exit Fee",
+          "publisher": "Flow Capital",
+          "url": "https://www.flowcap.com/glossary/exit-fee",
+          "date": "2026-12-06 (accessed; page undated)",
+          "quote": "A prepayment penalty specifically discourages early repayment."
+        },
+        {
+          "title": "Exit Fee",
+          "publisher": "Flow Capital",
+          "url": "https://www.flowcap.com/glossary/exit-fee",
+          "date": "2026-12-06 (accessed; page undated)",
+          "quote": "Read the term sheet to see which applies."
+        },
+        {
+          "title": "Prepayment penalty",
+          "publisher": "Chase",
+          "url": "https://www.chase.com/personal/mortgage/education/managing-your-mortgage/prepayment-penalty",
+          "date": "2025-08-22",
+          "quote": "A prepayment penalty is a fee charged by mortgage providers when a borrower pays off a loan, whether partially or fully,"
+        }
+      ],
+      "derived": [
+        {
+          "figure": "$700,000, 1 percent, 2 percent, six months, month 4, month 12",
+          "calc": "illustrative inputs chosen by me"
+        },
+        {
+          "figure": "$7,000",
+          "calc": "700000*0.01 = 7000.0"
+        },
+        {
+          "figure": "$14,000",
+          "calc": "700000*0.02 = 14000.0"
+        },
+        {
+          "figure": "$0",
+          "calc": "month 12 is outside the 6-month window, so 0"
+        }
+      ],
+      "status": "held",
+      "buffer_id": null
+    },
+    {
+      "channel": "fb",
+      "slot_local": "2026-12-13T13:47:00-05:00",
+      "topic": "vaulted-interest-reserve",
+      "kind": "product",
+      "text": "A loan paid from its reserve can look current for months while the project falls behind.\n\nAn interest reserve is money set aside at closing to pay a loan's interest for a set number of months.\n\nIn Vaulted, you enter the reserve on the loan's terms. When you log a payment, you tick \"Paid from the loan's interest reserve\". The terms then show how much of the reserve is left and about how many months of interest it covers at today's balance and rate. If more is marked paid from it than it held, Vaulted shows it in red.\n\nvaultedonline.com",
+      "alt": "Four numbered steps show how an interest reserve is tracked on a loan in Vaulted: enter it on the loan terms, tick Paid from the loan's interest reserve when logging a payment, read the reserve left and about how many months it covers, and see an overdrawn reserve in red.",
+      "image": "images/2026-12-13/1347-fb-vaulted-interest-reserve.png",
+      "sources": [
+        {
+          "title": "Interest reserves: how they work and how to track them",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/interest-reserves-how-they-work",
+          "date": "2026-11-27",
+          "quote": "An interest reserve is money set aside at closing to pay a loan's interest for a set number of months."
+        },
+        {
+          "title": "Interest reserves: how they work and how to track them",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/interest-reserves-how-they-work",
+          "date": "2026-11-27",
+          "quote": "A loan paid from its reserve can look perfectly current for months"
+        },
+        {
+          "title": "Interest reserves: how they work and how to track them",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/interest-reserves-how-they-work",
+          "date": "2026-11-27",
+          "quote": "In Vaulted you enter the interest reserve on the loan's terms."
+        },
+        {
+          "title": "Interest reserves: how they work and how to track them",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/interest-reserves-how-they-work",
+          "date": "2026-11-27",
+          "quote": "When you log a payment, you tick \"Paid from the loan's interest reserve,\""
+        },
+        {
+          "title": "Interest reserves: how they work and how to track them",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/interest-reserves-how-they-work",
+          "date": "2026-11-27",
+          "quote": "The loan's terms show how much of the reserve is left and about how many months of interest it covers"
+        },
+        {
+          "title": "Interest reserves: how they work and how to track them",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/interest-reserves-how-they-work",
+          "date": "2026-11-27",
+          "quote": "If more has been marked as paid from the reserve than it held, Vaulted shows it in red."
+        }
+      ],
+      "derived": [],
+      "status": "held",
+      "buffer_id": null
+    },
+    {
+      "channel": "fb",
+      "slot_local": "2026-12-13T17:27:00-05:00",
+      "topic": "reserve-balance-burn-down-example",
+      "kind": "product",
+      "text": "A $200,000 loan at 12 percent has a $24,000 interest reserve. How long does it last? (Illustrative.)\n\nAt the full balance, interest is $2,000 a month, so 12 months. But say $100,000 is funded first, then $50,000 more at the start of month 3 and of month 5.\n\nInterest runs $1,000, $1,000, $1,500, $1,500, then $2,000 a month. After six months, $15,000 is left. The reserve runs short in month 14.\n\nMonthly, a lender can compare months of reserve left with months of work left.\n\nvaultedonline.com",
+      "alt": "Bar chart of an illustrative $24,000 interest reserve on a $200,000 loan at 12 percent, month-end balance falling from 23,000 in month 1 to 15,000 in month 6 and 1,000 in month 13, with a dashed bar showing it runs short in month 14.",
+      "image": "images/2026-12-13/1727-fb-reserve-balance-burn-down-example.png",
+      "sources": [
+        {
+          "title": "Interest reserves: how they work and how to track them",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/interest-reserves-how-they-work",
+          "date": "2026-11-27",
+          "quote": "If more has been marked as paid from the reserve than it held, Vaulted shows it in red."
+        },
+        {
+          "title": "Interest reserves: how they work and how to track them",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/interest-reserves-how-they-work",
+          "date": "2026-11-27",
+          "quote": "Every month, check two numbers side by side:"
+        },
+        {
+          "title": "Interest reserves: how they work and how to track them",
+          "publisher": "Vaulted (vaultedonline.com)",
+          "url": "https://vaultedonline.com/insights/interest-reserves-how-they-work",
+          "date": "2026-11-27",
+          "quote": "Remember that the reserve shrinks faster as draws go out, and much faster if the loan moves to a default rate."
+        }
+      ],
+      "derived": [
+        {
+          "figure": "$200,000 loan, 12 percent, $24,000 reserve",
+          "calc": "illustrative inputs"
+        },
+        {
+          "figure": "$100,000 funded first, $50,000 more at month 3 and month 5",
+          "calc": "illustrative inputs; interest on funded balance: 100000, 150000, 200000"
+        },
+        {
+          "figure": "$2,000 a month",
+          "calc": "200000*0.12/12 = 2000.0"
+        },
+        {
+          "figure": "12 months",
+          "calc": "24000/2000 = 12"
+        },
+        {
+          "figure": "$1,000",
+          "calc": "100000*0.12/12 = 1000.0"
+        },
+        {
+          "figure": "$1,500",
+          "calc": "150000*0.12/12 = 1500.0"
+        },
+        {
+          "figure": "$15,000 left after six months",
+          "calc": "24000-(1000*2+1500*2+2000*2) = 15000"
+        },
+        {
+          "figure": "month 14 short",
+          "calc": "after month 13 balance = 24000-(2000+3000+2000*9)=1000; month 14 interest 2000 > 1000"
+        },
+        {
+          "figure": "month-end balances 23,000 22,000 20,500 19,000 17,000 15,000 13,000 11,000 9,000 7,000 5,000 3,000 1,000",
+          "calc": "running subtraction of monthly interest, computed in Python"
+        }
+      ],
+      "status": "held",
+      "buffer_id": null
     }
-   ],
-   "derived": [
-    {
-     "figure": "3 steps",
-     "calc": "illustrative sequence of three steps, no numeric inputs"
-    }
-   ],
-   "status": "queued",
-   "buffer_id": "6b15f152e73672f5f7cf431f"
-  },
-  {
-   "channel": "li",
-   "slot_local": "2026-12-07T11:34:00-05:00",
-   "topic": "vaulted-li-maturity-alerts",
-   "kind": "product",
-   "text": "A loan goes into default. Which interest rate does the payoff use?\n\nTake a $375,000 note at 10 percent with a 15 percent default rate. On a 365 day year, that is $102.74 a day before default and $154.11 after. Over 30 days, the default rate adds $1,541.10.\n\nIn Vaulted, you enter the default rate and the day it applies on each loan. From that day, the loan page and payoff statement use it, and changes to those fields are kept in the change history.\n\nWhat is allowed varies by state. Read the note before quoting a payoff.",
-   "alt": "Two bars compare daily interest on an illustrative $375,000 note: $102.74 a day at the 10 percent note rate and $154.11 a day at a 15 percent default rate. Over 30 days the default rate adds $1,541.10. Vaulted lets a lender enter the default rate and start day.",
-   "image": "images/2026-12-07/1134-li-vaulted-default-interest.png",
-   "sources": [
-    {
-     "title": "Default interest and late fees: setting them in the note and tracking them",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/default-interest-and-late-fees",
-     "date": "2026-12-02",
-     "quote": "On each loan you enter the default rate and the day it applies. From that day, the interest on the loan page and on the payoff statement use the default rate. Every change to those two fields is kept in the loan's change history: who changed it, when, and from what to what. What is allowed for late fees and default rates depends on your state, the loan type and how the note is written."
-    }
-   ],
-   "derived": [
-    {
-     "figure": "$375,000, 10 percent, 15 percent default, 365 day year",
-     "calc": "illustrative inputs chosen by author"
-    },
-    {
-     "figure": "$102.74",
-     "calc": "375000*0.10/365 = 102.7397"
-    },
-    {
-     "figure": "$154.11",
-     "calc": "375000*0.15/365 = 154.1096"
-    },
-    {
-     "figure": "$3,082.19",
-     "calc": "375000*0.10/365*30 = 3082.19"
-    },
-    {
-     "figure": "$4,623.29",
-     "calc": "375000*0.15/365*30 = 4623.29"
-    },
-    {
-     "figure": "$1,541.10",
-     "calc": "(154.1096-102.7397)*30 = 1541.0959"
-    },
-    {
-     "figure": "30 days",
-     "calc": "illustrative period"
-    }
-   ],
-   "status": "queued",
-   "buffer_id": "6b15f165e64ea5ccb4f22588"
-  },
-  {
-   "channel": "fb",
-   "slot_local": "2026-12-07T12:47:00-05:00",
-   "topic": "vaulted-draw-request-hard-stop",
-   "kind": "product",
-   "text": "A borrower asks for the next draw. The work looks about right, so it is tempting to say yes.\n\nCheck the rule first: total funded, including this draw, stays at or below the work verified in place.\n\nOnce an inspection's percent complete is recorded, Vaulted won't approve a draw above the work verified in place. There's no override: you approve less or record a newer inspection.\n\nYou can also set Vaulted to refuse any approval until an inspection is recorded, and to refuse the next draw while the previous one has no lien waiver.\n\nvaultedonline.com",
-   "alt": "Light graphic titled A draw cannot outrun the work, and there is no override. Shows the rule that total funded stays at or below verified work, a draw above verified work is not approved (approve less or record a newer inspection), and two optional refuse settings.",
-   "image": "images/2026-12-07/1247-fb-vaulted-draw-request-hard-stop.png",
-   "sources": [
-    {
-     "title": "Five things to check before you fund a construction draw",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
-     "date": "2026-11-20",
-     "quote": "Once an inspection's percent complete is recorded, Vaulted won't approve a draw above the work verified in place. There's no override: you approve less or record a newer inspection. You can also set Vaulted to refuse any approval until an inspection is recorded, and to refuse the next draw while the previous one has no lien waiver. The rule: total funded, including this draw, stays at or below the work verified in place."
-    }
-   ],
-   "derived": [],
-   "status": "queued",
-   "buffer_id": "6b15f153e73672f5f7cf4346"
-  },
-  {
-   "channel": "fb",
-   "slot_local": "2026-12-07T17:27:00-05:00",
-   "topic": "budget-vs-actual-variance-example",
-   "kind": "product",
-   "text": "At draw 3, a rehab line budgeted at $42,000 shows $47,800 spent. The full rehab budget is $180,000. Is that a problem?\n\nVariance is actual minus budget: $47,800 minus $42,000 is $5,800 over. That is 13.8 percent of the line, but only 3.2 percent of the full budget.\n\nA lender can ask both questions. Is the line trending toward a bigger overrun? And does the work still left on other lines have room to absorb $5,800?\n\nIllustrative numbers only. Vaulted's homepage lists draw budgets by line item.\n\nvaultedonline.com",
-   "alt": "Bar chart of one rehab line at draw 3: budget $42,000, actual spent $47,800, a gold segment showing $5,800 over. Cards show $5,800 over, 13.8 percent of the line, and 3.2 percent of the $180,000 full budget. Illustrative figures.",
-   "image": "images/2026-12-07/1727-fb-budget-vs-actual-variance-example.png",
-   "sources": [
-    {
-     "title": "Vaulted homepage",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com",
-     "date": "2026-12-06 (accessed; page undated)",
-     "quote": "Draw budgets by line item, inspections and lien waivers, and holdbacks that come off your money to lend."
-    }
-   ],
-   "derived": [
-    {
-     "figure": "$180,000",
-     "calc": "illustrative full rehab budget"
-    },
-    {
-     "figure": "$42,000",
-     "calc": "illustrative line budget"
-    },
-    {
-     "figure": "$47,800",
-     "calc": "illustrative actual spent on the line at draw 3"
-    },
-    {
-     "figure": "$5,800",
-     "calc": "47800-42000 = 5800"
-    },
-    {
-     "figure": "13.8 percent",
-     "calc": "round(5800/42000*100,1) = 13.8"
-    },
-    {
-     "figure": "3.2 percent",
-     "calc": "round(5800/180000*100,1) = 3.2"
-    },
-    {
-     "figure": "3",
-     "calc": "draw number, illustrative"
-    }
-   ],
-   "status": "queued",
-   "buffer_id": "6b15f153ae5ec0475a7865fc"
-  },
-  {
-   "channel": "fb",
-   "slot_local": "2026-12-08T09:15:00-05:00",
-   "topic": "bls-construction-jobs-nov-2026",
-   "kind": "data",
-   "text": "Residential construction employment fell by 3,700 jobs in November, its second straight monthly decline, per the BLS jobs report released December 4, 2026 (preliminary data).\n\nOver the last 12 months the sector has shed a net 35,300 jobs. It still employs roughly 3.3 million people.\n\nFor a rehab lender, some contractors may have fewer crews free, though it varies by market and trade. Lenders can ask each contractor how many crews are free and when work can start, then compare that with the budget timeline.\n\nvaultedonline.com",
-   "alt": "Bar chart of November 2026 job changes: all construction up 8,000, residential construction down 3,700 (specialty trade contractors down 3,400, builders and remodelers down 300). Cards show residential down 3,700 in November and down a net 35,300 over 12 months.",
-   "image": "images/2026-12-08/0915-fb-bls-construction-jobs-nov-2026.png",
-   "sources": [
-    {
-     "title": "The Employment Situation News Release, November 2026 (Table B-1)",
-     "publisher": "U.S. Bureau of Labor Statistics",
-     "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
-     "date": "2026-12-04",
-     "quote": "Residential specialty trade contractors 2,381.6 2,383.0 2,377.1 2,353.5 2,365.7 2,349.3 2,341.3 2,337.9 -3.4; Residential building construction 932.9 928.5 935.1 925.7 928.4 922.2 921.2 920.9 -0.3; (p) Preliminary"
-    },
-    {
-     "title": "U.S. Labor Market Softens in November",
-     "publisher": "NAHB Eye On Housing (Jing Fu)",
-     "url": "https://eyeonhousing.org/2026/12/u-s-labor-market-softens-in-november/",
-     "date": "2026-12-04",
-     "quote": "Residential construction employment fell by 3,700, its second consecutive monthly decline, Residential construction employment stood at 3.3 million in November, Over the last 12 months, residential construction has shed a net of 35,300 jobs"
-    },
-    {
-     "title": "Contractors add 8,000 jobs in November",
-     "publisher": "Associated General Contractors of America",
-     "url": "https://www.agc.org/news/2026/12/04/contractors-add-8000-jobs-november-industry-unemployment-rate-falls-record-november-low-32-politics",
-     "date": "2026-12-04",
-     "quote": "Employment at residential builders and subcontractors combined declined by 3,700 workers in November"
-    }
-   ],
-   "derived": [
-    {
-     "figure": "3,700 = 3,400 + 300",
-     "calc": "3400+300 == 3700 (BLS Table B-1 SA changes -3.4k and -0.3k, rounded)"
-    }
-   ],
-   "status": "queued",
-   "buffer_id": "6b15f154e64ea5ccb4f220bc"
-  },
-  {
-   "channel": "li",
-   "slot_local": "2026-12-08T10:21:00-05:00",
-   "topic": "cmbs-delinquency-nov-2026",
-   "kind": "data",
-   "text": "The overall CMBS delinquency rate fell to 7.73 percent in November 2026, down 14 basis points, according to Trepp. But one average hides a wide spread.\n\nOffice was 11.87 percent. Multifamily was 8.25 percent and rose 16 basis points. Industrial was just 1.07 percent.\n\nTrepp counts loans that are 30 or more days delinquent, and CMBS is a different market from private loans. Still, it is useful context.\n\nLenders can compare their own late loans against the property types they hold.",
-   "alt": "Bar chart of CMBS delinquency rates by property type for November 2026 from Trepp: office 11.87 percent, multifamily 8.25 percent up 16 basis points, retail 7.39 percent, lodging 5.94 percent, industrial 1.07 percent. A dashed line marks the overall rate of 7.73 percent.",
-   "image": "images/2026-12-08/1021-li-cmbs-delinquency-nov-2026.png",
-   "sources": [
-    {
-     "title": "CMBS Delinquencies Ease Downward in November as Resolutions Predominate",
-     "publisher": "Connect CRE (Trepp data)",
-     "url": "https://www.connectcre.com/stories/cmbs-delinquencies-ease-downward-in-november-as-resolutions-predominate/",
-     "date": "2026-12-02",
-     "quote": "The Trepp CMBS delinquency rate fell 14 basis points to 7.73% overall in November 2026"
-    },
-    {
-     "title": "Office CMBS delinquency fell 46 bps to 11.87%; Multifamily rose 16 bps to 8.25%",
-     "publisher": "Connect CRE (Trepp data)",
-     "url": "https://www.connectcre.com/stories/cmbs-delinquencies-ease-downward-in-november-as-resolutions-predominate/",
-     "date": "2026-12-02",
-     "quote": "Office CMBS delinquency fell 46 bps to 11.87%"
-    },
-    {
-     "title": "CMBS Delinquency Rate Falls 14 bps to 7.73% in November",
-     "publisher": "CRE Daily via Yahoo Finance (Trepp data)",
-     "url": "https://finance.yahoo.com/real-estate/articles/cmbs-delinquency-rate-falls-14-172245123.html",
-     "date": "2026-12-02",
-     "quote": "Apartment delinquencies rose to 8.25%, up 16 basis points, which puts multifamily ahead of retail."
-    },
-    {
-     "title": "CMBS Delinquency Rate Falls 14 bps to 7.73% in November",
-     "publisher": "CRE Daily via Yahoo Finance (Trepp data)",
-     "url": "https://finance.yahoo.com/real-estate/articles/cmbs-delinquency-rate-falls-14-172245123.html",
-     "date": "2026-12-02",
-     "quote": "It remains by far the worst of the five property types, about 10.8 points above industrial, which dipped to 1.07%."
-    },
-    {
-     "title": "Multifamily CMBS delinquency rate continues rise in November",
-     "publisher": "Yield PRO (Trepp data)",
-     "url": "https://yieldpro.com/2026/12/multifamily-cmbs-delinquency-rate-continues-rise-in-november/",
-     "date": "2026-12-02",
-     "quote": "For delinquencies, Trepp focuses on loans that are 30 or more days delinquent with the current CMBS delinquency report"
-    },
-    {
-     "title": "Multifamily CMBS delinquency rate continues rise in November",
-     "publisher": "Yield PRO (Trepp data)",
-     "url": "https://yieldpro.com/2026/12/multifamily-cmbs-delinquency-rate-continues-rise-in-november/",
-     "date": "2026-12-02",
-     "quote": "The delinquency rate for loans on multifamily property was 8.25 percent."
-    },
-    {
-     "title": "Trepp: CMBS Delinquency Rate Falls to 7.73% as Multifamily Stress Increases",
-     "publisher": "Weekly Real Estate News (Trepp data)",
-     "url": "https://wrenews.com/trepp-november-2026-cmbs-delinquency-7-73/",
-     "date": "2026-12-03",
-     "quote": "Retail 7.39%, Lodging 5.94% unchanged, Industrial 1.07% (summary of Trepp December 1 report)"
-    }
-   ],
-   "derived": [
-    {
-     "figure": "basis points",
-     "calc": "unit; 14 bps = 0.14 percentage points, as stated by sources"
-    },
-    {
-     "figure": "30 or more days",
-     "calc": "definition quoted from Yield PRO"
-    }
-   ],
-   "status": "queued",
-   "buffer_id": "6b15f166e64ea5ccb4f2261d"
-  },
-  {
-   "channel": "fb",
-   "slot_local": "2026-12-08T12:47:00-05:00",
-   "topic": "vaulted-inspection-records",
-   "kind": "product",
-   "text": "A contractor says framing is done and asks for the next draw. What does the loan file show about it?\n\nIn Vaulted, construction draws come with inspections and lien waivers. Draw budgets are set by line item, and holdbacks come off your money to lend.\n\nThe sample loan on the site shows how it reads: Draw 2, framing, $40,000 funded. Inspection Nov 12, passed. Holdback left, $60,000.\n\nBefore funding a draw, a lender can ask two things. What was inspected, and what is still held back?\n\nvaultedonline.com",
-   "alt": "Light graphic titled Construction draws with inspection records. A sample loan card shows Draw 2 framing $40,000 funded, Inspection Nov 12 passed, Holdback left $60,000, beside a list: draw budget by line item, inspection, lien waiver.",
-   "image": "images/2026-12-08/1247-fb-vaulted-inspection-records.png",
-   "sources": [
-    {
-     "title": "Vaulted home page, Fund the draws",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com",
-     "date": "2026-12-06",
-     "quote": "Draw budgets by line item, inspections and lien waivers, and holdbacks that come off your money to lend."
-    },
-    {
-     "title": "Vaulted home page, sample loan card (sample values)",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com",
-     "date": "2026-12-06",
-     "quote": "Draw 2 \u00b7 framing $40,000 Funded / Inspection Nov 12 Passed / Holdback left $60,000"
-    }
-   ],
-   "derived": [],
-   "status": "queued",
-   "buffer_id": "6b15f15416d4a81b5afe2183"
-  },
-  {
-   "channel": "fb",
-   "slot_local": "2026-12-08T17:27:00-05:00",
-   "topic": "loan-status-categories-basics",
-   "kind": "product",
-   "text": "A $250,000 loan at 11.5 percent, interest only, bills $2,395.83 a month. Which status does that loan have today?\n\nHere are four plain labels a lender might use. Current: payments are up to date. Late: the borrower is not up to date on payments. Matured: the day the final payment is due has arrived. Paid off: the balance is settled.\n\nA loan can be late and matured at once, and a matured loan can still carry a full balance. Lenders can compare each loan status to its dates.\n\nvaultedonline.com",
-   "alt": "Four cards labeled Current, Late, Matured and Paid off with plain definitions, plus an illustrative $250,000 loan at 11.5 percent paying $2,395.83 a month interest only, and a note that a loan can be late and matured at once.",
-   "image": "images/2026-12-08/1727-fb-loan-status-categories-basics.png",
-   "sources": [
-    {
-     "title": "What is a mortgage maturity date",
-     "publisher": "Rocket Mortgage",
-     "url": "https://www.rocketmortgage.com/learn/what-is-mortgage-maturity-date",
-     "date": "2025-10-15",
-     "quote": "The mortgage maturity date is the specific day your final loan payment is due."
-    },
-    {
-     "title": "What is a mortgage maturity date (balloon)",
-     "publisher": "Rocket Mortgage",
-     "url": "https://www.rocketmortgage.com/learn/what-is-mortgage-maturity-date",
-     "date": "2025-10-15",
-     "quote": "the repayment schedule includes a large lump-sum payment, often at the maturity date."
-    },
-    {
-     "title": "Delinquent loans",
-     "publisher": "Upstart",
-     "url": "https://www.upstart.com/learn/delinquent-loans",
-     "date": "2026-02-24",
-     "quote": "Delinquent loans are any outstanding loan obligations for which the borrower is not up-to-date with their loan payments."
-    }
-   ],
-   "derived": [
-    {
-     "figure": "$250,000 and 11.5 percent",
-     "calc": "illustrative inputs chosen from assignment"
-    },
-    {
-     "figure": "$2,395.83",
-     "calc": "250000*0.115/12 = 2395.8333"
-    }
-   ],
-   "status": "queued",
-   "buffer_id": "6b15f15516d4a81b5afe21f1"
-  },
-  {
-   "channel": "fb",
-   "slot_local": "2026-12-09T08:56:00-05:00",
-   "topic": "pmms-dec3-2026",
-   "kind": "data",
-   "text": "The 30-year fixed rate averaged 7.21 percent as of December 3, 2026, according to Freddie Mac. That is unchanged from last week. A year ago it averaged 6.19 percent.\n\nFor some bridge loans, the exit depends on the borrower refinancing. On an illustrative $375,000 balance over 30 years, principal and interest is about $2,548 a month at 7.21 percent. At 6.19 percent it was about $2,294. That is $254 more every month.\n\nLenders can re-run the exit payment at a current rate before relying on an old plan. Actual rates vary by borrower and loan.\n\nvaultedonline.com",
-   "alt": "Two cards compare a 30-year fixed mortgage rate of 6.19 percent a year ago with 7.21 percent as of December 3, 2026 (Freddie Mac). On an illustrative $375,000 loan, payment rises from $2,294 to $2,548 a month, a difference of $254.",
-   "image": "images/2026-12-09/0856-fb-pmms-dec3-2026.png",
-   "sources": [
-    {
-     "title": "Mortgage Rates (Primary Mortgage Market Survey)",
-     "publisher": "Freddie Mac",
-     "url": "https://www.freddiemac.com/pmms",
-     "date": "2026-12-06 (accessed; page undated)",
-     "quote": "The 30-year fixed-rate mortgage averaged 7.21% as of December 3, 2026, unchanged from last week."
-    },
-    {
-     "title": "Mortgage Rates (Primary Mortgage Market Survey)",
-     "publisher": "Freddie Mac",
-     "url": "https://www.freddiemac.com/pmms",
-     "date": "2026-12-06 (accessed; page undated)",
-     "quote": "A year ago at this time, the 30-year FRM averaged 6.19%."
-    }
-   ],
-   "derived": [
-    {
-     "figure": "$375,000",
-     "calc": "illustrative loan balance, chosen by us"
-    },
-    {
-     "figure": "$2,548",
-     "calc": "P*i/(1-(1+i)**-360), P=375000, i=0.0721/12 -> 2547.99"
-    },
-    {
-     "figure": "$2,294",
-     "calc": "same formula, i=0.0619/12 -> 2294.33"
-    },
-    {
-     "figure": "$254",
-     "calc": "2547.99-2294.33 = 253.67, rounds to 254"
-    },
-    {
-     "figure": "30 years",
-     "calc": "illustrative term, 360 months"
-    }
-   ],
-   "status": "queued",
-   "buffer_id": "6b15f156e64ea5ccb4f2219c"
-  },
-  {
-   "channel": "fb",
-   "slot_local": "2026-12-09T12:47:00-05:00",
-   "topic": "vaulted-borrower-portal-draws",
-   "kind": "product",
-   "text": "A draw request is the borrower's description of the work. Photos help, but they show what the borrower chose to photograph.\n\nIn Vaulted, borrowers send draw requests, with photos, through their portal. A borrower sees only the loans their lender invited them to.\n\nEvery draw carries its own inspection record: the inspector, the day it was ordered and the day it was done. Each draw also tracks its lien waiver as not received, conditional or unconditional.\n\nThe request starts the draw. The inspection and the waiver help a lender check it.\n\nvaultedonline.com",
-   "alt": "Light graphic titled Borrowers send the draw request, the lender checks the work. Three cards: borrower portal request with photos; inspection record with inspector, day ordered and day done; lien waiver status of not received, conditional or unconditional.",
-   "image": "images/2026-12-09/1247-fb-vaulted-borrower-portal-draws.png",
-   "sources": [
-    {
-     "title": "Five things to check before you fund a construction draw",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
-     "date": "2026-11-20",
-     "quote": "A draw request is the borrower's description of the work. Photos from the borrower help, but they show what the borrower chose to photograph. Borrowers send draw requests, with photos, through their portal. In Vaulted, every draw carries its own inspection record: the inspector, the day it was ordered and the day it was done. Each draw also tracks its lien waiver as not received, conditional or unconditional."
-    },
-    {
-     "title": "Security",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/security",
-     "date": "2026-11-01",
-     "quote": "A borrower sees only the loans their lender invited them to, and an investor sees only their own investment."
-    }
-   ],
-   "derived": [],
-   "status": "queued",
-   "buffer_id": "6b15f156e154bdb5d42f3fe1"
-  },
-  {
-   "channel": "li",
-   "slot_local": "2026-12-09T17:09:00-05:00",
-   "topic": "vaulted-li-investor-reporting",
-   "kind": "product",
-   "text": "A fund collects $15,500 of the $18,000 due. After $1,000 of expenses, $14,500 came in and $15,000 went out. Will investors see why payouts ran $500 ahead?\n\nThe Vaulted article on monthly investor statements lists five items a statement can show. Their capital and share of the fund. What they were paid, and for which period. Where the money is. What came in against what went out. Loans that are not paying.\n\nIf distributions run ahead of collections, the article says to say so and say why.\n\nIt notes private investors are largely on their own for information.",
-   "alt": "Four cards from a worked example: $15,500 collected of $18,000 due, $14,500 after $1,000 of expenses, $15,000 distributed, and a $500 gap. Below, five items a monthly investor statement should show, and a note to say why payouts ran ahead of collections.",
-   "image": "images/2026-12-09/1709-li-vaulted-li-investor-statement-gap.png",
-   "sources": [
-    {
-     "title": "What private-money investors expect in a monthly statement",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/what-investors-expect-in-a-monthly-statement",
-     "date": "2026-11-30",
-     "quote": "One $250,000 loan missed its $2,500 payment, so the fund collected $15,500 of the $18,000 due."
-    },
-    {
-     "title": "What private-money investors expect in a monthly statement",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/what-investors-expect-in-a-monthly-statement",
-     "date": "2026-11-30",
-     "quote": "After $1,000 of expenses, $14,500 came in and $15,000 went out: the fund paid $500 more than it took in this month."
-    },
-    {
-     "title": "What private-money investors expect in a monthly statement",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/what-investors-expect-in-a-monthly-statement",
-     "date": "2026-11-30",
-     "quote": "Investors in private deals are largely on their own for information"
-    },
-    {
-     "title": "What private-money investors expect in a monthly statement",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/what-investors-expect-in-a-monthly-statement",
-     "date": "2026-11-30",
-     "quote": "If distributions run ahead of collections, say so and say why, for example cash held from an earlier month."
-    },
-    {
-     "title": "What private-money investors expect in a monthly statement",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/what-investors-expect-in-a-monthly-statement",
-     "date": "2026-11-30",
-     "quote": "Their capital and their share of the fund; What they were paid, and for which period; Where the money is; What came in against what went out; Loans that are not paying"
-    }
-   ],
-   "derived": [
-    {
-     "figure": "$14,500",
-     "calc": "15500-1000 = 14500"
-    },
-    {
-     "figure": "$500",
-     "calc": "15000-14500 = 500"
-    }
-   ],
-   "status": "queued",
-   "buffer_id": "6b15f167e154bdb5d42f45a6"
-  },
-  {
-   "channel": "fb",
-   "slot_local": "2026-12-09T17:27:00-05:00",
-   "topic": "investor-pro-rata-distribution-example",
-   "kind": "product",
-   "text": "Three investors fund one $120,000 loan: $60,000, $40,000 and $20,000. The loan pays $12,000 in interest. Who gets what? (Illustrative numbers.)\n\nPro rata means each investor's share of the interest matches their share of the loan.\n\n$60,000 / $120,000 = 50 percent, so $6,000.\n$40,000 / $120,000 = 33.3 percent, so $4,000.\n$20,000 / $120,000 = 16.7 percent, so $2,000.\n\nThose add back to $12,000. Fees or servicing splits would change the math, and terms vary by lender.\n\nVaulted describes investor reporting as statements, distributions and year-end figures for every investor, from their own portal.\n\nvaultedonline.com",
-   "alt": "Table splitting $12,000 of interest on a $120,000 loan among three investors: $60,000 is 50 percent and gets $6,000, $40,000 is 33.3 percent and gets $4,000, $20,000 is 16.7 percent and gets $2,000. Illustrative figures.",
-   "image": "images/2026-12-09/1727-fb-investor-pro-rata-distribution-example.png",
-   "sources": [
-    {
-     "title": "Vaulted homepage",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com",
-     "date": "2026-12-06",
-     "quote": "Statements, distributions and year-end figures for every investor, from their own portal."
-    }
-   ],
-   "derived": [
-    {
-     "figure": "$120,000 loan; $60,000/$40,000/$20,000; $12,000 interest",
-     "calc": "illustrative inputs chosen by assignment; 60000+40000+20000 = 120000"
-    },
-    {
-     "figure": "50 percent",
-     "calc": "60000/120000*100 = 50.0"
-    },
-    {
-     "figure": "33.3 percent",
-     "calc": "40000/120000*100 = 33.33"
-    },
-    {
-     "figure": "16.7 percent",
-     "calc": "20000/120000*100 = 16.67"
-    },
-    {
-     "figure": "$6,000",
-     "calc": "12000*60000/120000 = 6000"
-    },
-    {
-     "figure": "$4,000",
-     "calc": "12000*40000/120000 = 4000"
-    },
-    {
-     "figure": "$2,000",
-     "calc": "12000*20000/120000 = 2000"
-    },
-    {
-     "figure": "100 percent / $12,000 total",
-     "calc": "6000+4000+2000 = 12000"
-    }
-   ],
-   "status": "queued",
-   "buffer_id": "6b15f157e73672f5f7cf4439"
-  },
-  {
-   "channel": "fb",
-   "slot_local": "2026-12-10T08:25:00-05:00",
-   "topic": "lender-reserve-account-basics",
-   "kind": "evergreen",
-   "text": "Say a lender collects a monthly reserve for a $5,100 tax bill and a $3,300 insurance premium. How much should each deposit be?\n\nIllustrative math: $5,100 plus $3,300 is $8,400 a year. Divided by 12, that is $700 a month.\n\nOn loans the federal escrow rule covers, a cushion can be no greater than one-sixth of annual disbursements. Here that is $1,400.\n\nThe coverage rules exempt credit primarily for a business, commercial, or agricultural purpose, so terms vary by lender. Not legal advice.\n\nvaultedonline.com",
-   "alt": "Cards showing illustrative property taxes of $5,100 plus insurance of $3,300 equal $8,400 a year, a $700 monthly deposit, and a $1,400 cushion cap of one-sixth for covered loans, with a note that business purpose loans vary by lender.",
-   "image": "images/2026-12-10/0825-fb-lender-reserve-account-basics.png",
-   "sources": [
-    {
-     "title": "What should I do if I'm having problems with my escrow or impound account?",
-     "publisher": "Consumer Financial Protection Bureau",
-     "url": "https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-if-im-having-problems-with-my-escrow-or-impound-account-en-2082/",
-     "date": "2024-05-28",
-     "quote": "An escrow account is an account set up by your mortgage lender to pay certain property-related expenses on your behalf."
-    },
-    {
-     "title": "12 CFR 1024.17 Escrow accounts",
-     "publisher": "Consumer Financial Protection Bureau (regulations page)",
-     "url": "https://www.consumerfinance.gov/rules-policy/regulations/1024/17/-",
-     "date": "2026-12-06",
-     "quote": "The cushion must be no greater than one-sixth (1/6) of the estimated total annual disbursements from the escrow account. (page undated, accessed 2026-12-06)"
-    },
-    {
-     "title": "12 CFR 1024.17 Escrow accounts",
-     "publisher": "Legal Information Institute, Cornell Law School",
-     "url": "https://www.law.cornell.edu/cfr/text/12/1024.17",
-     "date": "2026-12-06",
-     "quote": "This section sets out the requirements for an escrow account that a lender establishes in connection with a federally related mortgage loan. (page undated, accessed 2026-12-06)"
-    },
-    {
-     "title": "12 CFR 1024.5 Coverage of RESPA",
-     "publisher": "Consumer Financial Protection Bureau (regulations page)",
-     "url": "https://www.consumerfinance.gov/rules-policy/regulations/1024/2021-08-31/5/",
-     "date": "2021-08-31",
-     "quote": "An extension of credit primarily for a business, commercial, or agricultural purpose"
-    },
-    {
-     "title": "12 CFR 1024.5 Coverage of RESPA",
-     "publisher": "Legal Information Institute, Cornell Law School",
-     "url": "https://www.law.cornell.edu/cfr/text/12/1024.5",
-     "date": "2026-12-06",
-     "quote": "An extension of credit primarily for a business, commercial, or agricultural purpose. (page undated, accessed 2026-12-06)"
-    }
-   ],
-   "derived": [
-    {
-     "figure": "$5,100 and $3,300",
-     "calc": "illustrative inputs chosen by author (annual property taxes and insurance premium)"
-    },
-    {
-     "figure": "$8,400",
-     "calc": "5100 + 3300 = 8400"
-    },
-    {
-     "figure": "$700",
-     "calc": "8400 / 12 = 700"
-    },
-    {
-     "figure": "$1,400",
-     "calc": "8400 / 6 = 1400 (one-sixth cushion cap)"
-    },
-    {
-     "figure": "12",
-     "calc": "months per year"
-    },
-    {
-     "figure": "one-sixth",
-     "calc": "1/6 from 12 CFR 1024.17 quote"
-    }
-   ],
-   "status": "queued",
-   "buffer_id": "6b180be94a6c874807ea0b88"
-  },
-  {
-   "channel": "fb",
-   "slot_local": "2026-12-10T12:47:00-05:00",
-   "topic": "vaulted-portfolio-health",
-   "kind": "product",
-   "text": "A loan can look fine for months and still hit trouble on one date: maturity. The Vaulted glossary says the maturity date is the day a loan's remaining principal and interest are due in full.\n\nThat makes portfolio health two checks, not one. Which payments are late? Which loans mature soon?\n\nThe Vaulted site lists reminders and late tracking under collecting and paying off. It also lists maturity alerts, and shows a dashboard with portfolio health for a sample lender.\n\nReview late payments and upcoming maturities together, so maturity dates get checked early.\n\nvaultedonline.com",
-   "alt": "Timeline of a loan with regular payments leading to a maturity date, above two cards: Check 1, which payments are late, and Check 2, which loans mature soon. Notes the site lists maturity alerts and a portfolio health dashboard for a sample lender.",
-   "image": "images/2026-12-10/1247-fb-vaulted-portfolio-health.png",
-   "sources": [
-    {
-     "title": "Vaulted home page",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/",
-     "date": "2026-12-06",
-     "quote": "Payments with interest that follows the note, reminders and late tracking, and a printable payoff to the day."
-    },
-    {
-     "title": "Vaulted home page, features list",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/",
-     "date": "2026-12-06",
-     "quote": "Payoff statements, reminders and maturity alerts"
-    },
-    {
-     "title": "Vaulted home page, dashboard image alt text",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/",
-     "date": "2026-12-06",
-     "quote": "The Vaulted dashboard: portfolio earnings, money to lend, and portfolio health for a sample lender"
-    },
-    {
-     "title": "Vaulted glossary",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/glossary",
-     "date": "2026-12-06",
-     "quote": "The maturity date is the day a loan's remaining principal and interest are due in full."
-    }
-   ],
-   "derived": [
-    {
-     "figure": "two checks",
-     "calc": "count of questions in post: late payments, maturing loans = 2"
-    }
-   ],
-   "status": "held",
-   "buffer_id": null
-  },
-  {
-   "channel": "li",
-   "slot_local": "2026-12-10T15:40:00-05:00",
-   "topic": "federal-tax-lien-foreclosure-basics",
-   "kind": "evergreen",
-   "text": "A lender forecloses without going to court. Then a federal tax lien turns up.\n\nFor a non-judicial sale, the foreclosing party must give the IRS written notice at least 25 days ahead if the lien was filed more than 30 days before the sale. Without it, the lien is not discharged.\n\nAfter a properly noticed sale, the IRS has a redemption right of 120 days or the state period, whichever is longer.\n\nIf the lien search shows a federal tax lien, count the days. General information, not legal advice. Rules vary by state.",
-   "alt": "Timeline around a nonjudicial foreclosure sale. A federal tax lien filed more than 30 days before the sale, written notice to the IRS at least 25 days before, the sale on day 0, and IRS redemption ending at day 120 or the state period if longer. Three cards explain skipped notice, given notice and the post-sale window.",
-   "image": "images/2026-12-10/1540-li-federal-tax-lien-foreclosure-basics.png",
-   "sources": [
-    {
-     "title": "5.12.4 Judicial/Non-Judicial Foreclosures",
-     "publisher": "IRS (Internal Revenue Manual)",
-     "url": "https://www.irs.gov/irm/part5/irm_05-012-004",
-     "date": "2026-04-30",
-     "quote": "No less than twenty-five (25) calendar days prior to the sale. The period for redemption is 120 calendar days or the period provided by State law, whichever is longer. If either of these two factors is not satisfied, the NFTL is undisturbed."
-    },
-    {
-     "title": "5.12.5 Redemptions",
-     "publisher": "IRS (Internal Revenue Manual)",
-     "url": "https://www.irs.gov/node/31666",
-     "date": "2026-04-30",
-     "quote": "The time period for a redemption after a foreclosure sale, with respect to either a non-judicial or judicial foreclosure, is 120 calendar days or the period allowable for redemption under State law, whichever is longer."
-    },
-    {
-     "title": "26 U.S. Code 7425 - Discharge of liens",
-     "publisher": "Cornell Law School Legal Information Institute",
-     "url": "https://www.law.cornell.edu/uscode/text/26/7425",
-     "date": "2026-12-06 (accessed; page undated)",
-     "quote": "more than 30 days before such sale; Notice of a sale to which subsection (b) applies shall be given not less than 25 days prior to such sale, to the Secretary."
-    },
-    {
-     "title": "28 U.S. Code 2410",
-     "publisher": "Cornell Law School Legal Information Institute",
-     "url": "https://www.law.cornell.edu/uscode/text/28/2410",
-     "date": "2026-12-06 (accessed; page undated)",
-     "quote": "the period shall be 120 days or the period allowable for redemption under State law, whichever is longer."
-    }
-   ],
-   "derived": [
-    {
-     "figure": "30, 25, 120 days",
-     "calc": "statutory and IRM figures quoted in sources; no computation"
-    }
-   ],
-   "status": "queued",
-   "buffer_id": "6b15f16868318216fab82caa"
-  },
-  {
-   "channel": "fb",
-   "slot_local": "2026-12-10T17:27:00-05:00",
-   "topic": "vaulted-borrower-communication-log",
-   "kind": "product",
-   "text": "A borrower says they sent the insurance page last week. You do not remember seeing it. Now what?\n\nA dated log can settle that. For each contact, a lender can record the date, the channel, what was requested and what happens next. Writing it down the same day can keep a dispute from becoming memory against memory.\n\nIn Vaulted, you ask once and borrowers upload from their own secure login, on their phone. You accept it or ask again with a note.\n\nKeep a record of what was asked, and what came back.\n\nvaultedonline.com",
-   "alt": "Light graphic titled Write it down when it happens. Compares memory against memory with a dated log entry that can hold date, channel, what was asked and what happens next, then shows Vaulted document requests: ask once, accept it or ask again with a note.",
-   "image": "images/2026-12-10/1727-fb-vaulted-borrower-communication-log.png",
-   "sources": [
-    {
-     "title": "Vaulted home page",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com",
-     "date": "2026-12-06",
-     "quote": "Ask once. Borrowers upload from their own secure login, on their phone. You accept it or ask again with a note, and they only ever see their own loans."
-    }
-   ],
-   "derived": [
-    {
-     "figure": "log fields (date, channel, asked, next)",
-     "calc": "illustrative example chosen by author, not sourced"
-    }
-   ],
-   "status": "held",
-   "buffer_id": null
-  },
-  {
-   "channel": "fb",
-   "slot_local": "2026-12-11T08:00:00-05:00",
-   "topic": "partial-payment-handling-basics",
-   "kind": "evergreen",
-   "text": "A borrower owes $4,900 and sends $3,200. Take it? Ask your attorney.\n\nA lender would not want accepting a partial payment to be deemed an implied waiver of what is still owed. Law firm guidance says a letter can state that the payment does not cure the default, spell out what remains outstanding ($1,700 here), and reserve all rights.\n\nOne California-focused firm advises a reservation of rights letter after each post-maturity payment, since accepting several without one can mislead a borrower.\n\nMany loan documents say accepting partial payments does not modify the loan. Law varies by state.\n\nvaultedonline.com",
-   "alt": "Light graphic titled When only part arrives, put it in writing. A bar shows an illustrative $4,900 payment due: $3,200 received and $1,700 still outstanding. Three cards list what a written letter can say: not cured, what remains, rights reserved.",
-   "image": "images/2026-12-11/0800-fb-partial-payment-handling-basics.png",
-   "sources": [
-    {
-     "title": "Best Practices: A Lenders Response to a Partial Cure",
-     "publisher": "Starfield & Smith",
-     "url": "https://starfieldsmith.com/2026/04/best-practices-a-lenders-response-to-a-partial-cure/",
-     "date": "2026-04-22",
-     "quote": "A lender would not want its action to be deemed an implied waiver of rights to any payments."
-    },
-    {
-     "title": "Best Practices: A Lenders Response to a Partial Cure",
-     "publisher": "Starfield & Smith",
-     "url": "https://starfieldsmith.com/2026/04/best-practices-a-lenders-response-to-a-partial-cure/",
-     "date": "2026-04-22",
-     "quote": "best practice is for the lender to issue a follow-up reservation of rights letter clearly stating that the default has not been cured despite the obligor's partial efforts; reaffirm that all rights and remedies remain reserved; eliminate ambiguity by specifying what remains outstanding and what is required to achieve a full cure."
-    },
-    {
-     "title": "Key Considerations for Default Notices/Reservation of Rights Letters for Defaulted Commercial Mortgage Loans",
-     "publisher": "Seyfarth Shaw LLP",
-     "url": "https://www.seyfarth.com/news-insights/key-considerations-for-default-noticesreservation-of-rights-letters-for-defaulted-commercial-mortgage-loans.html",
-     "date": "2020-03-19",
-     "quote": "If a lender is to accept partial payments while a loan remains in default, the default letter should make clear that such acceptance does not cure the default."
-    },
-    {
-     "title": "Lender Beware: Accepting a Post-Maturity Partial Payment",
-     "publisher": "California Mortgage Association (Wright Finlay & Zak)",
-     "url": "https://www.californiamortgageassociation.org/2026/10/05/lender-beware-accepting-a-post-maturity-partial-payment/",
-     "date": "2026-10-05",
-     "quote": "Send the borrower a Reservation of Rights letter after accepting EACH and every post-maturity payment. ... accepting multi payments over an extended period of time without a ROR letter can legitimately mislead the borrower"
-    },
-    {
-     "title": "Lender Beware: Accepting a Post-Maturity Partial Payment",
-     "publisher": "California Mortgage Association (Wright Finlay & Zak)",
-     "url": "https://www.californiamortgageassociation.org/2026/10/05/lender-beware-accepting-a-post-maturity-partial-payment/",
-     "date": "2026-10-05",
-     "quote": "Many also specifically provide that acceptance of late or partial payments does not extend or modify the loan."
-    }
-   ],
-   "derived": [
-    {
-     "figure": "$4,900",
-     "calc": "illustrative payment due, chosen by author"
-    },
-    {
-     "figure": "$3,200",
-     "calc": "illustrative amount received, chosen by author"
-    },
-    {
-     "figure": "$1,700",
-     "calc": "4900 - 3200 = 1700"
-    }
-   ],
-   "status": "held",
-   "buffer_id": null
-  },
-  {
-   "channel": "fb",
-   "slot_local": "2026-12-11T12:47:00-05:00",
-   "topic": "vaulted-loan-payments-tracking",
-   "kind": "product",
-   "text": "Two notes, both 12 percent on $250,000. One counts a year as 365 days, the other as 360. Daily interest is $82.19 on one and $83.33 on the other, so a payoff depends on what the note says.\n\nVaulted says it calculates interest and payoffs the way your note says. The site lists loans, payments and interest that follow the note, and a printable payoff to the day.\n\nIt records the payments your borrowers make. It does not collect or move that money.\n\nRead the day count in the note before you quote a payoff.\n\nvaultedonline.com",
-   "alt": "Two cards compare daily interest on $250,000 at 12 percent: $82.19 under Actual/365 and $83.33 under Actual/360. Below, three notes from the Vaulted site: loans, payments and interest that follow the note; a printable payoff to the day; records payments, never holds money.",
-   "image": "images/2026-12-11/1247-fb-vaulted-loan-payments-tracking.png",
-   "sources": [
-    {
-     "title": "Actual/365, Actual/360 or 30/360: how day count changes what a borrower owes",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/day-count-conventions-private-lending",
-     "date": "2026-11-15",
-     "quote": "Vaulted calculates interest and payoffs the way your note says."
-    },
-    {
-     "title": "Same article, per-diem sentence",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/day-count-conventions-private-lending",
-     "date": "2026-11-15",
-     "quote": "The per-diem figure on a payoff letter is the balance times the rate divided by 365 or 360."
-    },
-    {
-     "title": "Vaulted home page",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/",
-     "date": "2026-12-06",
-     "quote": "Payments with interest that follows the note, reminders and late tracking, and a printable payoff to the day."
-    },
-    {
-     "title": "Vaulted home page, plan features",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/",
-     "date": "2026-12-06",
-     "quote": "Loans, payments and interest that follow the note"
-    },
-    {
-     "title": "Vaulted security page",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/security",
-     "date": "2026-11-30",
-     "quote": "Vaulted records the payments your borrowers make. It does not collect or move that money."
-    },
-    {
-     "title": "Vaulted home page, never holds money",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/",
-     "date": "2026-12-06",
-     "quote": "Vaulted records payments and never holds money."
-    }
-   ],
-   "derived": [
-    {
-     "figure": "$250,000 at 12 percent",
-     "calc": "illustrative loan figures taken from the Vaulted day-count article table caption: $250,000 at 12% simple interest, 2026"
-    },
-    {
-     "figure": "$82.19",
-     "calc": "250000*0.12/365 = 82.19"
-    },
-    {
-     "figure": "$83.33",
-     "calc": "250000*0.12/360 = 83.33"
-    },
-    {
-     "figure": "365 and 360",
-     "calc": "day-count divisors named in the source article"
-    }
-   ],
-   "status": "held",
-   "buffer_id": null
-  },
-  {
-   "channel": "li",
-   "slot_local": "2026-12-11T14:00:00-05:00",
-   "topic": "vaulted-li-loan-page-overview",
-   "kind": "product",
-   "text": "Closing is Friday. Title is in, the payoff letter is not, and two people each assume the other is chasing the insurance binder. Whose item was it?\n\nThe Vaulted site walks a sample $285,000 bridge loan at 1550 Pine Ave through every stage on one page. At the clear to close stage, it shows a checklist per loan with an owner for every item, and says blocking items stop the loan moving to closing.\n\nThe site then covers draws, payoff and investor reporting.\n\nBefore the clock starts, put one name next to every closing item.",
-   "alt": "Light graphic titled Every stage of one loan and who owns each item. Sample loan 1550 Pine Ave, a $285,000 bridge. Six numbered stage cards: screen the inquiry, read the term sheet, clear to close (highlighted), fund the draws, collect and pay off, report to investors. Callout: a checklist per loan with an owner for every item.",
-   "image": "images/2026-12-11/1400-li-vaulted-loan-page-overview.png",
-   "sources": [
-    {
-     "title": "Vaulted home page, Every stage of the loan, on the same page",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com",
-     "date": "2026-12-06",
-     "quote": "A checklist per loan with an owner for every item."
-    },
-    {
-     "title": "Vaulted home page, Clear to close",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com",
-     "date": "2026-12-06",
-     "quote": "Blocking items stop the loan moving to closing."
-    },
-    {
-     "title": "Vaulted home page, sample loan",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com",
-     "date": "2026-12-06",
-     "quote": "Sample loan: 1550 Pine Ave, a $285,000 bridge."
-    }
-   ],
-   "derived": [
-    {
-     "figure": "Closing is Friday, title in, payoff letter not, insurance binder",
-     "calc": "illustrative opening scenario, not a Vaulted claim"
-    },
-    {
-     "figure": "six stages",
-     "calc": "len(['Screen the inquiry','Read the term sheet','Clear to close','Fund the draws','Collect and pay off','Report to investors']) = 6"
-    }
-   ],
-   "status": "queued",
-   "buffer_id": "6b15f16868318216fab82cee"
-  },
-  {
-   "channel": "fb",
-   "slot_local": "2026-12-11T17:27:00-05:00",
-   "topic": "draw-request-package-basics",
-   "kind": "product",
-   "text": "A borrower asks for a $35,000 draw from a $210,000 rehab holdback. That is one sixth of the holdback. What should come with it?\n\nWhat a lender asks for varies by lender. A lender can ask which budget line the draw belongs to, photos of the work, and the lien waiver for the last payment.\n\nIn Vaulted, borrowers send draw requests, with photos, through their portal. Draws are tied to the loan's budget categories, and each draw tracks its lien waiver as not received, conditional or unconditional.\n\nA lender can ask for the same short list on every request.\n\nvaultedonline.com",
-   "alt": "Light graphic titled What to ask for with a draw request. A bar split into six segments with one highlighted shows a $35,000 draw is one sixth of a $210,000 rehab holdback (illustrative). Three cards: the budget line, photos of the work, the last lien waiver. A panel describes draw requests in Vaulted.",
-   "image": "images/2026-12-11/1727-fb-vaulted-draw-request-package-basics.png",
-   "sources": [
-    {
-     "title": "Five checks before you fund a construction draw",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
-     "date": "2026-11-20",
-     "quote": "Borrowers send draw requests, with photos, through their portal."
-    },
-    {
-     "title": "Five checks before you fund a construction draw",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
-     "date": "2026-11-20",
-     "quote": "Draws are tied to the loan's budget categories, so you can see what each line was budgeted and what's been drawn against it."
-    },
-    {
-     "title": "Five checks before you fund a construction draw",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
-     "date": "2026-11-20",
-     "quote": "Each draw also tracks its lien waiver as not received, conditional or unconditional."
-    },
-    {
-     "title": "Five checks before you fund a construction draw",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
-     "date": "2026-11-20",
-     "quote": "Before you release the next draw, you want the waiver for the money you already sent."
-    },
-    {
-     "title": "Glossary: Holdback",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/glossary",
-     "date": "2026-12-06",
-     "quote": "A holdback is the part of a loan the lender keeps back at closing, usually the renovation or construction budget"
-    }
-   ],
-   "derived": [
-    {
-     "figure": "$35,000 draw",
-     "calc": "illustrative input chosen by assignment"
-    },
-    {
-     "figure": "$210,000 holdback",
-     "calc": "illustrative input chosen by assignment"
-    },
-    {
-     "figure": "one sixth",
-     "calc": "210000/35000 = 6.0, so 35000/210000 = 1/6"
-    }
-   ],
-   "status": "held",
-   "buffer_id": null
-  },
-  {
-   "channel": "fb",
-   "slot_local": "2026-12-12T09:32:00-05:00",
-   "topic": "rehab-scope-vs-budget-sanity-check",
-   "kind": "evergreen",
-   "text": "A rehab budget says $42,900 for a 1,100 square foot house. Does that scope hold up?\n\nOne quick screen: divide the budget by the square feet being renovated. $42,900 divided by 1,100 is $39 per square foot.\n\nLenders can then compare that to the borrower's finished rehabs or the contractor's other bids. If those landed near $62 per square foot, the same scope would be about $68,200. A $25,300 gap is a question to ask, not an answer.\n\nTreat it as a rough screen and confirm it with a detailed estimate. Costs vary by location. Figures are illustrative.\n\nvaultedonline.com",
-   "alt": "Formula and bar chart: a $42,900 rehab budget divided by 1,100 square feet is $39 per square foot, against an illustrative $62 per square foot for comparable rehabs, a $23 difference. Cards show $68,200 implied cost and a $25,300 gap. Illustrative figures.",
-   "image": "images/2026-12-12/0932-fb-rehab-scope-vs-budget-sanity-check.png",
-   "sources": [
-    {
-     "title": "Construction Cost Per Square Foot Guide",
-     "publisher": "Grace General Construction",
-     "url": "https://www.gracegeneralconstruction.com/construction-cost-per-square-foot-guide/",
-     "date": "2026-03-20",
-     "quote": "Cost per square foot estimates are helpful for early planning but should always be confirmed with detailed project estimates."
-    },
-    {
-     "title": "Construction Cost Per Square Foot Guide (location)",
-     "publisher": "Grace General Construction",
-     "url": "https://www.gracegeneralconstruction.com/construction-cost-per-square-foot-guide/",
-     "date": "2026-03-20",
-     "quote": "Construction costs vary significantly depending on location."
-    },
-    {
-     "title": "How to calculate construction cost per square feet",
-     "publisher": "Construct Estimates",
-     "url": "https://constructestimates.com/how-to-calculate-construction-cost-per-square-feet/",
-     "date": "2025-05-22",
-     "quote": "Now comes the last step: divide that total cost by the square footage."
-    }
-   ],
-   "derived": [
-    {
-     "figure": "$42,900",
-     "calc": "illustrative rehab budget"
-    },
-    {
-     "figure": "1,100",
-     "calc": "illustrative square feet renovated"
-    },
-    {
-     "figure": "$39",
-     "calc": "42900/1100 = 39.0"
-    },
-    {
-     "figure": "$62",
-     "calc": "illustrative per square foot figure from comparable rehabs"
-    },
-    {
-     "figure": "$68,200",
-     "calc": "62*1100 = 68200"
-    },
-    {
-     "figure": "$25,300",
-     "calc": "68200-42900 = 25300"
-    },
-    {
-     "figure": "$23",
-     "calc": "62-39 = 23"
-    }
-   ],
-   "status": "held",
-   "buffer_id": null
-  },
-  {
-   "channel": "fb",
-   "slot_local": "2026-12-12T13:47:00-05:00",
-   "topic": "vaulted-lien-waiver-status",
-   "kind": "product",
-   "text": "The last draw went out last week. The next one is requested. Which waiver is on file for the money already sent?\n\nThe answer changes the risk. A conditional waiver only takes effect once the contractor is actually paid. An unconditional waiver is effective as soon as it is signed, so it is the one you want once the payment has cleared.\n\nIn Vaulted, each draw tracks its lien waiver as not received, conditional or unconditional.\n\nA general contractor waiver does not cover unpaid subcontractors and suppliers. Forms and rules vary by state.\n\nvaultedonline.com",
-   "alt": "Three cards show the lien waiver statuses tracked on each draw: not received, conditional (takes effect once the contractor is actually paid) and unconditional (effective as soon as it is signed). A note says a general contractor waiver does not cover unpaid subcontractors and suppliers.",
-   "image": "images/2026-12-12/1347-fb-vaulted-lien-waiver-status.png",
-   "sources": [
-    {
-     "title": "Five things to check before you fund a construction draw",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
-     "date": "2026-11-20",
-     "quote": "Each draw also tracks its lien waiver as not received, conditional or unconditional."
-    },
-    {
-     "title": "Five things to check before you fund a construction draw",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
-     "date": "2026-11-20",
-     "quote": "An unconditional waiver is effective as soon as it's signed, so it's the one you want once the payment has cleared."
-    },
-    {
-     "title": "Five things to check before you fund a construction draw",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
-     "date": "2026-11-20",
-     "quote": "A conditional waiver only takes effect once the contractor is actually paid,"
-    },
-    {
-     "title": "Five things to check before you fund a construction draw",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
-     "date": "2026-11-20",
-     "quote": "Before you release the next draw, you want the waiver for the money you already sent."
-    },
-    {
-     "title": "Five things to check before you fund a construction draw",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
-     "date": "2026-11-20",
-     "quote": "Also remember that a waiver from the general contractor doesn't cover subcontractors and suppliers who haven't been paid."
-    },
-    {
-     "title": "Five things to check before you fund a construction draw",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/five-checks-before-you-fund-a-construction-draw",
-     "date": "2026-11-20",
-     "quote": "Waiver forms and rules vary by state, and some states require specific wording"
-    }
-   ],
-   "derived": [],
-   "status": "held",
-   "buffer_id": null
-  },
-  {
-   "channel": "fb",
-   "slot_local": "2026-12-12T17:27:00-05:00",
-   "topic": "payoff-request-process-basics",
-   "kind": "product",
-   "text": "A title company asks for a payoff on a $90,000 loan at 12 percent. Interest has accrued for 17 days. What is the figure?\n\nPer day interest on Actual/360 is $90,000 times 12 percent divided by 360, or $30. Seventeen days is $510, before any fees.\n\nEvery payoff figure is true for one day only. If closing slips two days, add $60.\n\nA lender can show the good-through date and the per-day amount on the statement. In Vaulted, you pick a payoff date on the loan and get a payoff statement for that day.\n\nvaultedonline.com",
-   "alt": "Worked payoff example. $90,000 times 12 percent divided by 360 equals $30 a day. 17 days of interest is $510 before fees. If closing slips two days, add $60. Every payoff figure is true for one day only.",
-   "image": "images/2026-12-12/1727-fb-payoff-request-process-basics.png",
-   "sources": [
-    {
-     "title": "What a payoff letter should show, and why borrowers dispute them",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/what-a-payoff-letter-should-show",
-     "date": "2026-11-23",
-     "quote": "Every payoff figure is true for one day only. In Vaulted, you pick a payoff date on the loan and get a payoff statement for that day. Every plan can print the statement or save it as a PDF."
-    },
-    {
-     "title": "Actual/365, Actual/360 or 30/360: how day count changes what a borrower owes",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/day-count-conventions-private-lending",
-     "date": "2026-11-15",
-     "quote": "The per-diem figure on a payoff letter is the balance times the rate divided by 365 or 360."
-    },
-    {
-     "title": "What is a payoff amount and is it the same as my current balance?",
-     "publisher": "Consumer Financial Protection Bureau",
-     "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-payoff-amount-and-is-it-the-same-as-my-current-balance-en-205/",
-     "date": "2026-08-28",
-     "quote": "Your payoff amount includes the payment of any interest due through the day you intend to pay off your loan."
-    }
-   ],
-   "derived": [
-    {
-     "figure": "$90,000, 12 percent, 17 days",
-     "calc": "illustrative inputs chosen by assignment"
-    },
-    {
-     "figure": "$30",
-     "calc": "90000*0.12/360 = 30.0"
-    },
-    {
-     "figure": "$510",
-     "calc": "30*17 = 510"
-    },
-    {
-     "figure": "$60",
-     "calc": "30*2 = 60 (illustrative two day slip)"
-    }
-   ],
-   "status": "held",
-   "buffer_id": null
-  },
-  {
-   "channel": "fb",
-   "slot_local": "2026-12-13T10:15:00-05:00",
-   "topic": "exit-fee-vs-prepayment-penalty-basics",
-   "kind": "evergreen",
-   "text": "Two loans, both $700,000. Loan A has a 1 percent exit fee. Loan B has a 2 percent prepayment penalty on payoffs in the first six months.\n\nPayoff at month 4: Loan A owes $7,000. Loan B owes $14,000.\n\nPayoff at month 12: Loan A still owes $7,000. Loan B owes $0.\n\nOne lender glossary describes an exit fee as generally due regardless of timing. A prepayment penalty specifically discourages early repayment. Some agreements blend the two, so read the term sheet to see which applies. Terms vary by lender.\n\nvaultedonline.com",
-   "alt": "Two cards compare a 1 percent exit fee and a 2 percent prepayment penalty on an illustrative $700,000 loan: at month 4 the fees are $7,000 and $14,000; at month 12 they are $7,000 and $0.",
-   "image": "images/2026-12-13/1015-fb-exit-fee-vs-prepayment-penalty.png",
-   "sources": [
-    {
-     "title": "Exit Fee",
-     "publisher": "Flow Capital",
-     "url": "https://www.flowcap.com/glossary/exit-fee",
-     "date": "2026-12-06 (accessed; page undated)",
-     "quote": "An exit fee is generally due regardless of timing, though some agreements blend the two."
-    },
-    {
-     "title": "Exit Fee",
-     "publisher": "Flow Capital",
-     "url": "https://www.flowcap.com/glossary/exit-fee",
-     "date": "2026-12-06 (accessed; page undated)",
-     "quote": "A prepayment penalty specifically discourages early repayment."
-    },
-    {
-     "title": "Exit Fee",
-     "publisher": "Flow Capital",
-     "url": "https://www.flowcap.com/glossary/exit-fee",
-     "date": "2026-12-06 (accessed; page undated)",
-     "quote": "Read the term sheet to see which applies."
-    },
-    {
-     "title": "Prepayment penalty",
-     "publisher": "Chase",
-     "url": "https://www.chase.com/personal/mortgage/education/managing-your-mortgage/prepayment-penalty",
-     "date": "2025-08-22",
-     "quote": "A prepayment penalty is a fee charged by mortgage providers when a borrower pays off a loan, whether partially or fully,"
-    }
-   ],
-   "derived": [
-    {
-     "figure": "$700,000, 1 percent, 2 percent, six months, month 4, month 12",
-     "calc": "illustrative inputs chosen by me"
-    },
-    {
-     "figure": "$7,000",
-     "calc": "700000*0.01 = 7000.0"
-    },
-    {
-     "figure": "$14,000",
-     "calc": "700000*0.02 = 14000.0"
-    },
-    {
-     "figure": "$0",
-     "calc": "month 12 is outside the 6-month window, so 0"
-    }
-   ],
-   "status": "held",
-   "buffer_id": null
-  },
-  {
-   "channel": "fb",
-   "slot_local": "2026-12-13T13:47:00-05:00",
-   "topic": "vaulted-interest-reserve",
-   "kind": "product",
-   "text": "A loan paid from its reserve can look current for months while the project falls behind.\n\nAn interest reserve is money set aside at closing to pay a loan's interest for a set number of months.\n\nIn Vaulted, you enter the reserve on the loan's terms. When you log a payment, you tick \"Paid from the loan's interest reserve\". The terms then show how much of the reserve is left and about how many months of interest it covers at today's balance and rate. If more is marked paid from it than it held, Vaulted shows it in red.\n\nvaultedonline.com",
-   "alt": "Four numbered steps show how an interest reserve is tracked on a loan in Vaulted: enter it on the loan terms, tick Paid from the loan's interest reserve when logging a payment, read the reserve left and about how many months it covers, and see an overdrawn reserve in red.",
-   "image": "images/2026-12-13/1347-fb-vaulted-interest-reserve.png",
-   "sources": [
-    {
-     "title": "Interest reserves: how they work and how to track them",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/interest-reserves-how-they-work",
-     "date": "2026-11-27",
-     "quote": "An interest reserve is money set aside at closing to pay a loan's interest for a set number of months."
-    },
-    {
-     "title": "Interest reserves: how they work and how to track them",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/interest-reserves-how-they-work",
-     "date": "2026-11-27",
-     "quote": "A loan paid from its reserve can look perfectly current for months"
-    },
-    {
-     "title": "Interest reserves: how they work and how to track them",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/interest-reserves-how-they-work",
-     "date": "2026-11-27",
-     "quote": "In Vaulted you enter the interest reserve on the loan's terms."
-    },
-    {
-     "title": "Interest reserves: how they work and how to track them",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/interest-reserves-how-they-work",
-     "date": "2026-11-27",
-     "quote": "When you log a payment, you tick \"Paid from the loan's interest reserve,\""
-    },
-    {
-     "title": "Interest reserves: how they work and how to track them",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/interest-reserves-how-they-work",
-     "date": "2026-11-27",
-     "quote": "The loan's terms show how much of the reserve is left and about how many months of interest it covers"
-    },
-    {
-     "title": "Interest reserves: how they work and how to track them",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/interest-reserves-how-they-work",
-     "date": "2026-11-27",
-     "quote": "If more has been marked as paid from the reserve than it held, Vaulted shows it in red."
-    }
-   ],
-   "derived": [],
-   "status": "held",
-   "buffer_id": null
-  },
-  {
-   "channel": "fb",
-   "slot_local": "2026-12-13T17:27:00-05:00",
-   "topic": "reserve-balance-burn-down-example",
-   "kind": "product",
-   "text": "A $200,000 loan at 12 percent has a $24,000 interest reserve. How long does it last? (Illustrative.)\n\nAt the full balance, interest is $2,000 a month, so 12 months. But say $100,000 is funded first, then $50,000 more at the start of month 3 and of month 5.\n\nInterest runs $1,000, $1,000, $1,500, $1,500, then $2,000 a month. After six months, $15,000 is left. The reserve runs short in month 14.\n\nMonthly, a lender can compare months of reserve left with months of work left.\n\nvaultedonline.com",
-   "alt": "Bar chart of an illustrative $24,000 interest reserve on a $200,000 loan at 12 percent, month-end balance falling from 23,000 in month 1 to 15,000 in month 6 and 1,000 in month 13, with a dashed bar showing it runs short in month 14.",
-   "image": "images/2026-12-13/1727-fb-reserve-balance-burn-down-example.png",
-   "sources": [
-    {
-     "title": "Interest reserves: how they work and how to track them",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/interest-reserves-how-they-work",
-     "date": "2026-11-27",
-     "quote": "If more has been marked as paid from the reserve than it held, Vaulted shows it in red."
-    },
-    {
-     "title": "Interest reserves: how they work and how to track them",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/interest-reserves-how-they-work",
-     "date": "2026-11-27",
-     "quote": "Every month, check two numbers side by side:"
-    },
-    {
-     "title": "Interest reserves: how they work and how to track them",
-     "publisher": "Vaulted (vaultedonline.com)",
-     "url": "https://vaultedonline.com/insights/interest-reserves-how-they-work",
-     "date": "2026-11-27",
-     "quote": "Remember that the reserve shrinks faster as draws go out, and much faster if the loan moves to a default rate."
-    }
-   ],
-   "derived": [
-    {
-     "figure": "$200,000 loan, 12 percent, $24,000 reserve",
-     "calc": "illustrative inputs"
-    },
-    {
-     "figure": "$100,000 funded first, $50,000 more at month 3 and month 5",
-     "calc": "illustrative inputs; interest on funded balance: 100000, 150000, 200000"
-    },
-    {
-     "figure": "$2,000 a month",
-     "calc": "200000*0.12/12 = 2000.0"
-    },
-    {
-     "figure": "12 months",
-     "calc": "24000/2000 = 12"
-    },
-    {
-     "figure": "$1,000",
-     "calc": "100000*0.12/12 = 1000.0"
-    },
-    {
-     "figure": "$1,500",
-     "calc": "150000*0.12/12 = 1500.0"
-    },
-    {
-     "figure": "$15,000 left after six months",
-     "calc": "24000-(1000*2+1500*2+2000*2) = 15000"
-    },
-    {
-     "figure": "month 14 short",
-     "calc": "after month 13 balance = 24000-(2000+3000+2000*9)=1000; month 14 interest 2000 > 1000"
-    },
-    {
-     "figure": "month-end balances 23,000 22,000 20,500 19,000 17,000 15,000 13,000 11,000 9,000 7,000 5,000 3,000 1,000",
-     "calc": "running subtraction of monthly interest, computed in Python"
-    }
-   ],
-   "status": "held",
-   "buffer_id": null
-  }
- ]
+  ]
 }
