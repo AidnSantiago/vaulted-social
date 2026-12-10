@@ -1191,8 +1191,8 @@
           "calc": "month 12 is outside the 6-month window, so 0"
         }
       ],
-      "status": "held",
-      "buffer_id": null
+      "status": "queued",
+      "buffer_id": "6b1aaef610743a008f042fd6"
     },
     {
       "channel": "fb",
@@ -1319,8 +1319,8 @@
           "calc": "running subtraction of monthly interest, computed in Python"
         }
       ],
-      "status": "held",
-      "buffer_id": null
+      "status": "queued",
+      "buffer_id": "6b1aaefc59c3064330a5e3c5"
     }
   ]
 }
