@@ -288,7 +288,7 @@
           "publisher": "Vaulted (vaultedonline.com)",
           "url": "https://vaultedonline.com",
           "date": "2026-12-06",
-          "quote": "Draw 2 \u00b7 framing $40,000 Funded / Inspection Nov 12 Passed / Holdback left $60,000"
+          "quote": "Draw 2 · framing $40,000 Funded / Inspection Nov 12 Passed / Holdback left $60,000"
         }
       ],
       "derived": [],
@@ -646,7 +646,7 @@
           "calc": "count of questions in post: late payments, maturing loans = 2"
         }
       ],
-      "status": "held",
+      "status": "missed",
       "buffer_id": null
     },
     {
@@ -719,7 +719,7 @@
           "calc": "illustrative example chosen by author, not sourced"
         }
       ],
-      "status": "held",
+      "status": "missed",
       "buffer_id": null
     },
     {
