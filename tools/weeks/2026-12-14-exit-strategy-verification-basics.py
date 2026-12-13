@@ -8,7 +8,7 @@ from product_posts_mockup import page
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 
 CARDS = [("Refinance", "Will the new loan, sized off the likely appraised value, cover the payoff plus closing costs?"),
-         ("Sale", "Is the price built from closed sales, not asking prices or the best comp?"),
+         ("Sale", "Is the price built from closed sales, not asking prices or optimistic assumptions?"),
          ("Timeline", "Do rehab, marketing or lease&#8209;up, and closing all fit inside the loan term?")]
 
 def gfx():

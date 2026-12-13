@@ -34,8 +34,8 @@ def gfx():
     body += col(592, "If the lease grew 3.0%", f"${new:,.2f}", f"{b:.2f}", True)
     body += ('<svg class="abs" style="left:506px;top:608px" width="68" height="36" viewBox="0 0 29 20"><path d="M2 10 H24 M17 3 L25 10 L17 17" fill="none" stroke="#9A7B22" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>')
     body += ('<div class="panel" style="top:756px;height:92px"><div class="abs mono gold" style="left:26px;top:0;height:100%;display:flex;align-items:center;font-size:22px">LEASE FIRST</div>'
-             '<div class="abs" style="right:26px;top:0;height:100%;width:640px;display:flex;align-items:center;font-size:19px;line-height:26px;color:#3F5470">Lenders can underwrite from the lease and treat index growth as context, not a forecast.</div></div>')
-    return page("light", "THIS WEEK", "PRIVATE LENDING, EXPLAINED", "Shelter prices rose 3.7% in a year,", "so underwrite the lease, not the index",
+             '<div class="abs" style="right:26px;top:0;height:100%;width:640px;display:flex;align-items:center;font-size:19px;line-height:26px;color:#3F5470">A lease is specific to one property. Treat the index as context, not a forecast.</div></div>')
+    return page("light", "THIS WEEK", "PRIVATE LENDING, EXPLAINED", "Shelter prices rose 3.7% in a year,", "so read it as context, not a forecast",
                 "BLS Consumer Price Index, November 2026, released December 10, 2026", body,
                 "Source: U.S. Bureau of Labor Statistics, Consumer Price Index news release for November 2026, Dec 10, 2026 (page undated, accessed 2026-12-13); "
                 "Table 1 for rent. BLS CPI rent factsheet, Dec 1, 2026. Rent and debt service are illustrative. Arithmetic: 1,520 / 1,300 = 1.17; "

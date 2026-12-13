@@ -62,7 +62,7 @@
    "slot_local": "2026-12-14T11:34:00-05:00",
    "topic": "loan-sale-documentation-basics",
    "kind": "evergreen",
-   "text": "A loan file shows the day the loan closed. A buyer is paying for the loan as it stands today.\n\nSo questions shift from what was signed to what has changed since. Law firm guidance points to an updated title report, lien and judgment searches, the loan payment history, and a seller statement on whether a default exists or is threatened.\n\nA seller can run these checks first. A fresh title and lien search, and a payment history that matches the stated balance, can surface problems early.\n\nPractice varies by deal and state. Ask counsel what yours needs.",
+   "text": "A loan file shows the day the loan closed. A buyer is paying for the loan as it stands today.\n\nSo questions shift from what was signed to what has changed since. Law firm guidance points to an updated title report, lien and judgment searches, the loan payment history, and, if negotiated, a seller statement on whether a default exists.\n\nA seller can run these checks first. A fresh title and lien search, and a payment history to compare with the stated balance, can surface problems early.\n\nPractice varies by deal and state. Ask counsel what yours needs.",
    "alt": "Four paired cards. In the closing file: the title policy, the lien picture, the balance and terms the seller states, and what the seller knows. A buyer can ask to see: an updated title report, lien and judgment searches, the loan payment history, and a default statement.",
    "image": "images/2026-12-14/1134-li-loan-sale-documentation-basics.png",
    "sources": [
@@ -116,7 +116,7 @@
    "slot_local": "2026-12-14T12:47:00-05:00",
    "topic": "late-fee-grace-period-example",
    "kind": "evergreen",
-   "text": "A $2,850 payment is due on the 1st. The note allows a 5 day grace period and a late fee of 5 percent of the payment.\n\nPaid on the 5th: no fee. Paid on the 8th: the fee is $142.50, so the amount due becomes $2,992.50.\n\nThe grace period is a window before the fee starts. Once it closes, the fee applies. The CFPB notes that late fees can be charged only in the amount the loan documents authorize, and state law may also limit them.\n\nAmounts and grace periods vary by state and lender.\n\nvaultedonline.com",
+   "text": "A $2,850 payment is due on the 1st. The note allows a 5 day grace period and a late fee of 5 percent of the payment.\n\nPaid on the 5th: no fee. Paid on the 8th: the fee is $142.50, so the amount due becomes $2,992.50.\n\nThe grace period is a window before the fee starts. Once it closes, the fee applies. CFPB guidance on mortgages notes late fees can be charged only in the amount the mortgage documents authorize, and state law may also limit them.\n\nFee limits can vary by state, and terms vary by lender.\n\nvaultedonline.com",
    "alt": "Timeline of days 1 to 10 with the payment due on day 1, a 5 day grace period on days 2 to 6, and fees from day 7. Paid on the 5th the borrower owes $2,850. Paid on the 8th a 5 percent fee of $142.50 makes it $2,992.50. Illustrative.",
    "image": "images/2026-12-14/1247-fb-late-fee-grace-period-example.png",
    "sources": [
@@ -267,13 +267,6 @@
      "url": "https://www.federalreserve.gov/faqs/credit_12846.htm",
      "date": "2013-08-02",
      "quote": "The prime rate is an interest rate determined by individual banks."
-    },
-    {
-     "title": "Bank Prime Loan Rate",
-     "publisher": "FRED, Federal Reserve Bank of St. Louis",
-     "url": "https://fred.stlouisfed.org/graph/?g=ZrPR",
-     "date": "2026-12-13",
-     "quote": "The federal funds rate is the central interest rate in the U.S. financial market. It influences other interest rates such as the prime rate (paraphrased from page; page undated, accessed 2026-12-13)"
     }
    ],
    "derived": [
@@ -306,7 +299,7 @@
    "slot_local": "2026-12-15T12:47:00-05:00",
    "topic": "loan-participation-basics",
    "kind": "evergreen",
-   "text": "A lender has a $500,000 loan to fund but wants only part of it on its books. One option is a loan participation: the lead lender makes the loan, then sells a portion to another lender.\n\nIllustrative 60/40 split: the lead keeps $300,000, or 60 percent, and a participant takes $200,000, or 40 percent.\n\nWhy do it? A lender may sell a share to stay within a lending limit, spread risk, or free up cash. The lead can keep the borrower relationship and servicing. Terms vary by agreement.\n\nTakeaway: lenders can confirm the split in writing first.\n\nvaultedonline.com",
+   "text": "A lender has a $500,000 loan to fund but wants only part of it on its books. One option is a loan participation: the lead lender makes the loan, then sells a portion to another lender.\n\nIllustrative 60/40 split: the lead keeps $300,000, or 60 percent, and a participant takes $200,000, or 40 percent.\n\nWhy do it? A lender may sell a share to stay within a lending limit, spread risk, or free up cash. The lead can keep the borrower relationship and servicing. Terms vary by agreement.\n\nTakeaway: the split and terms are set in the participation agreement.\n\nvaultedonline.com",
    "alt": "Graphic titled Sharing one loan between two lenders. A bar shows an illustrative $500,000 loan split 60/40: the lead lender holds $300,000 (60 percent) and a participant holds $200,000 (40 percent). Three steps: lead lender makes the loan, sells a share, both hold part of one loan.",
    "image": "images/2026-12-15/1247-fb-loan-participation-basics.png",
    "sources": [
@@ -410,7 +403,7 @@
    "slot_local": "2026-12-16T08:56:00-05:00",
    "topic": "bls-cpi-shelter-nov-2026",
    "kind": "data",
-   "text": "The BLS shelter index rose 0.4 percent in November and 3.7 percent over 12 months, per the December 10, 2026 release. Rent of primary residence rose 3.0 percent over the year.\n\nThat is a national index, not one property. BLS says most rents in its sample are continuing rents, with each unit priced every 6 months.\n\nIllustrative: a $1,520 lease with $1,300 monthly debt service is a 1.17 DSCR. Add 3.0 percent and rent is $1,565.60, a 1.20 DSCR.\n\nLenders can underwrite from the lease and treat index growth as context, not a forecast.\n\nvaultedonline.com",
+   "text": "The BLS shelter index rose 0.4 percent in November and 3.7 percent over 12 months, per the December 10, 2026 release. Rent of primary residence rose 3.0 percent over the year.\n\nThat is a national index, not one property. BLS says most rents in its sample are continuing rents, with each unit priced every 6 months.\n\nSimplified and illustrative: a $1,520 lease with $1,300 monthly debt service is a 1.17 DSCR. Add 3.0 percent and rent is $1,565.60, a 1.20 DSCR.\n\nA lease is specific to one property. Treat the index as context, not a forecast.\n\nvaultedonline.com",
    "alt": "Light infographic. BLS CPI for November 2026: shelter up 0.4 percent in the month and 3.7 percent over 12 months, rent up 3.0 percent. Illustrative example: a $1,520 lease against $1,300 debt service is a 1.17 DSCR; if rent grew 3.0 percent to $1,565.60, DSCR is 1.20.",
    "image": "images/2026-12-16/0856-fb-bls-cpi-shelter-nov-2026.png",
    "sources": [
@@ -470,7 +463,7 @@
    "slot_local": "2026-12-16T12:47:00-05:00",
    "topic": "origination-stage-checklist-basics",
    "kind": "evergreen",
-   "text": "Five stages can sit between a borrower's first call and funded money, and each one has something a lender can confirm.\n\n1. Inquiry: address, purchase price, rehab estimate, ARV estimate and exit strategy.\n2. Documents: purchase contract, itemized rehab budget with contractor bids, photos.\n3. Valuation: an appraisal or a broker price opinion may be ordered.\n4. Term sheet: rate, points, fees, draw schedule and loan term.\n5. Closing: happens with title or an attorney.\n\nLenders can keep a short checklist for each stage so nothing is assumed. Stages and requirements vary by lender and by state.\n\nvaultedonline.com",
+   "text": "Here is one way to split the path from a borrower's first call to funded money into five stages, each with something a lender can confirm.\n\n1. Inquiry: address, purchase price, rehab estimate, ARV estimate and exit strategy.\n2. Documents: purchase contract, itemized rehab budget with contractor bids, photos.\n3. Valuation: an appraisal or a broker price opinion may be ordered.\n4. Term sheet: rate, points, fees, draw schedule and loan term.\n5. Closing: happens with title or an attorney.\n\nLenders can keep a short checklist for each stage. Stages and requirements vary by lender and by state.\n\nvaultedonline.com",
    "alt": "Graphic titled Five stages from inquiry to funded loan. Five numbered rows: 1 Inquiry, 2 Documents, 3 Valuation, 4 Term sheet, 5 Closing, each with what a lender can confirm at that stage. A note says stages and requirements vary by lender and by state.",
    "image": "images/2026-12-16/1247-fb-origination-stage-checklist-basics.png",
    "sources": [
@@ -600,7 +593,7 @@
    "slot_local": "2026-12-17T12:47:00-05:00",
    "topic": "valuation-types-basics",
    "kind": "evergreen",
-   "text": "Three documents can each be called a property value, and they are not the same thing.\n\nAn appraisal comes from a licensed appraiser who does a full inspection of the property. A broker price opinion is an estimate of value from a real estate sales professional. An automated valuation model is a computer-generated value that uses mathematical models.\n\nFederal guidance for regulated banks says a broker price opinion cannot be used as an evaluation and a model result is not an appraisal.\n\nWhat a private lender accepts varies by lender. Lenders can note which type supports each loan file.\n\nvaultedonline.com",
+   "text": "Three documents can each be called a property value, and they are not the same thing.\n\nAn appraisal comes from a licensed appraiser who does a full inspection of the property. A broker price opinion is an estimate of value from a real estate sales professional. An automated valuation model is a computer-generated value that uses mathematical models.\n\n2010 federal guidance for regulated banks says a broker price opinion cannot be used as an evaluation and a model result is not an appraisal.\n\nWhat a private lender accepts varies by lender. Lenders can note which type supports each loan file.\n\nvaultedonline.com",
    "alt": "Three white cards define an appraisal, a broker price opinion and an automated valuation model, with a note that federal guidance for regulated banks says a broker price opinion cannot be used as an evaluation and a model result is not an appraisal.",
    "image": "images/2026-12-17/1247-fb-appraisal-vs-bpo-basics.png",
    "sources": [
@@ -635,7 +628,7 @@
    "slot_local": "2026-12-17T15:40:00-05:00",
    "topic": "flip-report-attom-q3-2026",
    "kind": "data",
-   "text": "The typical U.S. flip made $44,589 in gross profit in Q3 2026, ATTOM reports, down from $65,000 a year earlier. That is a 15.8 percent gross return, versus 25 percent, and it is before renovation and other costs.\n\nThe average flip took 151 days from purchase to resale, versus 162.\n\nFor a rehab lender, rehab, interest and selling costs can all come out of that gross figure. A borrower projecting a spread well above it may deserve a closer look at the comparable sales behind the numbers.\n\nLenders can compare each deal to these national figures.",
+   "text": "The typical U.S. flip made $44,589 in gross profit in Q3 2026, ATTOM reports, down from $65,000 a year earlier. That is a 15.8 percent gross return on investment, versus 25 percent, and it is before renovation and other costs.\n\nThe average flip took 151 days from purchase to resale, versus 162.\n\nFor a rehab lender, rehab and other costs come out of that gross figure. A borrower projecting a spread well above it may deserve a closer look at the comparable sales behind the numbers.\n\nLenders can compare each deal to these national figures.",
    "alt": "Comparison of ATTOM typical home flip figures, Q3 2025 versus Q3 2026: gross profit $65,000 to $44,589, gross return 25 percent to 15.8 percent, average days from purchase to resale 162 to 151. Figures are before renovation costs.",
    "image": "images/2026-12-17/1540-li-flip-report-attom-q3-2026.png",
    "sources": [
@@ -677,7 +670,7 @@
    "slot_local": "2026-12-17T17:27:00-05:00",
    "topic": "committed-draws-liquidity-example",
    "kind": "evergreen",
-   "text": "A lender has $1,200,000 in cash and $850,000 in unfunded construction draws. Is it ready for a new $210,000 loan?\n\nCash on hand is not cash available. Many rehab loans reserve construction money and release it after work reaches agreed milestones, so that $850,000 is a promise still waiting to be called. Bank regulators treat unfunded commitments as part of liquidity risk.\n\nIllustrative math: $1,200,000 minus $850,000 leaves $350,000. A $210,000 loan funded at closing leaves $140,000 uncommitted.\n\nBefore saying yes to a new loan, subtract what is already promised.\n\nvaultedonline.com",
+   "text": "A lender has $1,200,000 in cash and $850,000 in unfunded construction draws. Is it ready for a new $210,000 loan?\n\nCash on hand is not cash available. Many rehab loans reserve construction money and release it after work reaches agreed milestones, so that $850,000 is a promise still waiting to be called. Bank regulators treat unfunded commitments as part of liquidity risk.\n\nIllustrative math: $1,200,000 minus $850,000 leaves $350,000. A $210,000 loan funded at closing leaves $140,000 uncommitted.\n\nLenders can subtract what is already promised before committing to a new loan.\n\nvaultedonline.com",
    "alt": "Horizontal bar waterfall, illustrative. Cash on hand 1,200,000 dollars, minus 850,000 of unfunded draws leaves 350,000 uncommitted, minus a 210,000 new loan funded at closing leaves 140,000 still uncommitted.",
    "image": "images/2026-12-17/1727-fb-committed-draws-liquidity-example.png",
    "sources": [
@@ -733,7 +726,7 @@
    "slot_local": "2026-12-18T08:00:00-05:00",
    "topic": "exit-strategy-verification-basics",
    "kind": "evergreen",
-   "text": "A borrower says they will refinance or sell when the loan ends. How can a lender check that before funding?\n\nThree checks:\n\nRefinance: size the takeout loan off the likely appraised value, then see if it covers the payoff plus closing costs.\n\nSale: build the price from closed sales, not asking prices or the best comp.\n\nTimeline: add up rehab, marketing or lease-up, and closing, then compare the total to the loan term.\n\nThe lender can also rerun the exit with softer values and higher rates.\n\nUntil the numbers hold, an exit is only a plan.\n\nvaultedonline.com",
+   "text": "A borrower says they will refinance or sell when the loan ends. How can a lender check that before funding?\n\nThree checks:\n\nRefinance: size the takeout loan off the likely appraised value, then see if it covers the payoff plus closing costs.\n\nSale: build the price from closed sales, not asking prices or optimistic assumptions.\n\nTimeline: add up rehab, marketing or lease-up, and closing, then compare the total to the loan term.\n\nThe lender can also rerun the exit with softer values and higher rates.\n\nUntil the numbers hold, an exit is only a plan.\n\nvaultedonline.com",
    "alt": "Light graphic titled Three ways to test a borrower's exit plan. A timeline bar compares the loan term with the time rehab, sale or lease-up, and closing need. Three cards cover refinance, sale and timeline checks. A panel says a lender can stress the exit.",
    "image": "images/2026-12-18/0800-fb-exit-strategy-verification-basics.png",
    "sources": [
@@ -782,7 +775,7 @@
    "slot_local": "2026-12-18T12:47:00-05:00",
    "topic": "payment-history-ledger-reading-basics",
    "kind": "evergreen",
-   "text": "A borrower pays $2,000 on a $240,000 loan at 10 percent. Did the balance go down?\n\nRead the ledger row by row. Monthly interest is $240,000 x 10 percent / 12 = $2,000. That payment covers the interest and leaves $0 for principal, so the balance stays $240,000. If it landed late, a $120 fee sits on its own line, still owed.\n\nConsumer mortgage statements list each transaction by date, description and amount. Lenders can check four columns: interest, principal, fees and balance. How payments are applied varies by loan documents.\n\nvaultedonline.com",
+   "text": "A borrower pays $2,000 on a $240,000 loan at 10 percent. Did the balance go down?\n\nRead the ledger row by row. Monthly interest is $240,000 x 10 percent / 12 = $2,000. That payment covers the interest and leaves $0 for principal, so the balance stays $240,000. If it landed late, a $120 fee sits on its own line, still owed.\n\nConsumer mortgage statements list each transaction by date, description and amount. Lenders can check four columns: interest, principal, fees and balance. Business-purpose loans may follow different rules, and how payments are applied varies by loan documents.\n\nvaultedonline.com",
    "alt": "Illustrative loan ledger for one month on a $240,000 loan at 10 percent. Day 1 interest of $2,000 is charged. On day 8 a $2,000 payment goes entirely to interest, so principal paid is $0 and the balance stays $240,000. A $120 late fee is charged and still owed at month end.",
    "image": "images/2026-12-18/1247-fb-payment-history-ledger-reading-basics.png",
    "sources": [
@@ -831,7 +824,7 @@
    "slot_local": "2026-12-18T14:00:00-05:00",
    "topic": "fbi-ic3-real-estate-wire-fraud",
    "kind": "data",
-   "text": "In 2025, the FBI IC3 Recovery Asset Team initiated 3,900 Financial Fraud Kill Chain incidents covering about $1.16 billion in attempted theft. About $679 million was frozen, a 58 percent success rate.\n\nThe report says time is of the essence. Victims should immediately contact their financial institution and request a recall of the funds.\n\nBetter still, call before the wire. The FBI says to verify any change in account number with the person making the request, and to look up their phone number yourself, not one from the email.\n\nLenders can build that call into every wire change.",
+   "text": "In 2025, the FBI IC3 Recovery Asset Team initiated 3,900 Financial Fraud Kill Chain incidents across all fraud types, covering about $1.16 billion in attempted theft. About $679 million was frozen, a 58 percent success rate.\n\nThe report says time is of the essence once a fraudulent transfer is found.\n\nBetter still, call before the wire. The FBI says to verify any change in account number with the person making the request, and to look up their phone number yourself, not one from the email.\n\nLenders can build that call into every wire change.",
    "alt": "Bar chart from the FBI IC3 2025 report: 1.16 billion dollars in attempted theft across 3,900 Financial Fraud Kill Chain incidents, 679 million dollars frozen, a 58 percent success rate. Two cards: recall quickly after a bad wire, verify account changes by a phone number you look up before it.",
    "image": "images/2026-12-18/1400-li-fbi-ic3-real-estate-wire-fraud.png",
    "sources": [
@@ -872,7 +865,7 @@
    "slot_local": "2026-12-18T17:27:00-05:00",
    "topic": "construction-budget-line-items-example",
    "kind": "evergreen",
-   "text": "A rehab loan has a $96,000 budget split into 5 line items. So far $38,000 is spent. Is the job about 40 percent done?\n\nNot necessarily. Divide each line's spend by that line's budget. In this illustrative example, roofing is $16,000 of $16,000 (100 percent), kitchen is $14,000 of $28,000 (50 percent), and electrical and plumbing is $8,000 of $20,000 (40 percent). Flooring and paint are at $0.\n\nOverall, $38,000 of $96,000 is 39.6 percent, with $58,000 left. Spending is not progress. Lenders can compare each line's percent with the work verified in place.\n\nvaultedonline.com",
+   "text": "A rehab loan has a $96,000 budget split into 5 line items. So far $38,000 is spent. Is the job about 40 percent done?\n\nNot necessarily. Divide each line's spend by its budget to see percent spent. In this illustrative example, roofing is $16,000 of $16,000 (100 percent), kitchen is $14,000 of $28,000 (50 percent), and electrical and plumbing is $8,000 of $20,000 (40 percent). Flooring and paint are at $0.\n\nOverall, $38,000 of $96,000 is 39.6 percent, with $58,000 left. Spending is not progress. Lenders can compare each line's percent with the work verified in place.\n\nvaultedonline.com",
    "alt": "Light infographic titled A $96,000 rehab budget, line by line. Bars show spent of budget: roofing $16,000 of $16,000 (100%), kitchen $14,000 of $28,000 (50%), electrical and plumbing $8,000 of $20,000 (40%), flooring and paint and trim $0 of $16,000 each. Total $38,000 of $96,000 is 39.6%, $58,000 left.",
    "image": "images/2026-12-18/1727-fb-construction-budget-line-items-example.png",
    "sources": [
@@ -952,7 +945,7 @@
    "slot_local": "2026-12-19T09:32:00-05:00",
    "topic": "insurance-renewal-tracking-basics",
    "kind": "evergreen",
-   "text": "When does your borrower's insurance policy expire? If that date is not on a calendar, a lapse can slip by.\n\nUnder ordinary circumstances, homeowners renew once a year, says Nolo. The CFPB says an insurer should warn the owner of a nonrenewal one to three months ahead, and Nolo says insurers are obligated to tell the lender. Notice rules vary by state and policy.\n\nLenders can record each renewal date at closing and request proof of renewal ahead of it. If proof is missing, lenders can contact the borrower and insurer early, before a lapse.\n\nvaultedonline.com",
+   "text": "When does your borrower's insurance policy expire? If that date is not on a calendar, a lapse can slip by.\n\nFor homeowners policies, Nolo says renewal is once a year under ordinary circumstances. The CFPB says an insurer should warn the owner of a nonrenewal one to three months ahead, and Nolo says insurers are obligated to tell the lender. Notice rules vary by state and policy.\n\nLenders can record each renewal date at closing and request proof of renewal ahead of it. If proof is missing, lenders can contact the borrower and insurer early, before a lapse.\n\nvaultedonline.com",
    "alt": "Four-step timeline for tracking a borrower insurance renewal: record the expiration date at closing, the one to three month nonrenewal notice window, the insurer cost notice about one month out, and proof of renewal at the expiration date. A note says notice periods vary by state and policy.",
    "image": "images/2026-12-19/0932-fb-insurance-renewal-tracking-basics.png",
    "sources": [
@@ -1010,7 +1003,7 @@
    "slot_local": "2026-12-19T13:47:00-05:00",
    "topic": "balloon-payment-basics",
    "kind": "evergreen",
-   "text": "A $275,000 loan runs 12 months at 10 percent, interest-only. Each payment is $2,291.67, and none of it reduces principal.\n\nAfter 12 payments the borrower has paid $27,500 in interest and still owes $275,000. That amount, due at maturity, is the balloon payment.\n\nThe CFPB calls a balloon payment a large, one-time payment at the end of the loan term. SoFi notes that in many cases the payments go toward interest only and the balloon covers the principal.\n\nLenders can ask early how the borrower plans to pay it, such as a sale or refinance. Terms vary by lender.\n\nvaultedonline.com",
+   "text": "A $275,000 loan runs 12 months at 10 percent, interest-only. Each payment is $2,291.67, and none of it reduces principal.\n\nAfter 12 payments the borrower has paid $27,500 in interest and still owes $275,000. That amount, due at maturity, is the balloon payment.\n\nThe CFPB calls a mortgage balloon payment a large, one-time payment at the end of the loan term. SoFi notes that in many cases the payments go toward interest only and the balloon covers the principal.\n\nLenders can ask early how the borrower plans to pay it, like a sale or refi. Terms vary by lender.\n\nvaultedonline.com",
    "alt": "Bar chart drawn to scale for an illustrative $275,000 loan at 10 percent, interest-only for 12 months: twelve tiny bars of $2,291.67 each, then one tall gold bar showing a $275,000 balloon payment due at maturity.",
    "image": "images/2026-12-19/1347-fb-balloon-payment-basics.png",
    "sources": [
@@ -1055,7 +1048,7 @@
    "slot_local": "2026-12-19T17:27:00-05:00",
    "topic": "portfolio-concentration-by-borrower-example",
    "kind": "evergreen",
-   "text": "Eight loans make up a $3,600,000 book. The largest single loan is $550,000, or 15.3 percent. That looks fine.\n\nThen you notice Oak LLC and Elm LLC share one guarantor. Their loans are $550,000 and $350,000, so $900,000 sits with one guarantor. That is 25 percent of the book. These numbers are illustrative.\n\nThe OCC bank handbook lists exposures to related borrowers, and exposures dependent on the same source of repayment, including guarantors, as ones that may perform similarly.\n\nLenders can group by guarantor and by market before ranking the largest exposures.\n\nvaultedonline.com",
+   "text": "Eight loans make up a $3,600,000 book. The largest single loan is $550,000, or 15.3 percent. That passes a single-loan check.\n\nThen you notice Oak LLC and Elm LLC share one guarantor. Their loans are $550,000 and $350,000, so $900,000 sits with one guarantor. That is 25 percent of the book. These numbers are illustrative.\n\nThe OCC handbook, written for banks, lists exposures to related borrowers, and exposures dependent on the same source of repayment, including guarantors, as ones that may perform similarly.\n\nLenders can group by guarantor and by market before ranking the largest exposures.\n\nvaultedonline.com",
    "alt": "Bar of an illustrative $3,600,000 book of 8 loans: Oak LLC $550,000 is 15.3 percent, Elm LLC $350,000 is 9.7 percent, six other loans $2,700,000 are 75 percent. Cards compare 15.3 percent by largest loan with 25 percent grouped by one guarantor, $900,000.",
    "image": "images/2026-12-19/1727-fb-portfolio-concentration-by-borrower-example.png",
    "sources": [
@@ -1128,7 +1121,7 @@
    "slot_local": "2026-12-20T10:15:00-05:00",
    "topic": "weekly-portfolio-checkin-basics",
    "kind": "evergreen",
-   "text": "Which loans need a look this week? A short weekly check-in can start with four questions.\n\nMaturities: which loans are nearing maturity? Lenders can contact the borrower before maturity to ask about payoff, renewal or modification.\n\nPayments: is any payment late or short? Lenders can review delinquency and past-due reports.\n\nInsurance: has any policy expired or is about to? Lenders can follow up early on expired or insufficient coverage.\n\nDraws: is any draw request waiting? Lenders can compare it with the line-item budget and the schedule.\n\nA regular check-in can catch problems while there is still time to act.\n\nvaultedonline.com",
+   "text": "Which loans need a look this week? A short weekly check-in can start with four questions.\n\nMaturities: which loans are nearing maturity? Lenders can contact the borrower before maturity to ask about the borrower's intentions.\n\nPayments: is any payment late or short? Lenders can check that delinquencies are accurately calculated and reported.\n\nInsurance: has any policy expired or is about to? Lenders can follow up early on expired or insufficient coverage.\n\nDraws: is any draw request waiting? Lenders can compare it with the line-item budget and the schedule.\n\nA regular check-in can catch problems early.\n\nvaultedonline.com",
    "alt": "Four checklist cards for a weekly portfolio check-in: maturities, payments, insurance and draws, each with a question and a lender can action. Takeaway: a regular check-in can catch problems while there is still time to act.",
    "image": "images/2026-12-20/1015-fb-weekly-portfolio-checkin-basics.png",
    "sources": [
@@ -1182,7 +1175,7 @@
    "slot_local": "2026-12-20T13:47:00-05:00",
    "topic": "points-and-origination-fee-example",
    "kind": "evergreen",
-   "text": "A borrower asks for $265,000 and the lender quotes 2 points. What is that in dollars?\n\nOne point is one percent of the loan amount, so 2 points is 2 percent of $265,000, or $5,300.\n\nAdd 11 percent interest on a 12 month term, $29,150, and the lender collects $34,450 in total, 13.0 percent of the loan. If the borrower repays at month 6, it is $5,300 plus $14,575, or 15.0 percent annualized.\n\nSame fee, fewer months, higher yield. Points and rates vary by lender. All numbers are illustrative.\n\nvaultedonline.com",
+   "text": "A borrower asks for $265,000 and the lender quotes 2 points. What is that in dollars?\n\nOne point is one percent of the loan amount, so 2 points is 2 percent of $265,000, or $5,300.\n\nAdd 11 percent interest only on a 12 month term, $29,150, and the lender collects $34,450 in total, 13.0 percent of the loan. If the borrower repays at month 6, it is $5,300 plus $14,575, or 15.0 percent annualized.\n\nSame fee, fewer months, higher yield. Points and rates vary by lender. All numbers are illustrative.\n\nvaultedonline.com",
    "alt": "Two bars for an illustrative $265,000 loan at 11 percent with 2 points, a $5,300 fee. Held 12 months: $5,300 plus $29,150 interest is $34,450, 13.0 percent of the loan. Repaid at month 6: $5,300 plus $14,575 is $19,875, 15.0 percent annualized.",
    "image": "images/2026-12-20/1347-fb-points-and-origination-fee-example.png",
    "sources": [
@@ -1247,7 +1240,7 @@
    "slot_local": "2026-12-20T17:27:00-05:00",
    "topic": "loan-package-for-sale-checklist",
    "kind": "evergreen",
-   "text": "Before a financing partner lends against a loan, it may ask a question: where is the original note?\n\nA law firm sample eligibility test: the original promissory note has been delivered to the collateral agent or its custodian. A custodian receives, verifies, stores and releases those documents, and its reviews can feed the borrowing base. The note may also be endorsed to the financing partner or in blank.\n\nLenders can keep a log of where each original note sits, and whether it is endorsed, before financing.\n\nTakeaway: a loan that cannot show its documents may not be eligible.\n\nvaultedonline.com",
+   "text": "Before financing a loan, a partner may ask: where is the original note?\n\nA law firm sample eligibility test: the original promissory note has been delivered to the collateral agent or its custodian. A custodian receives, verifies, stores and releases those documents, and its reviews can support the certifications financing partners require. The note may also be endorsed to the financing partner or in blank.\n\nLenders can keep a log of where each original note sits, and whether it is endorsed, before financing.\n\nTakeaway: a loan without its original note may fail a test like this one.\n\nvaultedonline.com",
    "alt": "Graphic titled Can your loan file back a credit line. Three cards: original note delivered to the collateral agent or its custodian; endorsement to the secured party or in blank; custodian receives, verifies, stores and releases documents. A flow shows loan file, custodial document review, certification, borrowing base.",
    "image": "images/2026-12-20/1727-fb-loan-package-for-sale-checklist.png",
    "sources": [
