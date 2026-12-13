@@ -1,0 +1,1288 @@
+{
+ "week_start": "2026-12-14",
+ "posts": [
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-14T08:42:00-05:00",
+   "topic": "pmms-dec10-2026",
+   "kind": "data",
+   "text": "Freddie Mac says the 30-year fixed rate averaged 7.23 percent as of December 10, 2026, up from 7.21 percent last week. A year ago it was 6.22 percent.\n\nSay an illustrative borrower plans to refinance $350,000 over 30 years and budgets about $2,148 a month, the payment at 6.22 percent. At 7.23 percent, that same payment supports only about $315,500. The gap is roughly $34,500 the borrower would have to cover another way.\n\nLenders can re-run the exit at the current rate before relying on an old plan. Actual rates vary by borrower and loan.\n\nvaultedonline.com",
+   "alt": "Three cards show the Freddie Mac 30-year fixed rate: 6.22 percent a year ago, 7.21 percent last week, 7.23 percent as of December 10, 2026. Bars show an illustrative $350,000 refinance versus $315,500 that a $2,148 payment supports at 7.23 percent, a gap of $34,500.",
+   "image": "images/2026-12-14/0842-fb-pmms-dec10-2026.png",
+   "sources": [
+    {
+     "title": "Mortgage Rates (Primary Mortgage Market Survey)",
+     "publisher": "Freddie Mac",
+     "url": "https://www.freddiemac.com/pmms",
+     "date": "2026-12-13 (accessed; page undated)",
+     "quote": "The 30-year fixed-rate mortgage averaged 7.23% as of December 10, 2026, up from last week when it averaged 7.21%."
+    },
+    {
+     "title": "Mortgage Rates (Primary Mortgage Market Survey)",
+     "publisher": "Freddie Mac",
+     "url": "https://www.freddiemac.com/pmms",
+     "date": "2026-12-13 (accessed; page undated)",
+     "quote": "A year ago at this time, the 30-year FRM averaged 6.22%."
+    },
+    {
+     "title": "Mortgage Rates Remain in Narrow Range at 7.23%",
+     "publisher": "Freddie Mac press release via GlobeNewswire (Stock Titan)",
+     "url": "https://www.stocktitan.net/news/FMCC/mortgage-rates-remain-in-narrow-range-at-7-y4egdxcz4wt8.html",
+     "date": "2026-12-10",
+     "quote": "The 30-year FRM averaged 7.23% as of December 10, 2026, up from last week when it averaged 7.21%."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$350,000",
+     "calc": "illustrative refinance balance, chosen by us; 30 years = 360 months"
+    },
+    {
+     "figure": "$2,148",
+     "calc": "P*i/(1-(1+i)**-360), P=350000, i=0.0622/12 -> 2148.19"
+    },
+    {
+     "figure": "$315,500",
+     "calc": "pay*(1-(1+i)**-360)/i, pay=2148.19, i=0.0723/12 -> 315,529, rounded to nearest 100"
+    },
+    {
+     "figure": "$34,500",
+     "calc": "350000-315529 = 34,471, rounded to nearest 100"
+    },
+    {
+     "figure": "$2,148.19; $315,529; $34,471",
+     "calc": "unrounded values in graphic footnote"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "li",
+   "slot_local": "2026-12-14T11:34:00-05:00",
+   "topic": "loan-sale-documentation-basics",
+   "kind": "evergreen",
+   "text": "A loan file shows the day the loan closed. A buyer is paying for the loan as it stands today.\n\nSo questions shift from what was signed to what has changed since. Law firm guidance points to an updated title report, lien and judgment searches, the loan payment history, and a seller statement on whether a default exists or is threatened.\n\nA seller can run these checks first. A fresh title and lien search, and a payment history that matches the stated balance, can surface problems early.\n\nPractice varies by deal and state. Ask counsel what yours needs.",
+   "alt": "Four paired cards. In the closing file: the title policy, the lien picture, the balance and terms the seller states, and what the seller knows. A buyer can ask to see: an updated title report, lien and judgment searches, the loan payment history, and a default statement.",
+   "image": "images/2026-12-14/1134-li-loan-sale-documentation-basics.png",
+   "sources": [
+    {
+     "title": "US Commercial Real Estate Loan Purchase and Sale Considerations",
+     "publisher": "Mayer Brown",
+     "url": "https://www.mayerbrown.com/-/media/files/perspectives-events/publications/2020/07/us-commercial-real-estate-loan-purchase-and-sale-considerations.pdf%3Frev=-1",
+     "date": "2020-07-16",
+     "quote": "An updated preliminary title or UCC report should be ordered in connection with the existing title or UCC insurance policy."
+    },
+    {
+     "title": "US Commercial Real Estate Loan Purchase and Sale Considerations",
+     "publisher": "Mayer Brown",
+     "url": "https://www.mayerbrown.com/-/media/files/perspectives-events/publications/2020/07/us-commercial-real-estate-loan-purchase-and-sale-considerations.pdf%3Frev=-1",
+     "date": "2020-07-16",
+     "quote": "Lien, UCC, judgment, bankruptcy and litigation searches are recommended."
+    },
+    {
+     "title": "Hunton, Loan Purchase Due Diligence Transaction Checklist",
+     "publisher": "Hunton (Thomson Reuters Practical Law)",
+     "url": "https://hunton.com/media/publication/73121_loan-purchase-due-diligence-transaction-checklist.pdf",
+     "date": "2026-12-13",
+     "quote": "Loan payment history."
+    },
+    {
+     "title": "Hunton, Loan Purchase Due Diligence Transaction Checklist",
+     "publisher": "Hunton (Thomson Reuters Practical Law)",
+     "url": "https://hunton.com/media/publication/73121_loan-purchase-due-diligence-transaction-checklist.pdf",
+     "date": "2026-12-13",
+     "quote": "A blanket statement about whether a default or event of default currently exists or is threatened."
+    },
+    {
+     "title": "What to Consider When Buying Real Estate Promissory Notes",
+     "publisher": "Holland & Knight",
+     "url": "https://hklaw.com/en/insights/publications/2024/04/what-to-consider-when-buying-real-estate-promissory-notes",
+     "date": "2024-04-30",
+     "quote": "It is critical for an investor to determine whether there are any superior liens."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "no computed figures",
+     "calc": "no numbers used; Hunton page undated (copyright 2020), accessed 2026-12-13"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-14T12:47:00-05:00",
+   "topic": "late-fee-grace-period-example",
+   "kind": "evergreen",
+   "text": "A $2,850 payment is due on the 1st. The note allows a 5 day grace period and a late fee of 5 percent of the payment.\n\nPaid on the 5th: no fee. Paid on the 8th: the fee is $142.50, so the amount due becomes $2,992.50.\n\nThe grace period is a window before the fee starts. Once it closes, the fee applies. The CFPB notes that late fees can be charged only in the amount the loan documents authorize, and state law may also limit them.\n\nAmounts and grace periods vary by state and lender.\n\nvaultedonline.com",
+   "alt": "Timeline of days 1 to 10 with the payment due on day 1, a 5 day grace period on days 2 to 6, and fees from day 7. Paid on the 5th the borrower owes $2,850. Paid on the 8th a 5 percent fee of $142.50 makes it $2,992.50. Illustrative.",
+   "image": "images/2026-12-14/1247-fb-late-fee-grace-period-example.png",
+   "sources": [
+    {
+     "title": "What are late fees on a mortgage?",
+     "publisher": "CFPB (consumerfinance.gov)",
+     "url": "https://www.consumerfinance.gov/ask-cfpb/what-are-late-fees-on-a-mortgage-en-1927",
+     "date": "2024-04-03",
+     "quote": "Late fees can be charged only in the amount specifically authorized by the mortgage documents you signed. State law may also limit the amount of late fees that you can be charged."
+    },
+    {
+     "title": "Late fees explained",
+     "publisher": "Stripe",
+     "url": "https://stripe.com/en-ch/resources/more/late-fees-explained",
+     "date": "2026-02-26",
+     "quote": "If a grace period is included, the late fee applies only when that window closes."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$2,850 / 5 day grace / 5 percent",
+     "calc": "illustrative inputs chosen by me"
+    },
+    {
+     "figure": "$142.50",
+     "calc": "2850*0.05 = 142.5"
+    },
+    {
+     "figure": "$2,992.50",
+     "calc": "2850+142.5 = 2992.5"
+    },
+    {
+     "figure": "5th / 8th / days 2 to 6 / day 7",
+     "calc": "illustrative: due day 1, grace 5 days = days 2..6, fee from day 7; day 5 inside, day 8 outside"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-14T17:27:00-05:00",
+   "topic": "interest-only-vs-amortizing-payment-example",
+   "kind": "evergreen",
+   "text": "Same loan, two payments. $150,000 at 9.5 percent.\n\nInterest-only: $150,000 x 9.5 percent / 12 = $1,187.50 a month. The balance stays at $150,000, because none of the payment reduces principal.\n\nFully amortizing over 30 years: $1,261.28 a month. Month one is still $1,187.50 of interest, and only $73.78 goes to principal. That principal share grows over time.\n\nThe monthly gap is small. If interest-only runs to maturity, the full $150,000 is still owed.\n\nLenders can check which structure a note uses before quoting a payment.\n\nvaultedonline.com",
+   "alt": "Two cards compare month one on $150,000 at 9.5 percent. Interest-only: $1,187.50 a month, all interest, balance stays $150,000. Fully amortizing over 30 years: $1,261.28 a month, $1,187.50 interest and $73.78 principal. Illustrative example.",
+   "image": "images/2026-12-14/1727-fb-interest-only-vs-amortizing-payment-example.png",
+   "sources": [
+    {
+     "title": "Interest-only loans vs conventional loans: What you need to know",
+     "publisher": "Chase",
+     "url": "https://www.chase.com/personal/mortgage/education/financing-a-home/interest-only-vs-traditional-mortgage",
+     "date": "2026-09-18",
+     "quote": "This means you aren\u2019t paying back the principal \u2014 the money you\u2019ve actually borrowed."
+    },
+    {
+     "title": "Fully amortized loan: a definition",
+     "publisher": "Rocket Mortgage",
+     "url": "https://rocketmortgage.com/learn/fully-amortized-loan",
+     "date": "2025-11-20",
+     "quote": "Much of your first payment goes toward interest"
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$150,000 at 9.5 percent, 30 years",
+     "calc": "illustrative inputs chosen by assignment"
+    },
+    {
+     "figure": "$1,187.50",
+     "calc": "150000*0.095/12 = 1187.50"
+    },
+    {
+     "figure": "$1,261.28",
+     "calc": "P*r/(1-(1+r)**-360), P=150000, r=0.095/12 = 1261.2813"
+    },
+    {
+     "figure": "$73.78",
+     "calc": "1261.28 - 1187.50 = 73.78"
+    },
+    {
+     "figure": "30 years / 12 months / 360 payments",
+     "calc": "term chosen; 30*12 = 360"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-15T09:15:00-05:00",
+   "topic": "attom-foreclosure-nov-2026",
+   "kind": "data",
+   "text": "ATTOM reports that homes foreclosed in the second quarter of 2026 had been in the foreclosure process for an average of 563 days, the lowest level since 2013.\n\nThat average hides a wide spread. Texas had the shortest average at 155 days. Louisiana had the longest at 3,491 days, more than 22 times longer.\n\nA lender planning an exit from the national figure could be off by months or years, depending on where the collateral sits.\n\nLenders can check the timeline for the collateral state before estimating carry time.\n\nvaultedonline.com",
+   "alt": "Bar chart of average days in foreclosure for homes foreclosed in Q2 2026 per ATTOM: Texas shortest at 155 days, U.S. average 563 days, Louisiana longest at 3,491 days, about 22.5 times Texas.",
+   "image": "images/2026-12-15/0915-fb-attom-foreclosure-nov-2026.png",
+   "sources": [
+    {
+     "title": "Foreclosure Activity Posts Annual Increase in First Half of 2026",
+     "publisher": "ATTOM",
+     "url": "https://www.attomdata.com/news/market-trends/foreclosures/2026-mid-year-foreclosure-market-report/",
+     "date": "2026-07-16",
+     "quote": "Properties foreclosed in Q2 2026 had been in the foreclosure process for an average of 563 days, the lowest level since 2013. States with the longest average foreclosure timelines for homes foreclosed in Q2 2026 were Louisiana (3,491 days)... States with the shortest average foreclosure timelines for homes foreclosed in Q2 2026 were Texas (155 days)..."
+    },
+    {
+     "title": "Foreclosures climb 21% in first half of 2026 as timelines shorten",
+     "publisher": "HousingWire",
+     "url": "https://www.housingwire.com/articles/us-foreclosures-rise-2026-midyear-attom-report/",
+     "date": "2026-07-16",
+     "quote": "Louisiana had the longest average timeline, at 3,491 days; Texas the quickest, at 155 days (confirmation, summarized by fetch tool)."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "22.5 (more than 22 times)",
+     "calc": "3491/155 = 22.52"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "li",
+   "slot_local": "2026-12-15T10:21:00-05:00",
+   "topic": "fomc-dec-2026-decision",
+   "kind": "data",
+   "text": "On December 9, 2026, the Federal Reserve raised the target range for the federal funds rate by one quarter of a percentage point, to 4.00 to 4.25 percent. It had been 3.75 to 4.00 percent.\n\nThe prime rate is different. The Fed says banks determine it themselves, though many base it partly on the federal funds target.\n\nIllustrative math: a quarter point on a $360,000 interest only balance is $900 a year, or $75 a month.\n\nLenders can check each note for its index and adjustment terms.",
+   "alt": "Two cards compare the federal funds target range, 3.75 to 4.00 percent at the Oct 28, 2026 meeting and 4.00 to 4.25 percent after the Dec 9, 2026 raise. Below, three steps show the Fed sets a target, banks set prime, and the note defines the index. Illustrative: 0.25 point on $360,000 is $900 a year, $75 a month.",
+   "image": "images/2026-12-15/1021-li-fomc-dec-2026-decision.png",
+   "sources": [
+    {
+     "title": "Federal Reserve issues FOMC statement",
+     "publisher": "Federal Reserve Board",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "date": "2026-12-09",
+     "quote": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent"
+    },
+    {
+     "title": "Federal Reserve issues FOMC statement",
+     "publisher": "Federal Reserve Board",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+     "date": "2026-10-28",
+     "quote": "The Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent"
+    },
+    {
+     "title": "What is the prime rate, and does the Federal Reserve set the prime rate?",
+     "publisher": "Federal Reserve Board",
+     "url": "https://www.federalreserve.gov/faqs/credit_12846.htm",
+     "date": "2013-08-02",
+     "quote": "The prime rate is an interest rate determined by individual banks."
+    },
+    {
+     "title": "Bank Prime Loan Rate",
+     "publisher": "FRED, Federal Reserve Bank of St. Louis",
+     "url": "https://fred.stlouisfed.org/graph/?g=ZrPR",
+     "date": "2026-12-13",
+     "quote": "The federal funds rate is the central interest rate in the U.S. financial market. It influences other interest rates such as the prime rate (paraphrased from page; page undated, accessed 2026-12-13)"
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$360,000",
+     "calc": "illustrative interest only balance chosen by author"
+    },
+    {
+     "figure": "0.25 percentage point",
+     "calc": "4.25 - 4.00 = 0.25 (1/4 point per Fed statement)"
+    },
+    {
+     "figure": "$900",
+     "calc": "360000*0.0025 = 900.0 per year"
+    },
+    {
+     "figure": "$75",
+     "calc": "900/12 = 75.0 per month"
+    },
+    {
+     "figure": "4.00 to 4.25 and 3.75 to 4.00",
+     "calc": "decimal forms of 4 to 4-1/4 and 3-3/4 to 4"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-15T12:47:00-05:00",
+   "topic": "loan-participation-basics",
+   "kind": "evergreen",
+   "text": "A lender has a $500,000 loan to fund but wants only part of it on its books. One option is a loan participation: the lead lender makes the loan, then sells a portion to another lender.\n\nIllustrative 60/40 split: the lead keeps $300,000, or 60 percent, and a participant takes $200,000, or 40 percent.\n\nWhy do it? A lender may sell a share to stay within a lending limit, spread risk, or free up cash. The lead can keep the borrower relationship and servicing. Terms vary by agreement.\n\nTakeaway: lenders can confirm the split in writing first.\n\nvaultedonline.com",
+   "alt": "Graphic titled Sharing one loan between two lenders. A bar shows an illustrative $500,000 loan split 60/40: the lead lender holds $300,000 (60 percent) and a participant holds $200,000 (40 percent). Three steps: lead lender makes the loan, sells a share, both hold part of one loan.",
+   "image": "images/2026-12-15/1247-fb-loan-participation-basics.png",
+   "sources": [
+    {
+     "title": "Loan Sales and Participations",
+     "publisher": "Office of the Comptroller of the Currency (OCC)",
+     "url": "https://www.occ.gov/topics/supervision-and-examination/credit/commercial-credit/loan-sales.html",
+     "date": "2019-04-23",
+     "quote": "A loan participation is a sharing or selling of interests in a loan. Banks may sell participations to enhance their liquidity, interest rate risk management, and capital and earnings. They may also sell participations to diversify their loan portfolio and serve the credit needs of borrowers."
+    },
+    {
+     "title": "Loan Participation & Loan Sales Guide",
+     "publisher": "Banklabs",
+     "url": "https://banklabs.com/loan-participation-loan-sales-guide/",
+     "date": "2026-02-17",
+     "quote": "the originating (lead) bank sells a portion of a loan to one or more participating institutions while typically retaining the borrower relationship and servicing role"
+    },
+    {
+     "title": "What Is A Loan Participation?",
+     "publisher": "Alogent",
+     "url": "https://www.alogent.com/banking-definitions/loan-participation",
+     "date": "2026-12-13 (accessed; page undated)",
+     "quote": "The lead institution makes the loan and then sells a portion to at least one participating bank or credit union."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$500,000, 60/40 split",
+     "calc": "illustrative inputs chosen by author"
+    },
+    {
+     "figure": "$300,000",
+     "calc": "500000*60//100 = 300000"
+    },
+    {
+     "figure": "$200,000",
+     "calc": "500000-300000 = 200000"
+    },
+    {
+     "figure": "60 percent",
+     "calc": "illustrative input"
+    },
+    {
+     "figure": "40 percent",
+     "calc": "100-60 = 40"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-15T17:27:00-05:00",
+   "topic": "change-order-budget-example",
+   "kind": "evergreen",
+   "text": "A rehab has a $220,000 budget with a $15,000 contingency line. Midway, the contractor proposes a $9,000 change order for work outside the original scope.\n\nIf the lender approves it and the funds come from contingency, that line drops from $15,000 to $6,000. Sixty percent of the cushion is gone, and the total budget is still $220,000.\n\nOne construction finance source describes funds being reallocated from contingency to the lines a change order defines. A law firm blog says a lender will typically require approval.\n\nLenders can ask what is left, and whether it covers the rest of the job.\n\nvaultedonline.com",
+   "alt": "Illustrative rehab: $220,000 budget, $15,000 contingency line, $9,000 change order. Bars show contingency before ($15,000) and after the change order moves $9,000, leaving $6,000, which is 60 percent of the line used. A panel suggests asking what is left.",
+   "image": "images/2026-12-15/1727-fb-change-order-budget-example.png",
+   "sources": [
+    {
+     "title": "Rehab Over Budget: Contingency Options",
+     "publisher": "Kiavi",
+     "url": "https://www.kiavi.com/blog/rehab-over-budget-contingency-options",
+     "date": "2026-08-10",
+     "quote": "which a draw cannot cover without an approved change order."
+    },
+    {
+     "title": "The Basics of Reallocations and Change Orders",
+     "publisher": "Rabbet",
+     "url": "https://rabbet.com/blog/the-basics-of-reallocations-change-orders",
+     "date": "2025-07-18",
+     "quote": "the funds will then be reallocated from the contingency funds to the line item(s) defined by the change order."
+    },
+    {
+     "title": "Contingencies in Construction Budgets: Lenders' and Borrowers' Perspectives",
+     "publisher": "Pillsbury Winthrop Shaw Pittman LLP (Gravel2Gavel)",
+     "url": "https://www.gravel2gavel.com/contingencies-construction-budgets-lenders-borrowers/",
+     "date": "2017-04-13",
+     "quote": "Regardless of the \"approval standard,\" typically, the lender will require approval."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$220,000 / $15,000 / $9,000",
+     "calc": "illustrative inputs: budget, contingency, change order"
+    },
+    {
+     "figure": "$6,000",
+     "calc": "15000 - 9000 = 6000"
+    },
+    {
+     "figure": "Sixty percent / 60 percent",
+     "calc": "9000 / 15000 * 100 = 60.0"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-16T08:56:00-05:00",
+   "topic": "bls-cpi-shelter-nov-2026",
+   "kind": "data",
+   "text": "The BLS shelter index rose 0.4 percent in November and 3.7 percent over 12 months, per the December 10, 2026 release. Rent of primary residence rose 3.0 percent over the year.\n\nThat is a national index, not one property. BLS says most rents in its sample are continuing rents, with each unit priced every 6 months.\n\nIllustrative: a $1,520 lease with $1,300 monthly debt service is a 1.17 DSCR. Add 3.0 percent and rent is $1,565.60, a 1.20 DSCR.\n\nLenders can underwrite from the lease and treat index growth as context, not a forecast.\n\nvaultedonline.com",
+   "alt": "Light infographic. BLS CPI for November 2026: shelter up 0.4 percent in the month and 3.7 percent over 12 months, rent up 3.0 percent. Illustrative example: a $1,520 lease against $1,300 debt service is a 1.17 DSCR; if rent grew 3.0 percent to $1,565.60, DSCR is 1.20.",
+   "image": "images/2026-12-16/0856-fb-bls-cpi-shelter-nov-2026.png",
+   "sources": [
+    {
+     "title": "Consumer Price Index News Release - 2026 M11 Results",
+     "publisher": "U.S. Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+     "date": "2026-12-10",
+     "quote": "The shelter index rose 0.4 percent over the month. The shelter index increased 3.7 percent over the last year. The index for owners' equivalent rent rose 0.3 percent in November, and the index for rent increased 0.2 percent. Transmission of material in this release is embargoed until 8:30 a.m. (ET) Thursday, December 10, 2026"
+    },
+    {
+     "title": "CPI News Release Table 1, Rent of primary residence, Nov 2025 to Nov 2026",
+     "publisher": "U.S. Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+     "date": "2026-12-10",
+     "quote": "Rent of primary residence | 7.713 | 439.275 | 451.486 | 452.596 | 3.0 | 0.2 | 0.2 | 0.2 | 0.2 (3.0 is the 12-month unadjusted percent change)"
+    },
+    {
+     "title": "Measuring Price Change in the CPI: Rent and Rental Equivalence",
+     "publisher": "U.S. Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/cpi/factsheets/owners-equivalent-rent-and-rent.htm",
+     "date": "2026-12-01",
+     "quote": "The CPI program collects rent data from each sampled unit every 6 months. Most rents included in the sample are continuing rents."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$1,520 rent and $1,300 monthly debt service",
+     "calc": "illustrative inputs chosen by author"
+    },
+    {
+     "figure": "1.17",
+     "calc": "1520/1300 = 1.1692, rounds to 1.17"
+    },
+    {
+     "figure": "$1,565.60",
+     "calc": "1520*1.03 = 1565.6"
+    },
+    {
+     "figure": "1.20",
+     "calc": "1565.6/1300 = 1.2043, rounds to 1.20"
+    },
+    {
+     "figure": "3.0 percent growth in example",
+     "calc": "applies the BLS 12-month rent figure of 3.0 percent to an illustrative lease"
+    },
+    {
+     "figure": "6 months",
+     "calc": "BLS factsheet: rent data collected from each sampled unit every 6 months"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-16T12:47:00-05:00",
+   "topic": "origination-stage-checklist-basics",
+   "kind": "evergreen",
+   "text": "Five stages can sit between a borrower's first call and funded money, and each one has something a lender can confirm.\n\n1. Inquiry: address, purchase price, rehab estimate, ARV estimate and exit strategy.\n2. Documents: purchase contract, itemized rehab budget with contractor bids, photos.\n3. Valuation: an appraisal or a broker price opinion may be ordered.\n4. Term sheet: rate, points, fees, draw schedule and loan term.\n5. Closing: happens with title or an attorney.\n\nLenders can keep a short checklist for each stage so nothing is assumed. Stages and requirements vary by lender and by state.\n\nvaultedonline.com",
+   "alt": "Graphic titled Five stages from inquiry to funded loan. Five numbered rows: 1 Inquiry, 2 Documents, 3 Valuation, 4 Term sheet, 5 Closing, each with what a lender can confirm at that stage. A note says stages and requirements vary by lender and by state.",
+   "image": "images/2026-12-16/1247-fb-origination-stage-checklist-basics.png",
+   "sources": [
+    {
+     "title": "How do hard money loans work",
+     "publisher": "Nav",
+     "url": "https://www.nav.com/blog/how-do-hard-money-loans-work/",
+     "date": "2026-11-30",
+     "quote": "You share the property address, purchase price, renovation budget, and your exit plan. An appraisal or a broker price opinion (BPO), may be ordered. If the deal clears review, you get a term sheet listing the interest rate, points, fees, draw schedule, and loan term."
+    },
+    {
+     "title": "Hard money loan step-by-step investor guide (Gap Funded)",
+     "publisher": "BiggerPockets member blog",
+     "url": "https://www.biggerpockets.com/member-blogs/16427/107090-how-do-i-get-a-hard-money-loan-a-step-by-step-investor-guide",
+     "date": "2026-12-13",
+     "quote": "Send a quick deal overview: address, purchase price, rehab estimate, ARV estimate, and exit strategy. Typically the purchase contract, itemized rehab budget with contractor bids, photos, driver's license, Closing happens with title or an attorney. (page undated, accessed 2026-12-13)"
+    }
+   ],
+   "derived": [
+    {
+     "figure": "Five stages / numbers 1 to 5",
+     "calc": "len(['Inquiry','Documents','Valuation','Term sheet','Closing']) = 5 (summary of the two sources' steps; illustrative grouping)"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "li",
+   "slot_local": "2026-12-16T17:09:00-05:00",
+   "topic": "borrower-communication-cadence-basics",
+   "kind": "evergreen",
+   "text": "A rehab is underway and the borrower has gone quiet. Is that fine, or a warning?\n\nA lender can set the rhythm before the first draw. For example, a short update every two weeks, plus a call after each inspection. Writing it into the loan terms lets both sides know what to expect.\n\nThen keep the record. NCUA examiner guidance says staff should document conversations with borrowers in which material information is discussed. It also says any budget variance should immediately be discussed with the borrower.\n\nThe cadence sets expectations. The file shows what was said.",
+   "alt": "Timeline graphic of an illustrative borrower communication cadence on a construction loan: agree the schedule in writing, an update every two weeks, a call after each inspection, and variances discussed immediately, with a note to document conversations in the loan file.",
+   "image": "images/2026-12-16/1709-li-borrower-communication-cadence-basics.png",
+   "sources": [
+    {
+     "title": "Commercial Loan Administration - Examiner's Guide",
+     "publisher": "NCUA (publishedguides.ncua.gov)",
+     "url": "https://publishedguides.ncua.gov/examiner/Content/ExaminersGuide/Commercial&MBL/CommLoanAdmin/Administration.htm",
+     "date": "2021-10-14",
+     "quote": "Staff should also document conversations with borrowers in which material information is discussed."
+    },
+    {
+     "title": "Construction and Development Loans - Examiner's Guide",
+     "publisher": "NCUA (publishedguides.ncua.gov)",
+     "url": "https://publishedguides.ncua.gov/examiner/Content/ExaminersGuide/Commercial&MBL/CandD_Loans.htm",
+     "date": "2016-11-25",
+     "quote": "Any variance from the budget should immediately be discussed with the borrower to ensure the project stays on track."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "every two weeks",
+     "calc": "illustrative cadence chosen by author, not a sourced norm"
+    },
+    {
+     "figure": "after each inspection",
+     "calc": "illustrative cadence chosen by author, not a sourced norm"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-17T08:25:00-05:00",
+   "topic": "ltv-ltc-arv-compare-basics",
+   "kind": "evergreen",
+   "text": "One flip, three ratios. Illustrative: $190,000 purchase, $60,000 rehab, $310,000 ARV, and a $210,000 loan, with $150,000 funded at closing.\n\nLoan to value on the $190,000 as-is value: $150,000 / $190,000 = 78.9 percent.\n\nLoan to cost, on purchase plus rehab of $250,000: $210,000 / $250,000 = 84.0 percent.\n\nLoan to ARV, on the projected $310,000 finished value: $210,000 / $310,000 = 67.7 percent.\n\nSame deal, three answers. Sources define LTV against appraised value or against ARV, so lenders can state the value and loan amount behind each ratio.\n\nvaultedonline.com",
+   "alt": "Three bars for one illustrative flip: loan to value 78.9 percent ($150,000 on $190,000 as-is), loan to cost 84.0 percent ($210,000 on $250,000), loan to ARV 67.7 percent ($210,000 on $310,000).",
+   "image": "images/2026-12-17/0825-fb-ltv-ltc-arv-compare-basics.png",
+   "sources": [
+    {
+     "title": "LTV vs. LTC: what to know for your investment property",
+     "publisher": "Kiavi",
+     "url": "https://www.kiavi.com/blog/ltv-vs.-ltc-what-to-know-for-your-investment-property",
+     "date": "2026-07-01",
+     "quote": "The LTV (loan-to-value) ratio measures how much of a property's appraised value a lender is financing"
+    },
+    {
+     "title": "LTC, LTV & LtPP: Loan to Cost vs Loan to Value in Hard Money",
+     "publisher": "Backflip",
+     "url": "https://backflip.com/explaining-ltc-ltv-ltpp-loan-to-cost-in-hard-money/",
+     "date": "2025-06-13",
+     "quote": "LTV (Loan to Value) is the amount of loan compared to the home's After Repair Value"
+    },
+    {
+     "title": "LTC and LTV for fix and flip loans",
+     "publisher": "Albeca",
+     "url": "https://albeca.com/q-amp-a/what-are-ltc-and-ltv-and-what-do-they-mean-for-my-fix-and-flip-loan/",
+     "date": "2023-03-29",
+     "quote": "LTC is a measurement used by lenders to see how much debt they are providing relative to your total project cost."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$190,000 / $60,000 / $310,000",
+     "calc": "illustrative inputs: purchase, rehab, ARV"
+    },
+    {
+     "figure": "$210,000 loan, $150,000 funded at closing",
+     "calc": "illustrative inputs; as-is value assumed equal to $190,000 price"
+    },
+    {
+     "figure": "$250,000",
+     "calc": "190000+60000 = 250000"
+    },
+    {
+     "figure": "78.9 percent",
+     "calc": "150000/190000*100 = 78.947"
+    },
+    {
+     "figure": "84.0 percent",
+     "calc": "210000/250000*100 = 84.0"
+    },
+    {
+     "figure": "67.7 percent",
+     "calc": "210000/310000*100 = 67.742"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-17T12:47:00-05:00",
+   "topic": "valuation-types-basics",
+   "kind": "evergreen",
+   "text": "Three documents can each be called a property value, and they are not the same thing.\n\nAn appraisal comes from a licensed appraiser who does a full inspection of the property. A broker price opinion is an estimate of value from a real estate sales professional. An automated valuation model is a computer-generated value that uses mathematical models.\n\nFederal guidance for regulated banks says a broker price opinion cannot be used as an evaluation and a model result is not an appraisal.\n\nWhat a private lender accepts varies by lender. Lenders can note which type supports each loan file.\n\nvaultedonline.com",
+   "alt": "Three white cards define an appraisal, a broker price opinion and an automated valuation model, with a note that federal guidance for regulated banks says a broker price opinion cannot be used as an evaluation and a model result is not an appraisal.",
+   "image": "images/2026-12-17/1247-fb-appraisal-vs-bpo-basics.png",
+   "sources": [
+    {
+     "title": "Why did I receive different valuations during the mortgage loan application process",
+     "publisher": "Consumer Financial Protection Bureau",
+     "url": "https://www.consumerfinance.gov/askcfpb/1875/during-my-mortgage-loan-application-process-i-was-given-three-or-four-different-valuations-what-do-all-the-different-valuations-mean.html",
+     "date": "2024-07-24",
+     "quote": "Appraisal: by a licensed real estate appraiser who does a full inspection of the property. BPO: an estimate of value provided by a real estate sales professional. AVM: a computer-generated value that uses mathematical models."
+    },
+    {
+     "title": "Interagency Appraisal and Evaluation Guidelines (Federal Register)",
+     "publisher": "FDIC, OCC, Federal Reserve, NCUA via Federal Register",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2010-12-10/html/2010-30913.htm",
+     "date": "2010-12-10",
+     "quote": "a valuation method that provides a sales or list price, such as a broker price opinion, cannot be used as an evaluation; the result of an Automated Valuation Model (AVM), by itself or signed by an appraiser, is not an appraisal"
+    },
+    {
+     "title": "Navigating the real estate valuation process",
+     "publisher": "FDIC",
+     "url": "https://www.fdic.gov/bank-examinations/navigating-real-estate-valuation-process",
+     "date": "2026-12-13",
+     "quote": "Broker price opinions or automated valuation models should not be solely relied upon to develop an evaluation of value. (page undated, accessed 2026-12-13)"
+    }
+   ],
+   "derived": [],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "li",
+   "slot_local": "2026-12-17T15:40:00-05:00",
+   "topic": "flip-report-attom-q3-2026",
+   "kind": "data",
+   "text": "The typical U.S. flip made $44,589 in gross profit in Q3 2026, ATTOM reports, down from $65,000 a year earlier. That is a 15.8 percent gross return, versus 25 percent, and it is before renovation and other costs.\n\nThe average flip took 151 days from purchase to resale, versus 162.\n\nFor a rehab lender, rehab, interest and selling costs can all come out of that gross figure. A borrower projecting a spread well above it may deserve a closer look at the comparable sales behind the numbers.\n\nLenders can compare each deal to these national figures.",
+   "alt": "Comparison of ATTOM typical home flip figures, Q3 2025 versus Q3 2026: gross profit $65,000 to $44,589, gross return 25 percent to 15.8 percent, average days from purchase to resale 162 to 151. Figures are before renovation costs.",
+   "image": "images/2026-12-17/1540-li-flip-report-attom-q3-2026.png",
+   "sources": [
+    {
+     "title": "ATTOM Q3 2026 U.S. Home Flipping Report",
+     "publisher": "ATTOM",
+     "url": "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/",
+     "date": "2026-12-10",
+     "quote": "The typical flip in the third quarter generated $44,589 in gross profit, down from $60,371 in the previous quarter and $65,000 in the third quarter of 2025."
+    },
+    {
+     "title": "ATTOM Q3 2026 U.S. Home Flipping Report",
+     "publisher": "ATTOM",
+     "url": "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/",
+     "date": "2026-12-10",
+     "quote": "The typical flipped home generated a 15.8 percent gross return on investment, before renovation and other costs. That was down from 21.7 percent in the previous quarter and 25 percent in the third quarter of 2025."
+    },
+    {
+     "title": "ATTOM Q3 2026 U.S. Home Flipping Report",
+     "publisher": "ATTOM",
+     "url": "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/",
+     "date": "2026-12-10",
+     "quote": "The average time from purchase to resale was 151 days in the third quarter of 2026, down from 162 days in both the previous quarter and the third quarter of 2025."
+    },
+    {
+     "title": "ATTOM: Home flipping accounts for 6.5 percent of home sales in Q3 of 2026",
+     "publisher": "The Title Report",
+     "url": "https://www.thetitlereport.com/articles/attom-home-flipping-accounts-for-65-percent-of-hom-98726.aspx",
+     "date": "2026-12-10",
+     "quote": "The typical flip in the third quarter generated $44,589 in gross profit. The typical flipped home generated a 15.8 percent gross return on investment before renovation and other costs."
+    }
+   ],
+   "derived": [],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-17T17:27:00-05:00",
+   "topic": "committed-draws-liquidity-example",
+   "kind": "evergreen",
+   "text": "A lender has $1,200,000 in cash and $850,000 in unfunded construction draws. Is it ready for a new $210,000 loan?\n\nCash on hand is not cash available. Many rehab loans reserve construction money and release it after work reaches agreed milestones, so that $850,000 is a promise still waiting to be called. Bank regulators treat unfunded commitments as part of liquidity risk.\n\nIllustrative math: $1,200,000 minus $850,000 leaves $350,000. A $210,000 loan funded at closing leaves $140,000 uncommitted.\n\nBefore saying yes to a new loan, subtract what is already promised.\n\nvaultedonline.com",
+   "alt": "Horizontal bar waterfall, illustrative. Cash on hand 1,200,000 dollars, minus 850,000 of unfunded draws leaves 350,000 uncommitted, minus a 210,000 new loan funded at closing leaves 140,000 still uncommitted.",
+   "image": "images/2026-12-17/1727-fb-committed-draws-liquidity-example.png",
+   "sources": [
+    {
+     "title": "Commercial Real Estate Lending, Comptroller's Handbook",
+     "publisher": "Office of the Comptroller of the Currency",
+     "url": "https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/commercial-real-estate-lending/pub-ch-commercial-real-estate.pdf",
+     "date": "2025-03-20",
+     "quote": "Liquidity risk includes the inability to access funding sources or manage fluctuations in funding levels (including unfunded commitments)."
+    },
+    {
+     "title": "Interagency Policy Statement on Funding and Liquidity Risk Management",
+     "publisher": "Federal Reserve Board",
+     "url": "https://www.federalreserve.gov/boarddocs/srletters/2010/sr1006a1.pdf",
+     "date": "2010-03-17",
+     "quote": "Contingent liability exposures such as unfunded loan commitments, lines of credit supporting asset sales or securitizations"
+    },
+    {
+     "title": "Rehab draws: when renovation funds become available",
+     "publisher": "Capital Connect",
+     "url": "https://capitalconnect.com/hard-money/articles/rehab-draws/",
+     "date": "2026-12-13 (accessed; page undated)",
+     "quote": "Many rehab loans reserve construction money and release it after work reaches agreed milestones."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$1,200,000 cash",
+     "calc": "illustrative input"
+    },
+    {
+     "figure": "$850,000 unfunded draws",
+     "calc": "illustrative input"
+    },
+    {
+     "figure": "$210,000 new loan",
+     "calc": "illustrative input, assumed funded at closing"
+    },
+    {
+     "figure": "$350,000",
+     "calc": "1200000 - 850000 = 350000"
+    },
+    {
+     "figure": "$140,000",
+     "calc": "350000 - 210000 = 140000"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-18T08:00:00-05:00",
+   "topic": "exit-strategy-verification-basics",
+   "kind": "evergreen",
+   "text": "A borrower says they will refinance or sell when the loan ends. How can a lender check that before funding?\n\nThree checks:\n\nRefinance: size the takeout loan off the likely appraised value, then see if it covers the payoff plus closing costs.\n\nSale: build the price from closed sales, not asking prices or the best comp.\n\nTimeline: add up rehab, marketing or lease-up, and closing, then compare the total to the loan term.\n\nThe lender can also rerun the exit with softer values and higher rates.\n\nUntil the numbers hold, an exit is only a plan.\n\nvaultedonline.com",
+   "alt": "Light graphic titled Three ways to test a borrower's exit plan. A timeline bar compares the loan term with the time rehab, sale or lease-up, and closing need. Three cards cover refinance, sale and timeline checks. A panel says a lender can stress the exit.",
+   "image": "images/2026-12-18/0800-fb-exit-strategy-verification-basics.png",
+   "sources": [
+    {
+     "title": "Your Exit Is Underwritten Too: Sale vs. Refinance",
+     "publisher": "Funded Capital",
+     "url": "https://www.fundedcapital.com/blog/exit-strategy-underwriting-sale-vs-refinance",
+     "date": "2026-10-26",
+     "quote": "Underwriters build value from closed sales, not asking prices."
+    },
+    {
+     "title": "Your Exit Is Underwritten Too: Sale vs. Refinance",
+     "publisher": "Funded Capital",
+     "url": "https://www.fundedcapital.com/blog/exit-strategy-underwriting-sale-vs-refinance",
+     "date": "2026-10-26",
+     "quote": "The new long-term loan is sized off the appraised value at takeout. It has to cover the bridge balance plus closing costs. The timeline has to fit the term."
+    },
+    {
+     "title": "Bridge Loan Exit Strategy: What Lenders Look For",
+     "publisher": "BLC Lending",
+     "url": "https://blclending.com/bridge-lending/bridge-loan-exit-strategy/",
+     "date": "2026-09-16",
+     "quote": "Will the property, as it will exist at exit, qualify for the takeout loan?"
+    },
+    {
+     "title": "Bridge Loan Exit Strategy: What Lenders Look For",
+     "publisher": "BLC Lending",
+     "url": "https://blclending.com/bridge-lending/bridge-loan-exit-strategy/",
+     "date": "2026-09-16",
+     "quote": "Is the projected sale price grounded in actual comparables rather than optimism? Is the marketing timeline realistic for this asset class and market?"
+    },
+    {
+     "title": "Bridge Loan Exit Strategy: What Lenders Look For",
+     "publisher": "BLC Lending",
+     "url": "https://blclending.com/bridge-lending/bridge-loan-exit-strategy/",
+     "date": "2026-09-16",
+     "quote": "Underwriters run the exit at less flattering assumptions: Slower lease-up, softer values, higher rates at takeout."
+    }
+   ],
+   "derived": [],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-18T12:47:00-05:00",
+   "topic": "payment-history-ledger-reading-basics",
+   "kind": "evergreen",
+   "text": "A borrower pays $2,000 on a $240,000 loan at 10 percent. Did the balance go down?\n\nRead the ledger row by row. Monthly interest is $240,000 x 10 percent / 12 = $2,000. That payment covers the interest and leaves $0 for principal, so the balance stays $240,000. If it landed late, a $120 fee sits on its own line, still owed.\n\nConsumer mortgage statements list each transaction by date, description and amount. Lenders can check four columns: interest, principal, fees and balance. How payments are applied varies by loan documents.\n\nvaultedonline.com",
+   "alt": "Illustrative loan ledger for one month on a $240,000 loan at 10 percent. Day 1 interest of $2,000 is charged. On day 8 a $2,000 payment goes entirely to interest, so principal paid is $0 and the balance stays $240,000. A $120 late fee is charged and still owed at month end.",
+   "image": "images/2026-12-18/1247-fb-payment-history-ledger-reading-basics.png",
+   "sources": [
+    {
+     "title": "12 CFR 1026.41 Periodic statements for residential mortgage loans",
+     "publisher": "Consumer Financial Protection Bureau",
+     "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/41/",
+     "date": "2026-12-13 (accessed; page undated)",
+     "quote": "the date of the transaction, a brief description of the transaction, and the amount of the transaction for each activity on the list"
+    },
+    {
+     "title": "How to Read a Mortgage Statement",
+     "publisher": "LendingTree",
+     "url": "https://www.lendingtree.com/home-loan/reading-a-mortgage-statement-article",
+     "date": "2026-12-13 (accessed; page undated)",
+     "quote": "You can see how last month's payment was applied in this section, and whether you were charged a late fee."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$240,000, 10 percent, $2,000 payment, $120 late fee",
+     "calc": "illustrative inputs chosen by me (late fee changed from suggested $150 because $150 appears in ledger.json payment-application-order, 2026-10-24)"
+    },
+    {
+     "figure": "$2,000",
+     "calc": "240000*10/100/12 = 2000.0"
+    },
+    {
+     "figure": "$0",
+     "calc": "2000 - 2000.0 = 0.0 principal paid"
+    },
+    {
+     "figure": "$120",
+     "calc": "illustrative late fee still owed at month end"
+    },
+    {
+     "figure": "four columns",
+     "calc": "interest, principal, fees, balance"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "li",
+   "slot_local": "2026-12-18T14:00:00-05:00",
+   "topic": "fbi-ic3-real-estate-wire-fraud",
+   "kind": "data",
+   "text": "In 2025, the FBI IC3 Recovery Asset Team initiated 3,900 Financial Fraud Kill Chain incidents covering about $1.16 billion in attempted theft. About $679 million was frozen, a 58 percent success rate.\n\nThe report says time is of the essence. Victims should immediately contact their financial institution and request a recall of the funds.\n\nBetter still, call before the wire. The FBI says to verify any change in account number with the person making the request, and to look up their phone number yourself, not one from the email.\n\nLenders can build that call into every wire change.",
+   "alt": "Bar chart from the FBI IC3 2025 report: 1.16 billion dollars in attempted theft across 3,900 Financial Fraud Kill Chain incidents, 679 million dollars frozen, a 58 percent success rate. Two cards: recall quickly after a bad wire, verify account changes by a phone number you look up before it.",
+   "image": "images/2026-12-18/1400-li-fbi-ic3-real-estate-wire-fraud.png",
+   "sources": [
+    {
+     "title": "2025 IC3 Annual Report",
+     "publisher": "FBI Internet Crime Complaint Center",
+     "url": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+     "date": "2026-12-13 (accessed; page undated)",
+     "quote": "3,900 Incidents $1,163,919,846 Attempted Theft $679,013,183 Frozen 58% Success Rate. If you discover a fraudulent transfer, time is of the essence. Immediately, contact your financial institution and request a recall of the funds"
+    },
+    {
+     "title": "Business Email Compromise",
+     "publisher": "FBI",
+     "url": "https://www.fbi.gov/how-we-can-help-you/scams-and-safety/common-frauds-and-scams/business-email-compromise",
+     "date": "2026-04-08",
+     "quote": "You should verify any change in account number or payment procedures with the person making the request. Look up the company's phone number on your own (don't use the one a potential scammer is providing)"
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$1.16 billion",
+     "calc": "round(1163919846/1e9,2) = 1.16"
+    },
+    {
+     "figure": "$679 million",
+     "calc": "round(679013183/1e6) = 679"
+    },
+    {
+     "figure": "58 percent",
+     "calc": "round(679013183/1163919846*100) = 58"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-18T17:27:00-05:00",
+   "topic": "construction-budget-line-items-example",
+   "kind": "evergreen",
+   "text": "A rehab loan has a $96,000 budget split into 5 line items. So far $38,000 is spent. Is the job about 40 percent done?\n\nNot necessarily. Divide each line's spend by that line's budget. In this illustrative example, roofing is $16,000 of $16,000 (100 percent), kitchen is $14,000 of $28,000 (50 percent), and electrical and plumbing is $8,000 of $20,000 (40 percent). Flooring and paint are at $0.\n\nOverall, $38,000 of $96,000 is 39.6 percent, with $58,000 left. Spending is not progress. Lenders can compare each line's percent with the work verified in place.\n\nvaultedonline.com",
+   "alt": "Light infographic titled A $96,000 rehab budget, line by line. Bars show spent of budget: roofing $16,000 of $16,000 (100%), kitchen $14,000 of $28,000 (50%), electrical and plumbing $8,000 of $20,000 (40%), flooring and paint and trim $0 of $16,000 each. Total $38,000 of $96,000 is 39.6%, $58,000 left.",
+   "image": "images/2026-12-18/1727-fb-construction-budget-line-items-example.png",
+   "sources": [
+    {
+     "title": "Construction draw schedule",
+     "publisher": "Procore",
+     "url": "https://www.procore.com/en-au/library/construction-draw-schedule",
+     "date": "2026-08-31",
+     "quote": "All percent complete claims should be supported by verified work in place."
+    },
+    {
+     "title": "Percent complete definition (same page)",
+     "publisher": "Procore",
+     "url": "https://www.procore.com/en-au/library/construction-draw-schedule",
+     "date": "2026-08-31",
+     "quote": "Percent complete measures the proportion of each schedule of values line item that has been physically completed."
+    },
+    {
+     "title": "Instructions: G703-1992, Continuation Sheet",
+     "publisher": "AIA Contract Documents",
+     "url": "https://help.aiacontracts.com/hc/en-us/articles/1500009308302-Instructions-G703-1992-Continuation-Sheet",
+     "date": "2026-12-13 (accessed; page undated)",
+     "quote": "Calculate the percentage completed by dividing column G by column C."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$96,000",
+     "calc": "illustrative; 16000+28000+20000+16000+16000 = 96000"
+    },
+    {
+     "figure": "$38,000",
+     "calc": "illustrative; 16000+14000+8000+0+0 = 38000"
+    },
+    {
+     "figure": "5 line items",
+     "calc": "illustrative: roofing, kitchen, electrical and plumbing, flooring, paint and trim"
+    },
+    {
+     "figure": "$16,000 / $28,000 / $20,000",
+     "calc": "illustrative line budgets (flooring and paint $16,000 each)"
+    },
+    {
+     "figure": "$14,000 / $8,000",
+     "calc": "illustrative spend on kitchen and electrical and plumbing"
+    },
+    {
+     "figure": "100 percent",
+     "calc": "16000/16000*100 = 100.0"
+    },
+    {
+     "figure": "50 percent",
+     "calc": "14000/28000*100 = 50.0"
+    },
+    {
+     "figure": "40 percent",
+     "calc": "8000/20000*100 = 40.0"
+    },
+    {
+     "figure": "39.6 percent",
+     "calc": "38000/96000*100 = 39.58"
+    },
+    {
+     "figure": "$58,000",
+     "calc": "96000-38000 = 58000"
+    },
+    {
+     "figure": "$0",
+     "calc": "flooring and paint spend, illustrative"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-19T09:32:00-05:00",
+   "topic": "insurance-renewal-tracking-basics",
+   "kind": "evergreen",
+   "text": "When does your borrower's insurance policy expire? If that date is not on a calendar, a lapse can slip by.\n\nUnder ordinary circumstances, homeowners renew once a year, says Nolo. The CFPB says an insurer should warn the owner of a nonrenewal one to three months ahead, and Nolo says insurers are obligated to tell the lender. Notice rules vary by state and policy.\n\nLenders can record each renewal date at closing and request proof of renewal ahead of it. If proof is missing, lenders can contact the borrower and insurer early, before a lapse.\n\nvaultedonline.com",
+   "alt": "Four-step timeline for tracking a borrower insurance renewal: record the expiration date at closing, the one to three month nonrenewal notice window, the insurer cost notice about one month out, and proof of renewal at the expiration date. A note says notice periods vary by state and policy.",
+   "image": "images/2026-12-19/0932-fb-insurance-renewal-tracking-basics.png",
+   "sources": [
+    {
+     "title": "Consumer advisory: Take action when home insurance is cancelled or costs surge",
+     "publisher": "Consumer Financial Protection Bureau",
+     "url": "https://www.consumerfinance.gov/newsroom/consumer-advisory-take-action-when-home-insurance-is-cancelled-or-costs-surge/",
+     "date": "2023-08-30",
+     "quote": "One to three months before this date, your insurer should notify you if they decide not to renew your coverage."
+    },
+    {
+     "title": "Consumer advisory: Take action when home insurance is cancelled or costs surge",
+     "publisher": "Consumer Financial Protection Bureau",
+     "url": "https://www.consumerfinance.gov/newsroom/consumer-advisory-take-action-when-home-insurance-is-cancelled-or-costs-surge/",
+     "date": "2023-08-30",
+     "quote": "About a month before the renewal date, your insurer tells you the cost for the next year."
+    },
+    {
+     "title": "Consumer advisory: Take action when home insurance is cancelled or costs surge",
+     "publisher": "Consumer Financial Protection Bureau",
+     "url": "https://www.consumerfinance.gov/newsroom/consumer-advisory-take-action-when-home-insurance-is-cancelled-or-costs-surge/",
+     "date": "2023-08-30",
+     "quote": "the mortgage lender is allowed to buy insurance and charge you for it."
+    },
+    {
+     "title": "My homeowners insurance was canceled, now what",
+     "publisher": "Nolo",
+     "url": "https://www.nolo.com/legal-encyclopedia/my-homeowners-insurance-was-canceled-now-what.html",
+     "date": "2026-12-13",
+     "quote": "Under ordinary circumstances, homeowners renew their insurance policy once a year. You won't be able to hide it from the lender, either, since the insurer is obligated to tell them. (page undated, accessed 2026-12-13)"
+    },
+    {
+     "title": "Standard Mortgage Clause",
+     "publisher": "PropertyCasualty360 (FC&S)",
+     "url": "https://propertycasualty360.com/fcs/2014/02/10/standard-mortgage-clause",
+     "date": "2014-02-10",
+     "quote": "The mortgagee must receive ten days notice of cancellation for nonpayment of premium or nonrenewal; a state law requiring a longer period would also apply."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "one to three months / about 1 month",
+     "calc": "quoted from CFPB source, no arithmetic"
+    },
+    {
+     "figure": "once a year",
+     "calc": "quoted from Nolo source"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-19T13:47:00-05:00",
+   "topic": "balloon-payment-basics",
+   "kind": "evergreen",
+   "text": "A $275,000 loan runs 12 months at 10 percent, interest-only. Each payment is $2,291.67, and none of it reduces principal.\n\nAfter 12 payments the borrower has paid $27,500 in interest and still owes $275,000. That amount, due at maturity, is the balloon payment.\n\nThe CFPB calls a balloon payment a large, one-time payment at the end of the loan term. SoFi notes that in many cases the payments go toward interest only and the balloon covers the principal.\n\nLenders can ask early how the borrower plans to pay it, such as a sale or refinance. Terms vary by lender.\n\nvaultedonline.com",
+   "alt": "Bar chart drawn to scale for an illustrative $275,000 loan at 10 percent, interest-only for 12 months: twelve tiny bars of $2,291.67 each, then one tall gold bar showing a $275,000 balloon payment due at maturity.",
+   "image": "images/2026-12-19/1347-fb-balloon-payment-basics.png",
+   "sources": [
+    {
+     "title": "What is a balloon payment? When is one allowed?",
+     "publisher": "Consumer Financial Protection Bureau",
+     "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-balloon-payment-when-is-one-allowed-en-104/",
+     "date": "2026-08-28",
+     "quote": "A balloon payment on a mortgage is a large, one-time payment at the end of the loan term."
+    },
+    {
+     "title": "What Is a Balloon Payment? How Does It Work?",
+     "publisher": "SoFi",
+     "url": "https://www.sofi.com/learn/content/balloon-payment/",
+     "date": "2026-04-28",
+     "quote": "In many cases, though, the installment payments go toward interest only and the balloon payment covers the entire principal."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$275,000, 12 months, 10 percent, interest-only",
+     "calc": "illustrative inputs from assignment"
+    },
+    {
+     "figure": "$2,291.67",
+     "calc": "275000*0.10/12 = 2291.6667"
+    },
+    {
+     "figure": "$27,500",
+     "calc": "275000*0.10/12*12 = 27500.0"
+    },
+    {
+     "figure": "12",
+     "calc": "12 monthly payments over a 12-month term"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-19T17:27:00-05:00",
+   "topic": "portfolio-concentration-by-borrower-example",
+   "kind": "evergreen",
+   "text": "Eight loans make up a $3,600,000 book. The largest single loan is $550,000, or 15.3 percent. That looks fine.\n\nThen you notice Oak LLC and Elm LLC share one guarantor. Their loans are $550,000 and $350,000, so $900,000 sits with one guarantor. That is 25 percent of the book. These numbers are illustrative.\n\nThe OCC bank handbook lists exposures to related borrowers, and exposures dependent on the same source of repayment, including guarantors, as ones that may perform similarly.\n\nLenders can group by guarantor and by market before ranking the largest exposures.\n\nvaultedonline.com",
+   "alt": "Bar of an illustrative $3,600,000 book of 8 loans: Oak LLC $550,000 is 15.3 percent, Elm LLC $350,000 is 9.7 percent, six other loans $2,700,000 are 75 percent. Cards compare 15.3 percent by largest loan with 25 percent grouped by one guarantor, $900,000.",
+   "image": "images/2026-12-19/1727-fb-portfolio-concentration-by-borrower-example.png",
+   "sources": [
+    {
+     "title": "Comptroller's Handbook: Concentrations of Credit, Version 3.0 (September 2026)",
+     "publisher": "OCC",
+     "url": "https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/concentrations-of-credit/pub-ch-concentrations.pdf",
+     "date": "2026-09-30",
+     "quote": "extended to any one counterparty, borrower, or group of related counterparties or borrowers. dependent on the same source of repayment (including guarantors). (p. 8, bullets under: Examples of transactions that may perform similarly include credit exposures that are)"
+    },
+    {
+     "title": "OCC Bulletin 2026-49, Concentrations of Credit booklet version 3.0",
+     "publisher": "OCC",
+     "url": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-49.html",
+     "date": "2026-09-30",
+     "quote": "issued today version 3.0 of the \u201cConcentrations of Credit\u201d booklet of the Comptroller\u2019s Handbook."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$3,600,000",
+     "calc": "illustrative book"
+    },
+    {
+     "figure": "8 loans",
+     "calc": "illustrative"
+    },
+    {
+     "figure": "$550,000",
+     "calc": "illustrative loan to Oak LLC"
+    },
+    {
+     "figure": "$350,000",
+     "calc": "illustrative loan to Elm LLC"
+    },
+    {
+     "figure": "$900,000",
+     "calc": "550000+350000 = 900000"
+    },
+    {
+     "figure": "15.3 percent",
+     "calc": "round(550000/3600000*100,1) = 15.3"
+    },
+    {
+     "figure": "9.7 percent",
+     "calc": "round(350000/3600000*100,1) = 9.7"
+    },
+    {
+     "figure": "25 percent",
+     "calc": "900000/3600000*100 = 25.0"
+    },
+    {
+     "figure": "$2,700,000",
+     "calc": "3600000-900000 = 2700000"
+    },
+    {
+     "figure": "75 percent",
+     "calc": "2700000/3600000*100 = 75.0"
+    },
+    {
+     "figure": "six other loans",
+     "calc": "8-2 = 6"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-20T10:15:00-05:00",
+   "topic": "weekly-portfolio-checkin-basics",
+   "kind": "evergreen",
+   "text": "Which loans need a look this week? A short weekly check-in can start with four questions.\n\nMaturities: which loans are nearing maturity? Lenders can contact the borrower before maturity to ask about payoff, renewal or modification.\n\nPayments: is any payment late or short? Lenders can review delinquency and past-due reports.\n\nInsurance: has any policy expired or is about to? Lenders can follow up early on expired or insufficient coverage.\n\nDraws: is any draw request waiting? Lenders can compare it with the line-item budget and the schedule.\n\nA regular check-in can catch problems while there is still time to act.\n\nvaultedonline.com",
+   "alt": "Four checklist cards for a weekly portfolio check-in: maturities, payments, insurance and draws, each with a question and a lender can action. Takeaway: a regular check-in can catch problems while there is still time to act.",
+   "image": "images/2026-12-20/1015-fb-weekly-portfolio-checkin-basics.png",
+   "sources": [
+    {
+     "title": "Commercial Loan Administration (Examiner's Guide)",
+     "publisher": "NCUA",
+     "url": "https://publishedguides.ncua.gov/examiner/Content/ExaminersGuide/Loans/Commercial&MBL/CommLoanAdmin/Administration.htm",
+     "date": "2021-10-14",
+     "quote": "The credit union should contact a borrower before a loan matures to determine the borrower's intentions"
+    },
+    {
+     "title": "Commercial Loan Administration (Examiner's Guide)",
+     "publisher": "NCUA",
+     "url": "https://publishedguides.ncua.gov/examiner/Content/ExaminersGuide/Loans/Commercial&MBL/CommLoanAdmin/Administration.htm",
+     "date": "2021-10-14",
+     "quote": "Timely monitoring, follow-up, and corrective action concerning expired or insufficient insurance coverage is essential"
+    },
+    {
+     "title": "Commercial Loan Administration (Examiner's Guide)",
+     "publisher": "NCUA",
+     "url": "https://publishedguides.ncua.gov/examiner/Content/ExaminersGuide/Loans/Commercial&MBL/CommLoanAdmin/Administration.htm",
+     "date": "2021-10-14",
+     "quote": "Credit unions should maintain tickler systems to track and monitor expiring lien documents"
+    },
+    {
+     "title": "Commercial Loan Administration (Examiner's Guide)",
+     "publisher": "NCUA",
+     "url": "https://publishedguides.ncua.gov/examiner/Content/ExaminersGuide/Loans/Commercial&MBL/CommLoanAdmin/Administration.htm",
+     "date": "2021-10-14",
+     "quote": "Failure to accurately calculate and report delinquencies"
+    },
+    {
+     "title": "Construction and Development Loans (Examiner's Guide)",
+     "publisher": "NCUA",
+     "url": "https://publishedguides.ncua.gov/examiner/Content/ExaminersGuide/Loans/Commercial&MBL/CandD_Loans.htm",
+     "date": "2016-11-25",
+     "quote": "It should develop a separate accounting procedure for tracking the disbursement against the line item budget amounts. ... monitor the administration of loan advances for variance from the agreed-upon disbursement schedule."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "four questions",
+     "calc": "illustrative checklist structure chosen by the author: maturities, payments, insurance, draws"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-20T13:47:00-05:00",
+   "topic": "points-and-origination-fee-example",
+   "kind": "evergreen",
+   "text": "A borrower asks for $265,000 and the lender quotes 2 points. What is that in dollars?\n\nOne point is one percent of the loan amount, so 2 points is 2 percent of $265,000, or $5,300.\n\nAdd 11 percent interest on a 12 month term, $29,150, and the lender collects $34,450 in total, 13.0 percent of the loan. If the borrower repays at month 6, it is $5,300 plus $14,575, or 15.0 percent annualized.\n\nSame fee, fewer months, higher yield. Points and rates vary by lender. All numbers are illustrative.\n\nvaultedonline.com",
+   "alt": "Two bars for an illustrative $265,000 loan at 11 percent with 2 points, a $5,300 fee. Held 12 months: $5,300 plus $29,150 interest is $34,450, 13.0 percent of the loan. Repaid at month 6: $5,300 plus $14,575 is $19,875, 15.0 percent annualized.",
+   "image": "images/2026-12-20/1347-fb-points-and-origination-fee-example.png",
+   "sources": [
+    {
+     "title": "What are Points on a Hard Money Loan?",
+     "publisher": "New Silver",
+     "url": "https://newsilver.com/the-lender/what-are-points-on-a-hard-money-loan/",
+     "date": "2025-11-19",
+     "quote": "Each point is based upon one percent of the total amount of the loan."
+    },
+    {
+     "title": "Simplifying Hard Money Loan Interest Rates: Understanding Points, Fees, and Calculations",
+     "publisher": "AmRes",
+     "url": "https://amres.com/amres-resources/demystifying-hard-money-loan-interest-rates-understanding-points-fees-and-calculations",
+     "date": "2024-07-16",
+     "quote": "Points are a fee charged by the lender that is expressed as a percentage of the loan amount."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$265,000, 2 points, 11 percent, 12 months",
+     "calc": "illustrative inputs"
+    },
+    {
+     "figure": "$5,300",
+     "calc": "265000*0.02 = 5300"
+    },
+    {
+     "figure": "$29,150",
+     "calc": "265000*0.11 = 29150"
+    },
+    {
+     "figure": "$34,450",
+     "calc": "5300+29150 = 34450"
+    },
+    {
+     "figure": "13.0 percent",
+     "calc": "34450/265000*100 = 13.0"
+    },
+    {
+     "figure": "$14,575",
+     "calc": "265000*0.11/2 = 14575"
+    },
+    {
+     "figure": "$19,875",
+     "calc": "5300+14575 = 19875"
+    },
+    {
+     "figure": "15.0 percent",
+     "calc": "19875/265000*2*100 = 15.0 (simple, annualized)"
+    },
+    {
+     "figure": "month 6",
+     "calc": "illustrative early repayment"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-20T17:27:00-05:00",
+   "topic": "loan-package-for-sale-checklist",
+   "kind": "evergreen",
+   "text": "Before a financing partner lends against a loan, it may ask a question: where is the original note?\n\nA law firm sample eligibility test: the original promissory note has been delivered to the collateral agent or its custodian. A custodian receives, verifies, stores and releases those documents, and its reviews can feed the borrowing base. The note may also be endorsed to the financing partner or in blank.\n\nLenders can keep a log of where each original note sits, and whether it is endorsed, before financing.\n\nTakeaway: a loan that cannot show its documents may not be eligible.\n\nvaultedonline.com",
+   "alt": "Graphic titled Can your loan file back a credit line. Three cards: original note delivered to the collateral agent or its custodian; endorsement to the secured party or in blank; custodian receives, verifies, stores and releases documents. A flow shows loan file, custodial document review, certification, borrowing base.",
+   "image": "images/2026-12-20/1727-fb-loan-package-for-sale-checklist.png",
+   "sources": [
+    {
+     "title": "Asset-Level Eligibility Series: Delivery of Promissory Notes",
+     "publisher": "Mayer Brown",
+     "url": "https://www.mayerbrown.com/en/insights/publications/2026/01/asset-level-eligibility-series-delivery-of-promissory-notes",
+     "date": "2026-01-13",
+     "quote": "The original promissory note evidencing such loan has been delivered to the collateral agent (or its custodian)."
+    },
+    {
+     "title": "Asset-Level Eligibility Series: Delivery of Promissory Notes (endorsement)",
+     "publisher": "Mayer Brown",
+     "url": "https://www.mayerbrown.com/en/insights/publications/2026/01/asset-level-eligibility-series-delivery-of-promissory-notes",
+     "date": "2026-01-13",
+     "quote": "which may also be endorsed in favor of the secured party or in blank"
+    },
+    {
+     "title": "Avoiding the pitfalls of warehouse lending",
+     "publisher": "U.S. Bank",
+     "url": "https://www.usbank.com/corporate-and-commercial-banking/insights/institutional/corporate-trust/avoiding-pitfalls-of-warehouse-lending.html",
+     "date": "2026-07-22",
+     "quote": "The duty of a document custodian is to receive, verify, store and release documents"
+    },
+    {
+     "title": "Avoiding the pitfalls of warehouse lending (reviews)",
+     "publisher": "U.S. Bank",
+     "url": "https://www.usbank.com/corporate-and-commercial-banking/insights/institutional/corporate-trust/avoiding-pitfalls-of-warehouse-lending.html",
+     "date": "2026-07-22",
+     "quote": "Custodial document reviews accommodate the necessary certification requirements."
+    }
+   ],
+   "derived": [],
+   "status": "planned",
+   "buffer_id": null
+  }
+ ]
+}
