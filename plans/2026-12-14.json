@@ -54,8 +54,8 @@
      "calc": "unrounded values in graphic footnote"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b1f2dae409ff957989d407d"
   },
   {
    "channel": "li",
@@ -108,8 +108,8 @@
      "calc": "no numbers used; Hunton page undated (copyright 2020), accessed 2026-12-13"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b1f2ddc409ff957989d59d6"
   },
   {
    "channel": "fb",
@@ -153,8 +153,8 @@
      "calc": "illustrative: due day 1, grace 5 days = days 2..6, fee from day 7; day 5 inside, day 8 outside"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b1f2dc75764005428a9dd36"
   },
   {
    "channel": "fb",
@@ -202,8 +202,8 @@
      "calc": "term chosen; 30*12 = 360"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b1f2dc8cc218f1d97d5729a"
   },
   {
    "channel": "fb",
@@ -235,8 +235,8 @@
      "calc": "3491/155 = 22.52"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b1f2dc85764005428a9dd3f"
   },
   {
    "channel": "li",
@@ -291,8 +291,8 @@
      "calc": "decimal forms of 4 to 4-1/4 and 3-3/4 to 4"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b1f2ddd5764005428a9de3f"
   },
   {
    "channel": "fb",
@@ -347,8 +347,8 @@
      "calc": "100-60 = 40"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b1f2dc95f81751efe37ee0c"
   },
   {
    "channel": "fb",
@@ -395,8 +395,8 @@
      "calc": "9000 / 15000 * 100 = 60.0"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b1f2dcabee0e9daae0e3618"
   },
   {
    "channel": "fb",
@@ -455,8 +455,8 @@
      "calc": "BLS factsheet: rent data collected from each sampled unit every 6 months"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b1f2dcabee0e9daae0e3619"
   },
   {
    "channel": "fb",
@@ -488,8 +488,8 @@
      "calc": "len(['Inquiry','Documents','Valuation','Term sheet','Closing']) = 5 (summary of the two sources' steps; illustrative grouping)"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b1f2dcbcc218f1d97d5729d"
   },
   {
    "channel": "li",
@@ -525,8 +525,8 @@
      "calc": "illustrative cadence chosen by author, not a sourced norm"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b1f2ddd409ff957989d59d9"
   },
   {
    "channel": "fb",
@@ -585,8 +585,8 @@
      "calc": "210000/310000*100 = 67.742"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b1f2dcc5f81751efe37ee0f"
   },
   {
    "channel": "fb",
@@ -620,7 +620,7 @@
     }
    ],
    "derived": [],
-   "status": "planned",
+   "status": "held",
    "buffer_id": null
   },
   {
@@ -662,8 +662,8 @@
     }
    ],
    "derived": [],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b1f2dde5f81751efe37fabc"
   },
   {
    "channel": "fb",
@@ -718,7 +718,7 @@
      "calc": "350000 - 210000 = 140000"
     }
    ],
-   "status": "planned",
+   "status": "held",
    "buffer_id": null
   },
   {
@@ -767,7 +767,7 @@
     }
    ],
    "derived": [],
-   "status": "planned",
+   "status": "held",
    "buffer_id": null
   },
   {
@@ -816,7 +816,7 @@
      "calc": "interest, principal, fees, balance"
     }
    ],
-   "status": "planned",
+   "status": "held",
    "buffer_id": null
   },
   {
@@ -857,8 +857,8 @@
      "calc": "round(679013183/1163919846*100) = 58"
     }
    ],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b1f2ddfcc218f1d97d574dc"
   },
   {
    "channel": "fb",
@@ -937,7 +937,7 @@
      "calc": "flooring and paint spend, illustrative"
     }
    ],
-   "status": "planned",
+   "status": "held",
    "buffer_id": null
   },
   {
@@ -995,7 +995,7 @@
      "calc": "quoted from Nolo source"
     }
    ],
-   "status": "planned",
+   "status": "held",
    "buffer_id": null
   },
   {
@@ -1040,7 +1040,7 @@
      "calc": "12 monthly payments over a 12-month term"
     }
    ],
-   "status": "planned",
+   "status": "held",
    "buffer_id": null
   },
   {
@@ -1113,7 +1113,7 @@
      "calc": "8-2 = 6"
     }
    ],
-   "status": "planned",
+   "status": "held",
    "buffer_id": null
   },
   {
@@ -1167,7 +1167,7 @@
      "calc": "illustrative checklist structure chosen by the author: maturities, payments, insurance, draws"
     }
    ],
-   "status": "planned",
+   "status": "held",
    "buffer_id": null
   },
   {
@@ -1232,7 +1232,7 @@
      "calc": "illustrative early repayment"
     }
    ],
-   "status": "planned",
+   "status": "held",
    "buffer_id": null
   },
   {
@@ -1274,7 +1274,7 @@
     }
    ],
    "derived": [],
-   "status": "planned",
+   "status": "held",
    "buffer_id": null
   }
  ]

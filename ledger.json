@@ -4645,6 +4645,465 @@
     "https://vaultedonline.com/insights/interest-reserves-how-they-work",
     "https://vaultedonline.com/insights/interest-reserves-how-they-work"
    ]
+  },
+  {
+   "key": "pmms-dec10-2026",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-14",
+   "title": "Freddie Mac says the 30-year fixed rate averaged 7.23 percent as of December 10, 2026, up from 7.21 percent la",
+   "figures": [
+    "$350,000",
+    "$2,148",
+    "$315,500",
+    "$34,500",
+    "$2,148.19; $315,529; $34,471"
+   ],
+   "sources": [
+    "https://www.freddiemac.com/pmms",
+    "https://www.freddiemac.com/pmms",
+    "https://www.stocktitan.net/news/FMCC/mortgage-rates-remain-in-narrow-range-at-7-y4egdxcz4wt8.html"
+   ]
+  },
+  {
+   "key": "loan-sale-documentation-basics",
+   "channels": [
+    "li"
+   ],
+   "date": "2026-12-14",
+   "title": "A loan file shows the day the loan closed. A buyer is paying for the loan as it stands today.",
+   "figures": [
+    "no computed figures"
+   ],
+   "sources": [
+    "https://www.mayerbrown.com/-/media/files/perspectives-events/publications/2020/07/us-commercial-real-estate-loan-purchase-and-sale-considerations.pdf%3Frev=-1",
+    "https://www.mayerbrown.com/-/media/files/perspectives-events/publications/2020/07/us-commercial-real-estate-loan-purchase-and-sale-considerations.pdf%3Frev=-1",
+    "https://hunton.com/media/publication/73121_loan-purchase-due-diligence-transaction-checklist.pdf",
+    "https://hunton.com/media/publication/73121_loan-purchase-due-diligence-transaction-checklist.pdf",
+    "https://hklaw.com/en/insights/publications/2024/04/what-to-consider-when-buying-real-estate-promissory-notes"
+   ]
+  },
+  {
+   "key": "late-fee-grace-period-example",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-14",
+   "title": "A $2,850 payment is due on the 1st. The note allows a 5 day grace period and a late fee of 5 percent of the pa",
+   "figures": [
+    "$2,850 / 5 day grace / 5 percent",
+    "$142.50",
+    "$2,992.50",
+    "5th / 8th / days 2 to 6 / day 7"
+   ],
+   "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/what-are-late-fees-on-a-mortgage-en-1927",
+    "https://stripe.com/en-ch/resources/more/late-fees-explained"
+   ]
+  },
+  {
+   "key": "interest-only-vs-amortizing-payment-example",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-14",
+   "title": "Same loan, two payments. $150,000 at 9.5 percent.",
+   "figures": [
+    "$150,000 at 9.5 percent, 30 years",
+    "$1,187.50",
+    "$1,261.28",
+    "$73.78",
+    "30 years / 12 months / 360 payments"
+   ],
+   "sources": [
+    "https://www.chase.com/personal/mortgage/education/financing-a-home/interest-only-vs-traditional-mortgage",
+    "https://rocketmortgage.com/learn/fully-amortized-loan"
+   ]
+  },
+  {
+   "key": "attom-foreclosure-nov-2026",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-15",
+   "title": "ATTOM reports that homes foreclosed in the second quarter of 2026 had been in the foreclosure process for an a",
+   "figures": [
+    "22.5 (more than 22 times)"
+   ],
+   "sources": [
+    "https://www.attomdata.com/news/market-trends/foreclosures/2026-mid-year-foreclosure-market-report/",
+    "https://www.housingwire.com/articles/us-foreclosures-rise-2026-midyear-attom-report/"
+   ]
+  },
+  {
+   "key": "fomc-dec-2026-decision",
+   "channels": [
+    "li"
+   ],
+   "date": "2026-12-15",
+   "title": "On December 9, 2026, the Federal Reserve raised the target range for the federal funds rate by one quarter of ",
+   "figures": [
+    "$360,000",
+    "0.25 percentage point",
+    "$900",
+    "$75",
+    "4.00 to 4.25 and 3.75 to 4.00"
+   ],
+   "sources": [
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+    "https://www.federalreserve.gov/faqs/credit_12846.htm"
+   ]
+  },
+  {
+   "key": "loan-participation-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-15",
+   "title": "A lender has a $500,000 loan to fund but wants only part of it on its books. One option is a loan participatio",
+   "figures": [
+    "$500,000, 60/40 split",
+    "$300,000",
+    "$200,000",
+    "60 percent",
+    "40 percent"
+   ],
+   "sources": [
+    "https://www.occ.gov/topics/supervision-and-examination/credit/commercial-credit/loan-sales.html",
+    "https://banklabs.com/loan-participation-loan-sales-guide/",
+    "https://www.alogent.com/banking-definitions/loan-participation"
+   ]
+  },
+  {
+   "key": "change-order-budget-example",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-15",
+   "title": "A rehab has a $220,000 budget with a $15,000 contingency line. Midway, the contractor proposes a $9,000 change",
+   "figures": [
+    "$220,000 / $15,000 / $9,000",
+    "$6,000",
+    "Sixty percent / 60 percent"
+   ],
+   "sources": [
+    "https://www.kiavi.com/blog/rehab-over-budget-contingency-options",
+    "https://rabbet.com/blog/the-basics-of-reallocations-change-orders",
+    "https://www.gravel2gavel.com/contingencies-construction-budgets-lenders-borrowers/"
+   ]
+  },
+  {
+   "key": "bls-cpi-shelter-nov-2026",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-16",
+   "title": "The BLS shelter index rose 0.4 percent in November and 3.7 percent over 12 months, per the December 10, 2026 r",
+   "figures": [
+    "$1,520 rent and $1,300 monthly debt service",
+    "1.17",
+    "$1,565.60",
+    "1.20",
+    "3.0 percent growth in example",
+    "6 months"
+   ],
+   "sources": [
+    "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+    "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+    "https://www.bls.gov/cpi/factsheets/owners-equivalent-rent-and-rent.htm"
+   ]
+  },
+  {
+   "key": "origination-stage-checklist-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-16",
+   "title": "Here is one way to split the path from a borrower's first call to funded money into five stages, each with som",
+   "figures": [
+    "Five stages / numbers 1 to 5"
+   ],
+   "sources": [
+    "https://www.nav.com/blog/how-do-hard-money-loans-work/",
+    "https://www.biggerpockets.com/member-blogs/16427/107090-how-do-i-get-a-hard-money-loan-a-step-by-step-investor-guide"
+   ]
+  },
+  {
+   "key": "borrower-communication-cadence-basics",
+   "channels": [
+    "li"
+   ],
+   "date": "2026-12-16",
+   "title": "A rehab is underway and the borrower has gone quiet. Is that fine, or a warning?",
+   "figures": [
+    "every two weeks",
+    "after each inspection"
+   ],
+   "sources": [
+    "https://publishedguides.ncua.gov/examiner/Content/ExaminersGuide/Commercial&MBL/CommLoanAdmin/Administration.htm",
+    "https://publishedguides.ncua.gov/examiner/Content/ExaminersGuide/Commercial&MBL/CandD_Loans.htm"
+   ]
+  },
+  {
+   "key": "ltv-ltc-arv-compare-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-17",
+   "title": "One flip, three ratios. Illustrative: $190,000 purchase, $60,000 rehab, $310,000 ARV, and a $210,000 loan, wit",
+   "figures": [
+    "$190,000 / $60,000 / $310,000",
+    "$210,000 loan, $150,000 funded at closing",
+    "$250,000",
+    "78.9 percent",
+    "84.0 percent",
+    "67.7 percent"
+   ],
+   "sources": [
+    "https://www.kiavi.com/blog/ltv-vs.-ltc-what-to-know-for-your-investment-property",
+    "https://backflip.com/explaining-ltc-ltv-ltpp-loan-to-cost-in-hard-money/",
+    "https://albeca.com/q-amp-a/what-are-ltc-and-ltv-and-what-do-they-mean-for-my-fix-and-flip-loan/"
+   ]
+  },
+  {
+   "key": "valuation-types-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-17",
+   "title": "Three documents can each be called a property value, and they are not the same thing.",
+   "figures": [],
+   "sources": [
+    "https://www.consumerfinance.gov/askcfpb/1875/during-my-mortgage-loan-application-process-i-was-given-three-or-four-different-valuations-what-do-all-the-different-valuations-mean.html",
+    "https://www.govinfo.gov/content/pkg/FR-2010-12-10/html/2010-30913.htm",
+    "https://www.fdic.gov/bank-examinations/navigating-real-estate-valuation-process"
+   ]
+  },
+  {
+   "key": "flip-report-attom-q3-2026",
+   "channels": [
+    "li"
+   ],
+   "date": "2026-12-17",
+   "title": "The typical U.S. flip made $44,589 in gross profit in Q3 2026, ATTOM reports, down from $65,000 a year earlier",
+   "figures": [],
+   "sources": [
+    "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/",
+    "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/",
+    "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/",
+    "https://www.thetitlereport.com/articles/attom-home-flipping-accounts-for-65-percent-of-hom-98726.aspx"
+   ]
+  },
+  {
+   "key": "committed-draws-liquidity-example",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-17",
+   "title": "A lender has $1,200,000 in cash and $850,000 in unfunded construction draws. Is it ready for a new $210,000 lo",
+   "figures": [
+    "$1,200,000 cash",
+    "$850,000 unfunded draws",
+    "$210,000 new loan",
+    "$350,000",
+    "$140,000"
+   ],
+   "sources": [
+    "https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/commercial-real-estate-lending/pub-ch-commercial-real-estate.pdf",
+    "https://www.federalreserve.gov/boarddocs/srletters/2010/sr1006a1.pdf",
+    "https://capitalconnect.com/hard-money/articles/rehab-draws/"
+   ]
+  },
+  {
+   "key": "exit-strategy-verification-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-18",
+   "title": "A borrower says they will refinance or sell when the loan ends. How can a lender check that before funding?",
+   "figures": [],
+   "sources": [
+    "https://www.fundedcapital.com/blog/exit-strategy-underwriting-sale-vs-refinance",
+    "https://www.fundedcapital.com/blog/exit-strategy-underwriting-sale-vs-refinance",
+    "https://blclending.com/bridge-lending/bridge-loan-exit-strategy/",
+    "https://blclending.com/bridge-lending/bridge-loan-exit-strategy/",
+    "https://blclending.com/bridge-lending/bridge-loan-exit-strategy/"
+   ]
+  },
+  {
+   "key": "payment-history-ledger-reading-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-18",
+   "title": "A borrower pays $2,000 on a $240,000 loan at 10 percent. Did the balance go down?",
+   "figures": [
+    "$240,000, 10 percent, $2,000 payment, $120 late fee",
+    "$2,000",
+    "$0",
+    "$120",
+    "four columns"
+   ],
+   "sources": [
+    "https://www.consumerfinance.gov/rules-policy/regulations/1026/41/",
+    "https://www.lendingtree.com/home-loan/reading-a-mortgage-statement-article"
+   ]
+  },
+  {
+   "key": "fbi-ic3-real-estate-wire-fraud",
+   "channels": [
+    "li"
+   ],
+   "date": "2026-12-18",
+   "title": "In 2025, the FBI IC3 Recovery Asset Team initiated 3,900 Financial Fraud Kill Chain incidents across all fraud",
+   "figures": [
+    "$1.16 billion",
+    "$679 million",
+    "58 percent"
+   ],
+   "sources": [
+    "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+    "https://www.fbi.gov/how-we-can-help-you/scams-and-safety/common-frauds-and-scams/business-email-compromise"
+   ]
+  },
+  {
+   "key": "construction-budget-line-items-example",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-18",
+   "title": "A rehab loan has a $96,000 budget split into 5 line items. So far $38,000 is spent. Is the job about 40 percen",
+   "figures": [
+    "$96,000",
+    "$38,000",
+    "5 line items",
+    "$16,000 / $28,000 / $20,000",
+    "$14,000 / $8,000",
+    "100 percent",
+    "50 percent",
+    "40 percent"
+   ],
+   "sources": [
+    "https://www.procore.com/en-au/library/construction-draw-schedule",
+    "https://www.procore.com/en-au/library/construction-draw-schedule",
+    "https://help.aiacontracts.com/hc/en-us/articles/1500009308302-Instructions-G703-1992-Continuation-Sheet"
+   ]
+  },
+  {
+   "key": "insurance-renewal-tracking-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-19",
+   "title": "When does your borrower's insurance policy expire? If that date is not on a calendar, a lapse can slip by.",
+   "figures": [
+    "one to three months / about 1 month",
+    "once a year"
+   ],
+   "sources": [
+    "https://www.consumerfinance.gov/newsroom/consumer-advisory-take-action-when-home-insurance-is-cancelled-or-costs-surge/",
+    "https://www.consumerfinance.gov/newsroom/consumer-advisory-take-action-when-home-insurance-is-cancelled-or-costs-surge/",
+    "https://www.consumerfinance.gov/newsroom/consumer-advisory-take-action-when-home-insurance-is-cancelled-or-costs-surge/",
+    "https://www.nolo.com/legal-encyclopedia/my-homeowners-insurance-was-canceled-now-what.html",
+    "https://propertycasualty360.com/fcs/2014/02/10/standard-mortgage-clause"
+   ]
+  },
+  {
+   "key": "balloon-payment-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-19",
+   "title": "A $275,000 loan runs 12 months at 10 percent, interest-only. Each payment is $2,291.67, and none of it reduces",
+   "figures": [
+    "$275,000, 12 months, 10 percent, interest-only",
+    "$2,291.67",
+    "$27,500",
+    "12"
+   ],
+   "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-a-balloon-payment-when-is-one-allowed-en-104/",
+    "https://www.sofi.com/learn/content/balloon-payment/"
+   ]
+  },
+  {
+   "key": "portfolio-concentration-by-borrower-example",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-19",
+   "title": "Eight loans make up a $3,600,000 book. The largest single loan is $550,000, or 15.3 percent. That passes a sin",
+   "figures": [
+    "$3,600,000",
+    "8 loans",
+    "$550,000",
+    "$350,000",
+    "$900,000",
+    "15.3 percent",
+    "9.7 percent",
+    "25 percent"
+   ],
+   "sources": [
+    "https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/concentrations-of-credit/pub-ch-concentrations.pdf",
+    "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-49.html"
+   ]
+  },
+  {
+   "key": "weekly-portfolio-checkin-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-20",
+   "title": "Which loans need a look this week? A short weekly check-in can start with four questions.",
+   "figures": [
+    "four questions"
+   ],
+   "sources": [
+    "https://publishedguides.ncua.gov/examiner/Content/ExaminersGuide/Loans/Commercial&MBL/CommLoanAdmin/Administration.htm",
+    "https://publishedguides.ncua.gov/examiner/Content/ExaminersGuide/Loans/Commercial&MBL/CommLoanAdmin/Administration.htm",
+    "https://publishedguides.ncua.gov/examiner/Content/ExaminersGuide/Loans/Commercial&MBL/CommLoanAdmin/Administration.htm",
+    "https://publishedguides.ncua.gov/examiner/Content/ExaminersGuide/Loans/Commercial&MBL/CommLoanAdmin/Administration.htm",
+    "https://publishedguides.ncua.gov/examiner/Content/ExaminersGuide/Loans/Commercial&MBL/CandD_Loans.htm"
+   ]
+  },
+  {
+   "key": "points-and-origination-fee-example",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-20",
+   "title": "A borrower asks for $265,000 and the lender quotes 2 points. What is that in dollars?",
+   "figures": [
+    "$265,000, 2 points, 11 percent, 12 months",
+    "$5,300",
+    "$29,150",
+    "$34,450",
+    "13.0 percent",
+    "$14,575",
+    "$19,875",
+    "15.0 percent"
+   ],
+   "sources": [
+    "https://newsilver.com/the-lender/what-are-points-on-a-hard-money-loan/",
+    "https://amres.com/amres-resources/demystifying-hard-money-loan-interest-rates-understanding-points-fees-and-calculations"
+   ]
+  },
+  {
+   "key": "loan-package-for-sale-checklist",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-20",
+   "title": "Before financing a loan, a partner may ask: where is the original note?",
+   "figures": [],
+   "sources": [
+    "https://www.mayerbrown.com/en/insights/publications/2026/01/asset-level-eligibility-series-delivery-of-promissory-notes",
+    "https://www.mayerbrown.com/en/insights/publications/2026/01/asset-level-eligibility-series-delivery-of-promissory-notes",
+    "https://www.usbank.com/corporate-and-commercial-banking/insights/institutional/corporate-trust/avoiding-pitfalls-of-warehouse-lending.html",
+    "https://www.usbank.com/corporate-and-commercial-banking/insights/institutional/corporate-trust/avoiding-pitfalls-of-warehouse-lending.html"
+   ]
   }
  ]
 }
