@@ -574,8 +574,8 @@
     }
    ],
    "derived": [],
-   "status": "planned",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b21460fe41235971b164f0c"
   },
   {
    "channel": "fb",
