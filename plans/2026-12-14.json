@@ -530,6 +530,55 @@
   },
   {
    "channel": "fb",
+   "slot_local": "2026-12-16T17:27:00-05:00",
+   "topic": "closing-protection-letter-basics",
+   "kind": "evergreen",
+   "text": "A closing agent handles your loan funds and signed documents. What if the agent steals the money, or ignores your written instructions?\n\nA closing protection letter is a contract between a title insurance underwriter and a lender. The underwriter agrees to indemnify the lender for actual losses caused by certain misconduct of the closing agent.\n\nProvisions can cover two things: failure to follow written closing instructions, and fraud or dishonesty in handling the lender's funds or documents.\n\nLenders can put instructions in writing and ask for the letter before funds move. Terms vary by underwriter and by state.\n\nvaultedonline.com",
+   "alt": "Diagram of a closing protection letter: a contract in which a title underwriter indemnifies the lender for actual losses. Two provisions: failure to follow written closing instructions, and fraud or dishonesty in handling funds or documents.",
+   "image": "images/2026-12-16/1727-fb-closing-protection-letter-basics.png",
+   "sources": [
+    {
+     "title": "An Overview of Closing Protection Letters for Title Insurers",
+     "publisher": "Carlton Fields",
+     "url": "https://www.carltonfields.com/insights/publications/2011/an-overview-of-closing-protection-letters-for-titl",
+     "date": "2011-12-30",
+     "quote": "Typical closing protection letter provisions cover (1) failure to follow written closing instructions"
+    },
+    {
+     "title": "An Overview of Closing Protection Letters for Title Insurers",
+     "publisher": "Carlton Fields",
+     "url": "https://www.carltonfields.com/insights/publications/2011/an-overview-of-closing-protection-letters-for-titl",
+     "date": "2011-12-30",
+     "quote": "fraud or dishonesty in handling the lender's funds or documents"
+    },
+    {
+     "title": "An Overview of Closing Protection Letters for Title Insurers",
+     "publisher": "Carlton Fields",
+     "url": "https://www.carltonfields.com/insights/publications/2011/an-overview-of-closing-protection-letters-for-titl",
+     "date": "2011-12-30",
+     "quote": "forms a contract between a title insurance underwriter and a lender"
+    },
+    {
+     "title": "Closing Protection Letters Frequently Asked Questions",
+     "publisher": "Reinhart",
+     "url": "https://www.reinhartlaw.com/knowledge/closing-protection-letters-frequently-asked-questions/",
+     "date": "2015-06-10",
+     "quote": "fraud or dishonesty in handling the closing money or documents"
+    },
+    {
+     "title": "Closing Protection Letters Frequently Asked Questions",
+     "publisher": "Reinhart",
+     "url": "https://www.reinhartlaw.com/knowledge/closing-protection-letters-frequently-asked-questions/",
+     "date": "2015-06-10",
+     "quote": "fail to follow certain written closing instructions"
+    }
+   ],
+   "derived": [],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
    "slot_local": "2026-12-17T08:25:00-05:00",
    "topic": "ltv-ltc-arv-compare-basics",
    "kind": "evergreen",
@@ -620,8 +669,8 @@
     }
    ],
    "derived": [],
-   "status": "held",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b214596994ccb7881788636"
   },
   {
    "channel": "li",
@@ -718,8 +767,8 @@
      "calc": "350000 - 210000 = 140000"
     }
    ],
-   "status": "held",
-   "buffer_id": null
+   "status": "queued",
+   "buffer_id": "6b21459718da75b414da20f6"
   },
   {
    "channel": "fb",
