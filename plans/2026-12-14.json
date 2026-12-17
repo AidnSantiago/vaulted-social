@@ -170,7 +170,7 @@
           "publisher": "Chase",
           "url": "https://www.chase.com/personal/mortgage/education/financing-a-home/interest-only-vs-traditional-mortgage",
           "date": "2026-09-18",
-          "quote": "This means you aren\u2019t paying back the principal \u2014 the money you\u2019ve actually borrowed."
+          "quote": "This means you aren’t paying back the principal — the money you’ve actually borrowed."
         },
         {
           "title": "Fully amortized loan: a definition",
@@ -986,8 +986,8 @@
           "calc": "flooring and paint spend, illustrative"
         }
       ],
-      "status": "held",
-      "buffer_id": null
+      "status": "queued",
+      "buffer_id": "6b23e8929e0b1ec716d578ba"
     },
     {
       "channel": "fb",
@@ -1044,8 +1044,8 @@
           "calc": "quoted from Nolo source"
         }
       ],
-      "status": "held",
-      "buffer_id": null
+      "status": "queued",
+      "buffer_id": "6b23e8929e0b1ec716d57ce3"
     },
     {
       "channel": "fb",
@@ -1089,8 +1089,8 @@
           "calc": "12 monthly payments over a 12-month term"
         }
       ],
-      "status": "held",
-      "buffer_id": null
+      "status": "queued",
+      "buffer_id": "6b23e893204cd612b5e95ad5"
     },
     {
       "channel": "fb",
@@ -1113,7 +1113,7 @@
           "publisher": "OCC",
           "url": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-49.html",
           "date": "2026-09-30",
-          "quote": "issued today version 3.0 of the \u201cConcentrations of Credit\u201d booklet of the Comptroller\u2019s Handbook."
+          "quote": "issued today version 3.0 of the “Concentrations of Credit” booklet of the Comptroller’s Handbook."
         }
       ],
       "derived": [
@@ -1162,8 +1162,8 @@
           "calc": "8-2 = 6"
         }
       ],
-      "status": "held",
-      "buffer_id": null
+      "status": "queued",
+      "buffer_id": "6b23e89423d0df237af3b861"
     },
     {
       "channel": "fb",
@@ -1216,8 +1216,8 @@
           "calc": "illustrative checklist structure chosen by the author: maturities, payments, insurance, draws"
         }
       ],
-      "status": "held",
-      "buffer_id": null
+      "status": "queued",
+      "buffer_id": "6b23e8941bb34f925894b0d0"
     },
     {
       "channel": "fb",
