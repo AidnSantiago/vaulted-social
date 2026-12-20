@@ -1,0 +1,1084 @@
+{
+ "week_start": "2026-12-21",
+ "posts": [
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-21T08:42:00-05:00",
+   "topic": "pmms-dec17-2026",
+   "kind": "data",
+   "text": "Freddie Mac says the 30-year fixed rate averaged 7.15 percent as of December 17, 2026, down from 7.23 percent last week. A year ago it was 6.21 percent. The 15-year averaged 6.55 percent.\n\nWhat does that mean for a refinance exit? Take an illustrative $250,000 balance over 30 years. At 6.21 percent the payment is about $1,533 a month. At 7.15 percent it is about $1,689, roughly $156 more. This week's drop is worth about $14 a month.\n\nLenders can re-run a borrower's refinance numbers at the current rate.\n\nvaultedonline.com",
+   "alt": "Freddie Mac 30-year rate was 6.21 percent a year ago, 7.23 percent last week and 7.15 percent as of Dec 17, 2026. On an illustrative $250,000 balance the payment is about $1,533 at 6.21 percent and $1,689 at 7.15 percent, about $156 more.",
+   "image": "images/2026-12-21/0842-fb-pmms-dec17-2026.png",
+   "sources": [
+    {
+     "title": "Mortgage Rates (PMMS), as of 12/17/2026",
+     "publisher": "Freddie Mac",
+     "url": "https://www.freddiemac.com/pmms",
+     "date": "2026-12-20 (accessed; page undated)",
+     "quote": "The 30-year fixed-rate mortgage averaged 7.15% as of December 17, 2026, down from last week when it averaged 7.23%. A year ago at this time, the 30-year FRM averaged 6.21%. The 15-year fixed-rate mortgage averaged 6.55%, up from last week when it averaged 6.51%."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$250,000 balance, 30 years",
+     "calc": "illustrative input"
+    },
+    {
+     "figure": "$1,533",
+     "calc": "250000*i/(1-(1+i)**-360), i=6.21/1200 -> 1532.80"
+    },
+    {
+     "figure": "$1,689",
+     "calc": "same at 7.15 -> 1688.52"
+    },
+    {
+     "figure": "$156",
+     "calc": "1688.52-1532.80 = 155.72"
+    },
+    {
+     "figure": "$14",
+     "calc": "1702.05(7.23%)-1688.52 = 13.53"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-21T12:47:00-05:00",
+   "topic": "vaulted-term-sheet-select-all",
+   "kind": "product-feature",
+   "text": "A term sheet reader lists values to tick. How do you move fast without accepting every one blindly?\n\nValues arrive unticked. You tick the ones you have checked, or use Select all. The box shows as indeterminate when only some are ticked, and an \"N of M ticked\" count keeps score.\n\nA red note counts ticked values marked \"Unsure\", so a lender can look at those again first.\n\nSelect all never edits a value, never saves anything and never turns on \"Use this for all my loans\". Ticking stays your choice.\n\nvaultedonline.com",
+   "alt": "Three cards show the term sheet reader Select all checkbox: unticked values on arrival, an indeterminate box with an N of M ticked count when some are ticked, and all ticked with a red note counting Unsure values. It never edits, saves or turns on Use this for all my loans.",
+   "image": "images/2026-12-21/1247-fb-vaulted-term-sheet-select-all.png",
+   "sources": [
+    {
+     "title": "Product backlog, Shipped: term sheet Select all (PR #64)",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08",
+     "quote": "A \"Select all\" checkbox. It shows as indeterminate when some values are ticked, and goes from some to all. An \"N of M ticked\" count. A red note counting ticked values that are marked \"Unsure\". What it never does: Edit a value. Turn on \"Use this for all my loans\". Save anything. Values still arrive unticked."
+    }
+   ],
+   "derived": [],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-21T17:27:00-05:00",
+   "topic": "day-count-30-360-vs-actual-365-example",
+   "kind": "evergreen",
+   "text": "Same loan, same 10.5 percent rate, three different interest bills. Illustrative: a $412,000 balance and a 31 day month.\n\n30/360 counts every month as 30 days: $3,605.00.\n\nActual/365 uses the 31 real days over a 365 day year: $3,674.14.\n\nActual/360 uses 31 days over a 360 day year: $3,725.17.\n\nThat is $120.17 between the lowest and the highest, in one month. The day count is stated in the loan documents and can vary. Lenders can check which one applies before quoting a payoff.\n\nvaultedonline.com",
+   "alt": "Three bars compare one month of interest on an illustrative $412,000 loan at 10.5 percent over 31 days: 30/360 is $3,605.00, actual/365 is $3,674.14 and actual/360 is $3,725.17, a spread of $120.17.",
+   "image": "images/2026-12-21/1727-fb-day-count-30-360-vs-actual-365-example.png",
+   "sources": [
+    {
+     "title": "30/360 vs Actual/360 vs Actual/365",
+     "publisher": "Property Metrics",
+     "url": "https://propertymetrics.com/blog/30-360-vs-actual-360-vs-actual-365/",
+     "date": "2023-01-03",
+     "quote": "It only accrues for 30 days each month, even in months that have 31 days. / The interest rate is divided by 365 days, not 360. Multiply the daily accrual rate by the actual number of days in a given month. / Actual/360 has the highest daily accrual rate because the annual interest rate is divided by 360. Multiply the daily accrual rate by the actual number of days in the month."
+    },
+    {
+     "title": "Day Count Convention",
+     "publisher": "Corporate Finance Institute",
+     "url": "https://corporatefinanceinstitute.com/resources/knowledge/finance/day-count-convention/",
+     "date": "2020-08-19",
+     "quote": "The Actual/365 basis divides the actual number of accrual days by 365. / The 30/360 basis determines the denominator of an accrual factor (days in the year) as 360."
+    },
+    {
+     "title": "30/360 vs Actual/365 day-count conventions",
+     "publisher": "Margill",
+     "url": "https://margill.com/en/?p=21659",
+     "date": "2026-01-11",
+     "quote": "Under 30/360, every month is assumed to have 30 days and the year 360 days, commonly used in corporate and municipal lending. Under Actual/365, interest is calculated using the actual number of days divided by 365."
+    },
+    {
+     "title": "Day count conventions",
+     "publisher": "Association of Corporate Treasurers",
+     "url": "https://wiki.treasurers.org/wiki/Day_count_conventions",
+     "date": "2026-12-20 (accessed; page undated)",
+     "quote": "The day count fraction is defined as the actual number of days in the period over 360."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$412,000 at 10.5 percent, 31 day month",
+     "calc": "illustrative inputs"
+    },
+    {
+     "figure": "$3,605.00",
+     "calc": "412000*0.105/12 = 3605.0"
+    },
+    {
+     "figure": "$3,674.14",
+     "calc": "412000*0.105*31/365 = 3674.137"
+    },
+    {
+     "figure": "$3,725.17",
+     "calc": "412000*0.105*31/360 = 3725.167"
+    },
+    {
+     "figure": "$120.17",
+     "calc": "3725.167-3605.0 = 120.167"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-22T09:15:00-05:00",
+   "topic": "census-new-residential-nov-2026",
+   "kind": "data",
+   "text": "Housing starts in November 2026 came in at 1,191,000, a seasonally adjusted annual rate, per the Census Bureau and HUD release of December 17. That is down 7.1 percent from October.\n\nThe catch: The Census Bureau puts a 90 percent confidence range of plus or minus 12.6 percent on that change, and that range includes zero, so the true change could be zero.\n\nSingle-family starts were 786,000. Building permits were 1,191,000, down 15.8 percent from November 2025.\n\nOne month is a data point, not a trend. Lenders can read it alongside local permit activity.\n\nvaultedonline.com",
+   "alt": "Cards show November 2026 US housing starts of 1,191,000, down 7.1 percent from October, single-family starts of 786,000, and permits of 1,191,000, down 15.8 percent from a year earlier. A range bar shows the starts change of minus 7.1 percent spans minus 19.7 to plus 5.5 percent, which includes zero.",
+   "image": "images/2026-12-22/0915-fb-census-new-residential-nov-2026.png",
+   "sources": [
+    {
+     "title": "New Residential Construction, November 2026",
+     "publisher": "U.S. Census Bureau and HUD",
+     "url": "https://www.census.gov/construction/nrc/pdf/newresconst_202611.pdf",
+     "date": "2026-12-17",
+     "quote": "Privately-owned housing starts in November were at a seasonally adjusted annual rate of 1,191,000. This is 7.1 percent (\u00b112.6 percent)* below the revised October estimate of 1,282,000. The 90 percent confidence interval includes zero. Single-family housing starts in November were at a rate of 786,000. Permits were 15.8 percent below the November 2025 rate of 1,414,000 (1,191,000 in November)."
+    },
+    {
+     "title": "Single-Family Starts Fall to Six-Year Low as Affordability Challenges Persist",
+     "publisher": "NAHB",
+     "url": "https://www.nahb.org/news-and-economics/press-releases/2026/12/single-family-starts-fall-to-six-year-low-as-affordability-challenges-persist",
+     "date": "2026-12-17",
+     "quote": "Overall housing starts decreased 7.1% in November to a seasonally adjusted annual rate of 1.19 million units, single-family starts decreased 6.5% to a 786,000 seasonally adjusted annual rate."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "-19.7% to +5.5%",
+     "calc": "round(-7.1-12.6,1) = -19.7; round(-7.1+12.6,1) = 5.5"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "li",
+   "slot_local": "2026-12-22T10:21:00-05:00",
+   "topic": "single-borrower-exposure-limit-basics",
+   "kind": "evergreen",
+   "text": "What if one sponsor defaults on several loans at once? A lender can cap total exposure to any one borrower.\n\nIllustrative: $2,400,000 capital, $300,000 cap. $300,000 divided by $2,400,000 is 12.5 percent of capital.\n\nA lender can set the cap across all loans to that borrower. A $235,000 loan plus a $110,000 loan is $345,000, over the cap though each fits alone.\n\nRelated exposure can count too: loans to related borrowers, or loans repaid from the same source, such as a guarantor. Lenders can decide.\n\nTakeaway: set the cap as a percent of capital, then add up by borrower.",
+   "alt": "Bar chart with an illustrative $2,400,000 capital and a $300,000 cap, which is 12.5 percent of capital. One borrower has a $235,000 loan and a $110,000 loan, $345,000 total, which is $45,000 over the cap line.",
+   "image": "images/2026-12-22/1021-li-single-borrower-exposure-limit-basics.png",
+   "sources": [
+    {
+     "title": "Concentrations of Credit, Comptroller's Handbook v3.0",
+     "publisher": "OCC",
+     "url": "https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/concentrations-of-credit/pub-ch-concentrations.pdf",
+     "date": "2026-09-30",
+     "quote": "Banking regulators have long recognized that a large credit risk exposure to a single borrower or group of related borrowers, when measured as a percentage of capital, poses a potential threat to a bank's safety and soundness"
+    },
+    {
+     "title": "Concentrations of Credit, Comptroller's Handbook v3.0 (p. 8)",
+     "publisher": "OCC",
+     "url": "https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/concentrations-of-credit/pub-ch-concentrations.pdf",
+     "date": "2026-09-30",
+     "quote": "dependent on the same source of repayment (including guarantors)."
+    },
+    {
+     "title": "12 CFR Part 32, section 32.5 (CFR 1-1-23 edition)",
+     "publisher": "U.S. Government Publishing Office (govinfo)",
+     "url": "https://www.govinfo.gov/content/pkg/CFR-2023-title12-vol1/pdf/CFR-2023-title12-vol1-part32.pdf",
+     "date": "2023-01-01",
+     "quote": "A common enterprise will be deemed to exist and loans to separate borrowers will be aggregated."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$2,400,000",
+     "calc": "illustrative capital"
+    },
+    {
+     "figure": "$300,000",
+     "calc": "illustrative cap"
+    },
+    {
+     "figure": "12.5 percent",
+     "calc": "300000/2400000*100 = 12.5"
+    },
+    {
+     "figure": "$235,000",
+     "calc": "illustrative loan 1"
+    },
+    {
+     "figure": "$110,000",
+     "calc": "illustrative loan 2"
+    },
+    {
+     "figure": "$345,000",
+     "calc": "235000+110000 = 345000"
+    },
+    {
+     "figure": "$45,000",
+     "calc": "345000-300000 = 45000 (graphic)"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-22T12:47:00-05:00",
+   "topic": "vaulted-document-review-loop",
+   "kind": "product-feature",
+   "text": "An email that says \"please resend\" can leave a borrower guessing which document, and what was wrong with it.\n\nIn Vaulted, the lender reviews each uploaded document on the request itself. The lender can download the file, Accept it, or Ask again with a note, and can also attach a file.\n\nThe borrower opens \"Documents for your lender\" in the portal. There is an upload button on each request, and the review note is shown on the request. Emails are sent both ways.\n\nA note that says what to fix gives the borrower something to act on.\n\nvaultedonline.com",
+   "alt": "Light graphic titled Replace please resend with a review note. Left card shows a vague please resend email. Right card shows three lender options: Download, Accept, Ask again with a note. The borrower sees the review note on the request in the portal.",
+   "image": "images/2026-12-22/1247-fb-vaulted-document-review-loop.png",
+   "sources": [
+    {
+     "title": "Vaulted product backlog, live feature (Shipped, PR #72)",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-13",
+     "quote": "Lender: \"Documents from the borrower\" on the loan page. The lender can download, Accept, or Ask again with a note, and can also attach a file. Borrower: \"Documents for your lender\" in the portal. An upload button on each request. Review notes are shown on the request. Emails: sent both ways."
+    }
+   ],
+   "derived": [],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-22T17:27:00-05:00",
+   "topic": "personal-guarantee-basics",
+   "kind": "evergreen",
+   "text": "A $190,000 loan goes to an LLC that owns the property. The LLC defaults. Who owes it?\n\nLimited liability normally insulates the owner, so the LLC is the borrower. A personal guarantee can add a second person liable. A recourse debt holds the borrower personally liable. A non-recourse debt does not.\n\nSay a sale brings $128,000, leaving $62,000 unpaid. An unlimited guaranty does not limit the guarantor to a time period or amount. A limited one stops at a specified amount. Terms vary by guaranty, so read the signed document.\n\nLenders can confirm who signed in the loan documents.\n\nvaultedonline.com",
+   "alt": "Comparison graphic: with no guarantee only the LLC borrower owes a $190,000 loan; with a personal guarantee the guarantor can be liable too. An illustrative sale of $128,000 leaves $62,000 unpaid. Unlimited versus limited guaranty shown.",
+   "image": "images/2026-12-22/1727-fb-personal-guarantee-basics.png",
+   "sources": [
+    {
+     "title": "Look Before You Sign ... the Pitfalls of Personal Guaranties",
+     "publisher": "Ward and Smith",
+     "url": "https://www.wardandsmith.com/article/look-before-you-sign-the-pitfalls-of-personal-guaranties",
+     "date": "2018-04-13",
+     "quote": "An unlimited guaranty does not limit a guarantor's obligation to a particular time period or amount. | a limited guaranty will hold a guarantor liable only up to a specified amount of debt | limited liability laws normally insulate business owners from personal liability for their business's debts."
+    },
+    {
+     "title": "Personal guaranties: The enemy of limited liability",
+     "publisher": "University of Cincinnati (Cors & Bassett)",
+     "url": "https://www.uc.edu/news/articles/2023/02/n21151999.html",
+     "date": "2023-03-03",
+     "quote": "effectively gutting the limited liability protections of the business entity."
+    },
+    {
+     "title": "Recourse debt",
+     "publisher": "FreshBooks",
+     "url": "https://freshbooks.com/hub/accounting/recourse-debt",
+     "date": "2025-05-01",
+     "quote": "A recourse debt holds the borrower personally liable in the case of default on the loan payments. A non-recourse debt is a debt in which the borrower is not personally liable in the case of loan nonpayment."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$190,000",
+     "calc": "illustrative loan amount (chosen)"
+    },
+    {
+     "figure": "$128,000",
+     "calc": "illustrative sale price (chosen)"
+    },
+    {
+     "figure": "$62,000",
+     "calc": "190000 - 128000 = 62000"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-23T08:56:00-05:00",
+   "topic": "nar-existing-home-sales-nov-2026",
+   "kind": "data",
+   "text": "How long might a flip sit after it is listed? NAR reported median time on market of 39 days in November 2026.\n\nExisting-home sales fell 6.2 percent from October to a seasonally adjusted annual rate of 3.49 million. Unsold inventory equaled 5.2 months of supply, and the median existing-home price was $409,400.\n\nThese are national figures for all housing types, and local markets vary. The 39 days also counts only time on market, not the work before listing.\n\nLenders can compare a borrower's exit plan with local days on market, not only the national number.\n\nvaultedonline.com",
+   "alt": "Four stat cards from the NAR existing-home sales report for November 2026: median time on market 39 days, 5.2 months of supply with 1.50 million units, a 3.49 million annual sales rate down 6.2 percent from October, and a $409,400 median price.",
+   "image": "images/2026-12-23/0856-fb-nar-existing-home-sales-nov-2026.png",
+   "sources": [
+    {
+     "title": "Existing-Home Sales Decreased 6.2% Month-Over-Month in November, According to NAR Report",
+     "publisher": "National Association of Realtors",
+     "url": "https://nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november",
+     "date": "2026-12-09",
+     "quote": "39 days: Median time on market for properties, up from 35 days last month; 6.2% decrease in existing-home sales to a seasonally adjusted annual rate of 3.49 million in November; 3.2% decrease in unsold inventory to 1.50 million units, equal to 5.2 months\u2019 supply; $409,400: Median existing-home price for all housing types"
+    },
+    {
+     "title": "Existing home sales drop 6.2% in November to slowest pace since 2010 as prices slip",
+     "publisher": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/existing-home-sales-fall-november-2026/",
+     "date": "2026-12-09",
+     "quote": "Sales of previously owned U.S. homes fell 6.2% in November. put sales at a seasonally adjusted annual rate of 3.49M homes"
+    }
+   ],
+   "derived": [],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-23T12:47:00-05:00",
+   "topic": "vaulted-condition-move-anyway",
+   "kind": "product-feature",
+   "text": "Picture a loan about to move to the next stage while the title commitment is still open, and nobody is sure whose job that was.\n\nIn Vaulted, each loan has a checklist of conditions with an owner for each item, and a template can be saved for all loans.\n\nMoving a loan's stage past an open blocking condition is stopped, with a list of what is open. The lender can still choose \"Move anyway\".\n\nTakeaway: a stop with a list makes advancing past an open item a deliberate choice.\n\nvaultedonline.com",
+   "alt": "Product graphic. Left: a per-loan checklist with three illustrative items, title commitment and insurance binder open, appraisal done, each with an owner. Right: a stage move stopped with the list of open conditions and a Move anyway button.",
+   "image": "images/2026-12-23/1247-fb-vaulted-condition-move-anyway.png",
+   "sources": [
+    {
+     "title": "Vaulted product backlog, closing conditions (PR #71, shipped)",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-12",
+     "quote": "A per-loan checklist with an owner for each item. A template can be saved for all loans. Moving a loan's stage past an open blocking condition is stopped with a list of what's open, and the lender can choose \"Move anyway\"."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "title commitment, insurance binder, appraisal",
+     "calc": "illustrative checklist items chosen by author, not from a source"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "li",
+   "slot_local": "2026-12-23T17:09:00-05:00",
+   "topic": "fund-vs-balance-sheet-lending-basics",
+   "kind": "evergreen",
+   "text": "You have $1,000,000 to lend. Does it matter whether it is your own money or money pooled from investors?\n\nPicture four loans of $250,000. On your own balance sheet, the capital is under your control to make loans without approval from a third party.\n\nA pooled fund is an arrangement between the manager and its investors. Funds often have a lock-up period that restricts when investors can pull capital back, and running one can mean monthly distributions and audits.\n\nWho bears a loss depends on the documents. Lenders can read the fund terms first.",
+   "alt": "Comparison graphic of lending $1,000,000 as four loans of $250,000 from your own balance sheet versus a pooled fund, across control, liquidity, reporting and who bears loss, with a takeaway to read fund terms first.",
+   "image": "images/2026-12-23/1709-li-fund-vs-balance-sheet-lending-basics.png",
+   "sources": [
+    {
+     "title": "Institutional Investors vs Internal Funds",
+     "publisher": "American Association of Private Lenders (AAPL)",
+     "url": "https://aaplonline.com/articles/featured/institutional-investors-vs-internal-funds/",
+     "date": "2025-03-24",
+     "quote": "Funds often have a lock-up period, which restricts your investors\u2019 ability to pull their capital back at any point."
+    },
+    {
+     "title": "Institutional Investors vs Internal Funds (internal funds, control)",
+     "publisher": "American Association of Private Lenders (AAPL)",
+     "url": "https://aaplonline.com/articles/featured/institutional-investors-vs-internal-funds/",
+     "date": "2025-03-24",
+     "quote": "the capital is under your control to make loans without approval from a third party"
+    },
+    {
+     "title": "Institutional Investors vs Internal Funds (fund workload)",
+     "publisher": "American Association of Private Lenders (AAPL)",
+     "url": "https://aaplonline.com/articles/featured/institutional-investors-vs-internal-funds/",
+     "date": "2025-03-24",
+     "quote": "Both raising a fund and dealing with the monthly distributions, in addition to auditing and other annual requirements"
+    },
+    {
+     "title": "Starting a Private Fund",
+     "publisher": "U.S. Securities and Exchange Commission",
+     "url": "https://www.sec.gov/about/starting-private-fund",
+     "date": "2024-06-21",
+     "quote": "Private funds are structured to reflect an arrangement between the fund\u2019s manager(s) and its investors."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$1,000,000 / four loans of $250,000",
+     "calc": "illustrative input; 1000000/4 = 250000"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-23T17:27:00-05:00",
+   "topic": "maturity-ladder-example",
+   "kind": "evergreen",
+   "text": "Four loans, four maturity dates. Where does the principal land?\n\nA maturity ladder is one way to group loans by days left to maturity.\n\n0 to 30 days: $175,000 (20 days) and $310,000 (28 days), $485,000 in all.\n31 to 60 days: $220,000 (45 days).\n61 to 90 days: $145,000 (75 days).\n\nA maturity default is when a borrower cannot pay the remaining principal when it is due, so early payoff or extension talks can leave more time to plan. The first bucket is where those talks can start. Rebuild the ladder each week as dates move.\n\nvaultedonline.com",
+   "alt": "Three column maturity ladder of four illustrative loans. 0 to 30 days: $175,000 due in 20 days and $310,000 in 28 days, $485,000 total. 31 to 60 days: $220,000 in 45 days. 61 to 90 days: $145,000 in 75 days. Total $850,000.",
+   "image": "images/2026-12-23/1727-fb-maturity-ladder-example.png",
+   "sources": [
+    {
+     "title": "PRA110 instructions (Bank of England)",
+     "publisher": "Bank of England, Prudential Regulation Authority",
+     "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/regulatory-reporting/banking/pra110-instructions",
+     "date": "2018-02-01",
+     "quote": "Contractual flows shall be allocated across the one hundred and eight time buckets according to their residual maturity"
+    },
+    {
+     "title": "Maturity Default",
+     "publisher": "Socotra Capital",
+     "url": "https://socotracapital.com/blog/maturity-default",
+     "date": "2025-04-17",
+     "quote": "A maturity default happens when a borrower is unable to pay the remaining principal balance when it is due."
+    },
+    {
+     "title": "Maturity Default",
+     "publisher": "Cole Schotz",
+     "url": "https://www.coleschotz.com/maturity-default/",
+     "date": "2009-03-03",
+     "quote": "If you have a performing loan, it is not too early to talk to your lender about extending the loan."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$175,000, $310,000, $220,000, $145,000; 20, 28, 45, 75 days",
+     "calc": "illustrative inputs chosen by author"
+    },
+    {
+     "figure": "$485,000",
+     "calc": "175000+310000 = 485000"
+    },
+    {
+     "figure": "$850,000",
+     "calc": "175000+310000+220000+145000 = 850000"
+    },
+    {
+     "figure": "bucket ranges 0 to 30, 31 to 60, 61 to 90 days; 90 days",
+     "calc": "illustrative buckets chosen by author; 20 and 28 fall in 0-30, 45 in 31-60, 75 in 61-90"
+    },
+    {
+     "figure": "four loans",
+     "calc": "count of illustrative loans = 4"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-24T08:25:00-05:00",
+   "topic": "loan-aging-report-basics",
+   "kind": "evergreen",
+   "text": "Twelve loans. Nine are current. Two are 1 to 30 days past due. One is 31 to 60 days past due.\n\nThat is a loan aging report: each loan sorted into a bucket by days past due. Labels vary by lender. Published examples use current, 1-30, 31-60, 61-90 and 90+, or current, 30, 60 and 90+.\n\nLenders can check it weekly. Which loan moved to an older bucket? Which moved back to current? Tracking the buckets over several months can show whether delinquency is improving or getting worse.\n\nHere, the 31 to 60 loan is the one to review first.\n\nvaultedonline.com",
+   "alt": "Bar chart of an illustrative portfolio of 12 loans by days past due: 9 current, 2 at 1-30 days, 1 at 31-60 days, 0 at 61-90, 0 at 90+. Cards list weekly checks: which loans moved older, which moved back to current, and the multi-month trend.",
+   "image": "images/2026-12-24/0825-fb-loan-aging-report-basics.png",
+   "sources": [
+    {
+     "title": "Aging Report (sample)",
+     "publisher": "Nortridge Software",
+     "url": "https://userguide.nortridge.com/reports-topics/reportsamples/6_loanportfolio/agingreport.pdf",
+     "date": "2022-10-05",
+     "quote": "Current; Past Due 1-30 Days; Past Due 31-60 Days; Past Due 61-90 Days; Past Due 91-120 Days; Past Due Over 120 Days; Total Past Due"
+    },
+    {
+     "title": "Loan portfolio reporting",
+     "publisher": "Vergent LMS",
+     "url": "https://www.vergentlms.com/glossary/loan-portfolio-reporting/",
+     "date": "2026-09-17",
+     "quote": "Trend analysis over multiple months reveals whether delinquency is improving or deteriorating and at which stages. (buckets listed: current, 1-30, 31-60, 61-90, 90+; the report segments the portfolio by days past due)"
+    },
+    {
+     "title": "Payment waterfall mistakes corrupting delinquency reports",
+     "publisher": "Bryt Software",
+     "url": "https://www.brytsoftware.com/payment-waterfall-mistakes-corrupting-delinquency-reports/",
+     "date": "2026-05-01",
+     "quote": "classify each loan's payment status by aging bucket: current, 30 days past due, 60 days past due, or 90+ days past due."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "12 loans; 9 current; 2 at 1-30; 1 at 31-60",
+     "calc": "illustrative inputs; 9 + 2 + 1 = 12"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-24T12:47:00-05:00",
+   "topic": "vaulted-document-file-types",
+   "kind": "product-feature",
+   "text": "A borrower sends a photo of a signed page. Another sends a spreadsheet. A third sends a Word file.\n\nIn Vaulted, files are checked by their contents. The accepted types are PDF, JPEG, PNG, HEIC, DOCX and XLSX, up to 20 MB.\n\nThat is six types: documents, images and a spreadsheet format.\n\nTakeaway: when you ask a borrower for paperwork, you can say up front which file types work and the 20 MB limit. A clear list gives a borrower something to check before uploading.\n\nvaultedonline.com",
+   "alt": "Graphic titled Which file types does Vaulted accept. Six cards list PDF, JPEG, PNG, HEIC, DOCX and XLSX. Two cards below say files are checked by their contents and the size limit is 20 MB. A takeaway says to tell borrowers the accepted types and limit up front.",
+   "image": "images/2026-12-24/1247-fb-vaulted-document-file-types.png",
+   "sources": [
+    {
+     "title": "Vaulted product backlog, Shipped PR #72",
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-13",
+     "quote": "Files: Checked by their contents: PDF, JPEG, PNG, HEIC, DOCX and XLSX, up to 20 MB."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "six",
+     "calc": "len(['PDF','JPEG','PNG','HEIC','DOCX','XLSX']) = 6"
+    },
+    {
+     "figure": "three borrowers (photo, spreadsheet, Word file)",
+     "calc": "illustrative hook, no figures"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "li",
+   "slot_local": "2026-12-24T15:40:00-05:00",
+   "topic": "loan-tape-fields-basics",
+   "kind": "evergreen",
+   "text": "Two exports of the same loan can disagree. One writes 03/04/2026. Is that March 4 or April 3?\n\nA loan tape is a loan-level data file, typically a spreadsheet or CSV, with one row per loan. One source lists fields such as loan ID, origination date, maturity date and balances. A counterparty can ask for those fields in its own template.\n\nConsistency is where tapes break. One template may say Margin Over Reference where the deal file says Applicable Margin.\n\nLenders can pick one date format and one name per field before a request arrives.",
+   "alt": "Graphic titled A loan tape is one row per loan. A table header shows Loan ID, Origination date, Maturity date, Balance, Rate and Term. Two cards show 03/04/2026 read two ways and one margin field with two names.",
+   "image": "images/2026-12-24/1540-li-loan-tape-fields-basics.png",
+   "sources": [
+    {
+     "title": "loan tape (glossary)",
+     "publisher": "Clear Value Lending",
+     "url": "https://clearvaluelending.com/glossary/loan-tape",
+     "date": "2026-12-20",
+     "quote": "A loan tape is a loan-level data file \u2014 typically a spreadsheet or CSV \u2014 that summarizes every loan in a portfolio with standardized fields: balance, rate, term, origination date, borrower characteristics, Standard loan tape fields for commercial loans typically include: loan ID, origination date, maturity date, original balance, current balance (page undated, accessed 2026-12-20)"
+    },
+    {
+     "title": "Loan tape cleanup",
+     "publisher": "KORE1",
+     "url": "https://www.kore1.com/loan-tape-cleanup-contract-data-team/",
+     "date": "2026-11-17",
+     "quote": "A loan-level tape is one row per loan, holding the fields a counterparty asks for in its own template. One extract writes 03/04/2026. the template calls it Margin Over Reference, the deal file calls it Applicable Margin"
+    }
+   ],
+   "derived": [
+    {
+     "figure": "03/04/2026 read as March 4 or April 3",
+     "calc": "day/month vs month/day reading of 03/04: 4 March or 3 April"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-24T17:27:00-05:00",
+   "topic": "yield-on-funded-vs-committed-example",
+   "kind": "evergreen",
+   "text": "A lender commits $400,000 to a construction loan at 12 percent, but only $150,000 has been drawn. What is the loan earning?\n\nInterest accrues on the funded balance, not the full commitment. At 12 percent, $150,000 earns $18,000 over a year if the balance stays there. Against the $400,000 committed, that is 4.5 percent.\n\nThe other $250,000 is reserved for future draws and earns no interest until it is funded. As draws fund, the effective yield moves toward the headline rate.\n\nTakeaway: headline rate and yield on committed capital are two different numbers. Lenders can track both.\n\nvaultedonline.com",
+   "alt": "Graphic: a $400,000 construction loan commitment bar split into $150,000 funded, earning 12 percent, and $250,000 reserved, earning no interest yet. Two cards compare the 12 percent headline rate with a 4.5 percent yield on committed capital ($18,000 divided by $400,000). Illustrative numbers.",
+   "image": "images/2026-12-24/1727-fb-yield-on-funded-vs-committed-example.png",
+   "sources": [
+    {
+     "title": "Construction loans",
+     "publisher": "Fortune",
+     "url": "https://fortune.com/article/construction-loans/",
+     "date": "2026-09-15",
+     "quote": "you pay interest only on the amount that your lender has released, not the full loan amount."
+    },
+    {
+     "title": "What to know about construction loans: a primer for lenders",
+     "publisher": "GetBuilt",
+     "url": "https://getbuilt.com/blog/what-to-know-about-construction-loans-a-primer-for-lenders/",
+     "date": "2026-11-23",
+     "quote": "Borrowers pay interest only on disbursed funds, not the full commitment amount"
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$400,000 commitment, $150,000 funded, 12 percent",
+     "calc": "illustrative inputs chosen by author"
+    },
+    {
+     "figure": "$18,000",
+     "calc": "150000*0.12 = 18000.0"
+    },
+    {
+     "figure": "4.5 percent",
+     "calc": "18000/400000*100 = 4.5"
+    },
+    {
+     "figure": "$250,000",
+     "calc": "400000-150000 = 250000"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-25T08:00:00-05:00",
+   "topic": "term-sheet-vs-commitment-letter-basics",
+   "kind": "evergreen",
+   "text": "A lender sends a term sheet for a $265,000 loan. Is the lender now committed to fund it?\n\nNot necessarily. Sources describe term sheets as non-binding. A term sheet can summarize the main business terms.\n\nA commitment letter comes later. One law firm says it creates a binding agreement on the part of a lender to make a loan on the stated terms. It can list closing conditions and an accept-by and close-by date.\n\nLenders can confirm which document they hold. Terms vary by lender, and a lawyer can review them.\n\nvaultedonline.com",
+   "alt": "Two comparison cards. Term sheet, non-binding, can list borrower, a $265,000 loan amount, rate, fees, maturity, collateral and closing documents, subject to underwriting. Commitment letter, binding on the lender, can list conditions to closing, an accept-by and close-by date, and a ban on shopping competing financing.",
+   "image": "images/2026-12-25/0800-fb-term-sheet-vs-commitment-letter-basics.png",
+   "sources": [
+    {
+     "title": "A Refresher on Term Sheets and Commitment Letters",
+     "publisher": "Poyner Spruill LLP",
+     "url": "https://www.poynerspruill.com/Publications/A-Refresher-on-Term-Sheets-and-Commitment-Letters",
+     "date": "2015-08-13",
+     "quote": "it creates a binding agreement on the part of a lender to make a loan on the stated terms. Generally, parties are under no financial or legal obligation to each other based on the provisions of the term sheet. An accept by and close by date after which the commitment expires."
+    },
+    {
+     "title": "How Term Sheets Work For Commercial Real Estate Loans",
+     "publisher": "PropertyMetrics",
+     "url": "https://propertymetrics.com/blog/term-sheet/",
+     "date": "2019-07-23",
+     "quote": "Term Sheets are non-binding (for both the borrower and the lender) and may be revised several times. It is critical to note that a Term Sheet is not a commitment to lend. The bank will issue a commitment to lend, which is very similar to the Term Sheet, but differs in 2 key ways: (2) It is legally binding for parties."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$265,000",
+     "calc": "illustrative loan amount chosen by assignment"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-25T12:47:00-05:00",
+   "topic": "construction-completion-guarantee-basics",
+   "kind": "evergreen",
+   "text": "A rehab loan has a $480,000 budget. The borrower defaults with 60 percent of the work done. Who finishes the job?\n\nA completion guarantee is a guarantor's promise that the project gets finished. One source says it promises on-time and lien-free completion, even if the borrower defaults. Here, $192,000 of work remains. A guaranty can let the lender require the guarantor to complete the project or reimburse the cost of completion.\n\nA payment bond is different. It guarantees that covered subcontractors, suppliers, and laborers will be paid.\n\nTerms depend on the guaranty document.\n\nvaultedonline.com",
+   "alt": "Bar showing an illustrative $480,000 rehab budget, 60 percent built and $192,000 remaining, above two cards: a completion guarantee promises on-time, lien-free completion even if the borrower defaults; a payment bond guarantees covered subcontractors, suppliers, and laborers will be paid.",
+   "image": "images/2026-12-25/1247-fb-construction-completion-guarantee-basics.png",
+   "sources": [
+    {
+     "title": "Completion versus repayment guarantees",
+     "publisher": "Scotsman Guide",
+     "url": "https://www.scotsmanguide.com/commercial/completion-versus-repayment-guarantees/",
+     "date": "2024-06-10",
+     "quote": "A completion guarantee, by contrast, promises on-time and lien-free completion, even if the borrower defaults."
+    },
+    {
+     "title": "Completion guarantees in construction development loans: are they enforceable?",
+     "publisher": "Sherin and Lodgen LLP via New England Real Estate Journal",
+     "url": "https://nerej.com/completion-guarantees-in-construction-development-loans-are-they-enforceable",
+     "date": "2025-05-09",
+     "quote": "require the guarantor to complete the project or reimburse the lender the cost of completion."
+    },
+    {
+     "title": "Compare bonds and project completion services agreement",
+     "publisher": "NASBP",
+     "url": "https://www.nasbp.org/wp-content/uploads/2024/11/Compare_bonds_complsvcagrmnt.pdf",
+     "date": "2024-11-20",
+     "quote": "A payment bond guarantees that covered subcontractors, suppliers, and laborers on a project will be paid"
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$480,000",
+     "calc": "illustrative rehab budget chosen by author"
+    },
+    {
+     "figure": "60 percent",
+     "calc": "illustrative share of work done at default"
+    },
+    {
+     "figure": "$192,000",
+     "calc": "480000 - 480000*60//100 = 192000"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "li",
+   "slot_local": "2026-12-25T14:00:00-05:00",
+   "topic": "freddie-mac-outlook-dec-2026",
+   "kind": "data",
+   "text": "Fannie Mae Economic and Strategic Research published its December housing forecast on December 9, 2026. Three numbers matter for lenders who rely on a resale or refinance exit.\n\nThe 30-year mortgage rate is forecast to average 7.2 percent in 2027, up from 6.6 percent in 2026. Total home sales are forecast at 4,506 thousand in 2027, down 1.8 percent from 4,589 thousand. The Fannie Mae home price index is forecast to rise 0.6 percent.\n\nLenders can stress test exit timelines and refinance assumptions against a flat market with higher rates. A forecast is not a guarantee.",
+   "alt": "Three cards compare Fannie Mae December 2026 forecasts for 2026 and 2027. Mortgage rate 6.6 to 7.2 percent, total home sales 4,589 to 4,506 thousand, home price growth 2.7 to 0.6 percent.",
+   "image": "images/2026-12-25/1400-li-freddie-mac-outlook-dec-2026.png",
+   "sources": [
+    {
+     "title": "Housing Forecast - December 2026",
+     "publisher": "Fannie Mae Economic and Strategic Research",
+     "url": "https://www.fanniemae.com/media/58686/display",
+     "date": "2026-12-09",
+     "quote": "Housing Forecast - December 2026 (December 9, 2026). Table rows: \"30-Year Fixed Rate Mortgage 6.1 6.4 6.7 7.2 7.2 7.2 7.1 7.1 7.1 7.1 7.1 7.0 6.6 6.6 7.2 7.1\"; \"Total Home Sales 4,675 4,772 4,633 4,276 4,252 4,530 4,582 4,662 4,742 4,799 4,850 4,903 4,739 4,589 4,506 4,824\"; \"Fannie Mae HPI 2.1 2.8 3.4 2.7 1.9 1.2 0.6 0.6 0.6 0.6 0.9 1.1 1.9 2.7 0.6 1.1\"; columns end \"2025 2026 2027 2028\"."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "1.8 percent",
+     "calc": "(4589-4506)/4589*100 = 1.8087"
+    },
+    {
+     "figure": "+0.6 pts",
+     "calc": "7.2-6.6 = 0.6"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-25T17:27:00-05:00",
+   "topic": "quarterly-file-review-basics",
+   "kind": "evergreen",
+   "text": "Some lenders review a sample of loan files on a regular schedule.\n\nIllustrative: a lender with 20 loans reviews 5, or 25 percent. For each, the lender can re-check:\n\nInsurance. Still in force? If a policy lapses, the lender may need to place its own.\nTaxes. Are they current? Unpaid taxes can become a lien that outranks the mortgage in some places.\nPayments. Does the history match the loan terms?\nMaturity. Is the date close, and is the exit still credible?\nCollateral. Do recent photos show deferred maintenance?\n\nA short, repeatable list makes gaps easier to spot.\n\nvaultedonline.com",
+   "alt": "Checklist graphic titled Quarterly file review: five things to re-check. A banner shows 20 loans, sample 5, equals 25 percent (illustrative). Five cards ask about insurance, taxes, payments, maturity and collateral photos.",
+   "image": "images/2026-12-25/1727-fb-quarterly-file-review-basics.png",
+   "sources": [
+    {
+     "title": "Commercial Real Estate Lending (Examination Modules 05/24)",
+     "publisher": "FDIC",
+     "url": "https://fdic.gov/risk-management-manual-examination-policies/commercial-real-estate-lending",
+     "date": "2026-12-20",
+     "quote": "Evaluate the process for ensuring real estate taxes are current and appropriate insurance is carried on"
+    },
+    {
+     "title": "Commercial Real Estate Lending (Examination Modules 05/24)",
+     "publisher": "FDIC",
+     "url": "https://fdic.gov/risk-management-manual-examination-policies/commercial-real-estate-lending",
+     "date": "2026-12-20",
+     "quote": "Review the borrower's repayment performance."
+    },
+    {
+     "title": "Commercial Real Estate Lending (Examination Modules 05/24)",
+     "publisher": "FDIC",
+     "url": "https://fdic.gov/risk-management-manual-examination-policies/commercial-real-estate-lending",
+     "date": "2026-12-20",
+     "quote": "Protracted amortization programs or maturity dates"
+    },
+    {
+     "title": "Commercial Real Estate Lending (Examination Modules 05/24)",
+     "publisher": "FDIC",
+     "url": "https://fdic.gov/risk-management-manual-examination-policies/commercial-real-estate-lending",
+     "date": "2026-12-20",
+     "quote": "Collateral inspections (footnote: effective inspections typically reveal deferred maintenance, deteriorating conditions, and rising vacancies)"
+    },
+    {
+     "title": "Lender-Placed Insurance",
+     "publisher": "NAIC",
+     "url": "https://content.naic.org/insurance-topics/lender-placed-insurance",
+     "date": "2025-06-02",
+     "quote": "if the policy lapses or is canceled and the borrower does not secure a replacement policy"
+    },
+    {
+     "title": "Lenders collateral property tax",
+     "publisher": "Jimerson Firm",
+     "url": "https://www.jimersonfirm.com/blog/2021/05/lenders-collateral-property-tax/",
+     "date": "2021-05-24",
+     "quote": "the tax lien will become superior to the lender's mortgage lien"
+    },
+    {
+     "title": "Tax sale investing: preventing fallout on other lienholders",
+     "publisher": "Nelson Mullins",
+     "url": "https://www.nelsonmullins.com/insights/insights/tax-sale-investing-preventing-fallout-on-other-lienholders",
+     "date": "2020-05-13",
+     "quote": "generally is junior in priority to a county's tax lien"
+    }
+   ],
+   "derived": [
+    {
+     "figure": "20 loans, sample 5",
+     "calc": "illustrative inputs chosen by author"
+    },
+    {
+     "figure": "25 percent",
+     "calc": "5/20*100 = 25.0"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-26T09:32:00-05:00",
+   "topic": "fhfa-hpi-q3-2026",
+   "kind": "data",
+   "text": "FHFA reports U.S. house prices rose 2.5 percent from the third quarter of 2025 to the third quarter of 2026 (release dated November 24, 2026).\n\nThat is a national average. Prices rose in 82 of the 100 largest metro areas, but annual change ran from up 8.9 percent in Greensboro-High Point, NC to down 4.9 percent in Washington, DC-MD.\n\nOn an illustrative $300,000 ARV, that spread is $285,300 to $326,700.\n\nA national index is context, not a comp. Local comparable sales are often what an ARV rests on, so treat headline data as background.\n\nvaultedonline.com",
+   "alt": "Bar chart of an illustrative $300,000 ARV moved by FHFA annual price change, Q3 2025 to Q3 2026: Washington, DC-MD down 4.9 percent gives $285,300; U.S. national up 2.5 percent gives $307,500; Greensboro-High Point, NC up 8.9 percent gives $326,700.",
+   "image": "images/2026-12-26/0932-fb-fhfa-hpi-q3-2026.png",
+   "sources": [
+    {
+     "title": "U.S. House Prices Rise 2.5 Percent Year over Year; Up 0.7 percent Quarter over Quarter",
+     "publisher": "FHFA",
+     "url": "https://www.fhfa.gov/news/news-release/u.s.-house-prices-rise-2.5-percent-year-over-year-up-0.7-percent-quarter-over-quarter",
+     "date": "2026-11-24",
+     "quote": "U.S. house prices rose 2.5 percent between the third quarter of 2025 and the third quarter of 2026"
+    },
+    {
+     "title": "U.S. House Prices Rise 2.5 Percent Year over Year; Up 0.7 percent Quarter over Quarter",
+     "publisher": "FHFA",
+     "url": "https://www.fhfa.gov/news/news-release/u.s.-house-prices-rise-2.5-percent-year-over-year-up-0.7-percent-quarter-over-quarter",
+     "date": "2026-11-24",
+     "quote": "House prices rose in 82 of the 100 largest metropolitan areas over the previous four quarters."
+    },
+    {
+     "title": "U.S. House Prices Rise 2.5 Percent Year over Year; Up 0.7 percent Quarter over Quarter",
+     "publisher": "FHFA",
+     "url": "https://www.fhfa.gov/news/news-release/u.s.-house-prices-rise-2.5-percent-year-over-year-up-0.7-percent-quarter-over-quarter",
+     "date": "2026-11-24",
+     "quote": "The annual price increase was the greatest in Greensboro-High Point, NC, at 8.9 percent."
+    },
+    {
+     "title": "U.S. House Prices Rise 2.5 Percent Year over Year; Up 0.7 percent Quarter over Quarter",
+     "publisher": "FHFA",
+     "url": "https://www.fhfa.gov/news/news-release/u.s.-house-prices-rise-2.5-percent-year-over-year-up-0.7-percent-quarter-over-quarter",
+     "date": "2026-11-24",
+     "quote": "The metropolitan area that experienced the most significant price decline was Washington, DC-MD at 4.9 percent."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$300,000",
+     "calc": "illustrative ARV chosen by author"
+    },
+    {
+     "figure": "$285,300",
+     "calc": "300000*(1-0.049) = 285300.0"
+    },
+    {
+     "figure": "$307,500",
+     "calc": "300000*1.025 = 307500.0"
+    },
+    {
+     "figure": "$326,700",
+     "calc": "300000*1.089 = 326700.0"
+    },
+    {
+     "figure": "November 24, 2026",
+     "calc": "release date 11/24/2026 per FHFA page"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-26T13:47:00-05:00",
+   "topic": "collateral-assignment-basics",
+   "kind": "evergreen",
+   "text": "A lender holds a $200,000 note. Can that note itself secure the lender's own borrowing?\n\nIt can be pledged. In a collateral assignment, the note holder assigns its interest in the note, and the lien behind it, as collateral for a separate obligation. One published form has the secured party keeping control until the obligations are fully paid.\n\nOne law firm article says warehouse lenders customarily take possession of the notes. Under the UCC, a secured party may perfect a security interest in instruments by taking possession.\n\nTerms vary by state and by lender. Confirm specifics with counsel.\n\nvaultedonline.com",
+   "alt": "Three step cards: a lender holds a $200,000 note secured by a deed of trust, pledges the note and lien as collateral, and the secured party holds it until paid. Below, cards on possession, the UCC possession rule, and notes as instruments.",
+   "image": "images/2026-12-26/1347-fb-collateral-assignment-basics.png",
+   "sources": [
+    {
+     "title": "Considerations for Warehouse Mortgage Lenders",
+     "publisher": "Berger Singerman",
+     "url": "https://bergersingerman.com/news-insights/considerations-warehouse-mortgage-lenders",
+     "date": "2016-09-07",
+     "quote": "customarily take possession of the notes, endorsed by the mortgage originator in blank."
+    },
+    {
+     "title": "U.C.C. 9-313 When possession by or delivery to secured party perfects security interest without filing",
+     "publisher": "Cornell Legal Information Institute",
+     "url": "https://www.law.cornell.edu/ucc/9/9-313",
+     "date": "2026-12-20 (accessed; page undated)",
+     "quote": "a secured party may perfect a security interest in negotiable documents, goods, instruments, money, or tangible chattel paper"
+    },
+    {
+     "title": "Lending and Taking Security in the United States: Overview",
+     "publisher": "White & Case",
+     "url": "https://www.whitecase.com/sites/default/files/2025-06/lending-taking-security-united-states_overview.pdf",
+     "date": "2025-05-01",
+     "quote": "Promissory notes and other negotiable instruments are separately classified as \"instruments.\""
+    },
+    {
+     "title": "Texas Collateral Assignment of Note and Liens (Security Agreement)",
+     "publisher": "Deeds.com",
+     "url": "https://www.deeds.com/forms/texas/collateral-assignment-of-note-and-liens-security-agreement/",
+     "date": "2026-12-14",
+     "quote": "This form assigns the current Debtors/lenders security interest in a promissory note; the Deed of Trust Lien securing the same until the Obligations are fully paid"
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$200,000",
+     "calc": "illustrative note amount chosen by the author, from the assignment"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-26T17:27:00-05:00",
+   "topic": "break-even-occupancy-basics",
+   "kind": "evergreen",
+   "text": "A rental property can only pay its loan if enough units are occupied. Break-even occupancy shows how many.\n\nThe formula: operating expenses plus debt service, divided by gross potential rent.\n\nIllustrative example: gross potential rent is $9,600 a month, operating expenses are $3,100 and debt service is $4,200.\n\n$3,100 plus $4,200 is $7,300. $7,300 divided by $9,600 is about 76 percent.\n\nSo roughly 76 percent of the rent must come in. The other 24 percent, about $2,300 a month, is the cushion.\n\nA lender can ask how far occupancy could fall before the payment is at risk.\n\nvaultedonline.com",
+   "alt": "Bar showing $9,600 monthly gross potential rent split into $3,100 operating expenses, $4,200 debt service and a $2,300 cushion. Break-even occupancy is 76 percent, leaving a 24 percent cushion. Illustrative example.",
+   "image": "images/2026-12-26/1727-fb-break-even-occupancy-basics.png",
+   "sources": [
+    {
+     "title": "Breakeven Occupancy",
+     "publisher": "Adventures in CRE",
+     "url": "https://www.adventuresincre.com/glossary/breakeven-occupancy/",
+     "date": "2025-07-02",
+     "quote": "Breakeven Occupancy = (Operating Expenses + Debt Service) / Potential Gross Income"
+    },
+    {
+     "title": "Breakeven Occupancy Ratio",
+     "publisher": "Wall Street Prep",
+     "url": "https://www.wallstreetprep.com/knowledge/breakeven-occupancy-ratio/",
+     "date": "2024-02-20",
+     "quote": "the minimum occupancy rate threshold of a property to ensure its operating expenses and debt service obligations are met"
+    },
+    {
+     "title": "Multifamily break-even analysis",
+     "publisher": "LoopNet",
+     "url": "https://www.loopnet.com/cre-explained/investing/multifamily-break-even-analysis",
+     "date": "2026-12-20 (accessed; page undated)",
+     "quote": "Break-even occupancy is the minimum percentage of occupied units needed for a multifamily property to cover all operating"
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$9,600 / $3,100 / $4,200",
+     "calc": "illustrative inputs chosen by assignment"
+    },
+    {
+     "figure": "$7,300",
+     "calc": "3100+4200 = 7300"
+    },
+    {
+     "figure": "76 percent",
+     "calc": "7300/9600 = 0.7604"
+    },
+    {
+     "figure": "24 percent",
+     "calc": "1-7300/9600 = 0.2396"
+    },
+    {
+     "figure": "$2,300",
+     "calc": "9600-7300 = 2300"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-27T10:15:00-05:00",
+   "topic": "redfin-market-nov-2026",
+   "kind": "data",
+   "text": "How long did a typical home take to go under contract in November? 52 days, the longest span in six years, according to Redfin data released December 8, 2026.\n\nTwo more national figures from the same report: 14.4 percent of agreements signed in November fell through, and 61.7 percent of homes sold below their original asking price.\n\nFor a lender holding a flip loan, a longer sale window can stretch the exit. Lenders can compare a loan's planned sale timeline with local days on market, since national figures are not local. Local markets vary.\n\nvaultedonline.com",
+   "alt": "Graphic of Redfin national data for November 2026: the typical home that went under contract took 52 days, the longest in six years. Bars show 61.7 percent of homes sold below original asking price and 14.4 percent of agreements fell through.",
+   "image": "images/2026-12-27/1015-fb-redfin-market-nov-2026.png",
+   "sources": [
+    {
+     "title": "Home Prices Slip as Sales Fall to Lowest Level in Over a Decade",
+     "publisher": "Redfin",
+     "url": "https://www.redfin.com/news/home-prices-sales-slip/",
+     "date": "2026-12-08",
+     "quote": "The typical home that went under contract in November did so in 52 days, the longest span in six years."
+    },
+    {
+     "title": "Home Prices Slip as Sales Fall to Lowest Level in Over a Decade",
+     "publisher": "Redfin",
+     "url": "https://www.redfin.com/news/home-prices-sales-slip/",
+     "date": "2026-12-08",
+     "quote": "14.4% of home-sale agreements that went under contract in November fell through."
+    },
+    {
+     "title": "Home Prices Slip as Sales Fall to Lowest Level in Over a Decade",
+     "publisher": "Redfin",
+     "url": "https://www.redfin.com/news/home-prices-sales-slip/",
+     "date": "2026-12-08",
+     "quote": "61.7% of homes that sold in November went for below their original asking price, the highest share since 2019..."
+    },
+    {
+     "title": "Home prices slip as sales fall to lowest level in over a decade (press release)",
+     "publisher": "Morningstar / PR Newswire (Redfin release)",
+     "url": "https://www.morningstar.com/news/pr-newswire/20261208de14458/home-prices-slip-as-sales-fall-to-lowest-level-in-over-a-decade",
+     "date": "2026-12-08",
+     "quote": "The typical home that went under contract in November did so in 52 days, the longest span in six years."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "none",
+     "calc": "no computed or illustrative numbers; all figures quoted from sources"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-27T13:47:00-05:00",
+   "topic": "default-vs-delinquency-basics",
+   "kind": "evergreen",
+   "text": "A $230,000 loan has a payment due on the 1st. The borrower pays on the 4th. Default?\n\nA missed payment is not automatically an event of default. Loan documents often require grace, notice and cure periods to run first.\n\nSay the note gives a 5 day grace period, then notice and a 10 day cure period. Until those run out, the lender has not reached an event of default. After that, remedies can begin.\n\nThese terms vary by note and by state. Lenders can read the note, then ask a lawyer.\n\nvaultedonline.com",
+   "alt": "Four step cards for an illustrative $230,000 loan with payment due on the 1st: payment due, 5 day grace period, 10 day notice and cure, then event of default when grace, notice and cure have lapsed. A takeaway says to read the note.",
+   "image": "images/2026-12-27/1347-fb-default-vs-delinquency-basics.png",
+   "sources": [
+    {
+     "title": "What just happened: a default or an event of default?",
+     "publisher": "Reed Smith LLP",
+     "url": "https://www.reedsmith.com/our-insights/blogs/real-estate-legal-update/102mm62/what-just-happened-a-default-or-an-event-of-default/",
+     "date": "2026-03-06",
+     "quote": "The term \"event of default\" is used in loan documents generally to refer to a default for which all applicable grace, notice and cure requirements have lapsed. ... the duration of any applicable cure periods can vary significantly from transaction to transaction."
+    },
+    {
+     "title": "Commercial Real Estate Loan Defaults and Remedies",
+     "publisher": "Jenner & Block",
+     "url": "https://www.jenner.com/a/web/ghL9EoFuvTvY1VugfTRVJb/4SJiXb/kailus-salander-commercial-real-estate-loan-defaults-and-remedies-dec-2022.pdf",
+     "date": "2026-12-20",
+     "quote": "If a default is not timely cured during the grace period, it becomes an event of default (page undated, accessed 2026-12-20)"
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$230,000",
+     "calc": "illustrative loan amount"
+    },
+    {
+     "figure": "payment due on the 1st; paid on the 4th",
+     "calc": "illustrative"
+    },
+    {
+     "figure": "5 day grace period",
+     "calc": "illustrative input"
+    },
+    {
+     "figure": "10 day cure period",
+     "calc": "illustrative input"
+    },
+    {
+     "figure": "4 step cards",
+     "calc": "count of steps in graphic = 4"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  },
+  {
+   "channel": "fb",
+   "slot_local": "2026-12-27T17:27:00-05:00",
+   "topic": "borrower-financial-statement-review-basics",
+   "kind": "evergreen",
+   "text": "A borrower's personal financial statement lists $60,000 in cash. The loan is $180,000. What can a lender check first?\n\nLenders can compare listed assets to bank and investment statements. SitusAMC describes liquidity analysis that includes a detailed review of both.\n\nLenders can look for contingent liabilities, meaning other loans the borrower has guaranteed. PropertyMetrics calls them often overlooked but critically important.\n\nThen compare liquidity to the loan. Illustrative: $60,000 is 33.3 percent of $180,000, before any verification or guarantees.\n\nA listed number is a claim until it is checked.\n\nvaultedonline.com",
+   "alt": "Graphic titled Reviewing a borrower statement. Three check cards: match assets to bank and investment statements, find contingent liabilities, compare liquidity to the loan. A bar shows an illustrative $60,000 of cash as 33.3 percent of a $180,000 loan.",
+   "image": "images/2026-12-27/1727-fb-borrower-financial-statement-review-basics.png",
+   "sources": [
+    {
+     "title": "More lenders verifying guarantor assets and after origination",
+     "publisher": "SitusAMC",
+     "url": "https://www.situsamc.com/resources-insights/articles/more-lenders-verifying-guarantor-assets-and-after-origination",
+     "date": "2025-06-01",
+     "quote": "liquidity analysis, including detailed review of bank and investment statements"
+    },
+    {
+     "title": "Personal Financial Statement",
+     "publisher": "PropertyMetrics",
+     "url": "https://propertymetrics.com/blog/personal-financial-statement/",
+     "date": "2023-02-02",
+     "quote": "Contingent Liabilities are often overlooked, but critically important. They represent other loans that the sponsors have guaranteed."
+    }
+   ],
+   "derived": [
+    {
+     "figure": "$60,000 cash and $180,000 loan",
+     "calc": "illustrative inputs chosen by assignment"
+    },
+    {
+     "figure": "33.3 percent",
+     "calc": "round(60000/180000*100,1) = 33.3"
+    }
+   ],
+   "status": "planned",
+   "buffer_id": null
+  }
+ ]
+}
