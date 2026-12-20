@@ -5117,6 +5117,691 @@
     "Carlton Fields 2011-12-30",
     "Reinhart 2015-06-10"
    ]
+  },
+  {
+   "key": "pmms-dec17-2026",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-21",
+   "title": "Freddie Mac says the 30-year fixed rate averaged 7.15 percent as of December 17, 2026, down from 7.23 percent ",
+   "figures": [
+    "$250,000 balance, 30 years",
+    "$1,533",
+    "$1,689",
+    "$156",
+    "$14"
+   ],
+   "sources": [
+    {
+     "publisher": "Freddie Mac",
+     "url": "https://www.freddiemac.com/pmms",
+     "date": "2026-12-20 (accessed; page undated)"
+    }
+   ]
+  },
+  {
+   "key": "vaulted-term-sheet-select-all",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-21",
+   "title": "A term sheet reader lists values to tick. How do you move fast without accepting every one blindly?",
+   "figures": [],
+   "sources": [
+    {
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-08"
+    }
+   ]
+  },
+  {
+   "key": "day-count-30-360-vs-actual-365-example",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-21",
+   "title": "Same loan, same 10.5 percent rate, three different interest bills. Illustrative: a $412,000 balance and a 31 d",
+   "figures": [
+    "$412,000 at 10.5 percent, 31 day month",
+    "$3,605.00",
+    "$3,674.14",
+    "$3,725.17",
+    "$120.17"
+   ],
+   "sources": [
+    {
+     "publisher": "Property Metrics",
+     "url": "https://propertymetrics.com/blog/30-360-vs-actual-360-vs-actual-365/",
+     "date": "2023-01-03"
+    },
+    {
+     "publisher": "Corporate Finance Institute",
+     "url": "https://corporatefinanceinstitute.com/resources/knowledge/finance/day-count-convention/",
+     "date": "2020-08-19"
+    },
+    {
+     "publisher": "Margill",
+     "url": "https://margill.com/en/?p=21659",
+     "date": "2026-01-11"
+    },
+    {
+     "publisher": "Association of Corporate Treasurers",
+     "url": "https://wiki.treasurers.org/wiki/Day_count_conventions",
+     "date": "2026-12-20 (accessed; page undated)"
+    }
+   ]
+  },
+  {
+   "key": "census-new-residential-nov-2026",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-22",
+   "title": "Housing starts in November 2026 came in at 1,191,000, a seasonally adjusted annual rate, per the Census Bureau",
+   "figures": [
+    "-19.7% to +5.5%"
+   ],
+   "sources": [
+    {
+     "publisher": "U.S. Census Bureau and HUD",
+     "url": "https://www.census.gov/construction/nrc/pdf/newresconst_202611.pdf",
+     "date": "2026-12-17"
+    },
+    {
+     "publisher": "NAHB",
+     "url": "https://www.nahb.org/news-and-economics/press-releases/2026/12/single-family-starts-fall-to-six-year-low-as-affordability-challenges-persist",
+     "date": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "key": "single-borrower-exposure-limit-basics",
+   "channels": [
+    "li"
+   ],
+   "date": "2026-12-22",
+   "title": "What if one sponsor defaults on several loans at once? A lender can cap total exposure to any one borrower.",
+   "figures": [
+    "$2,400,000",
+    "$300,000",
+    "12.5 percent",
+    "$235,000",
+    "$110,000",
+    "$345,000",
+    "$45,000"
+   ],
+   "sources": [
+    {
+     "publisher": "OCC",
+     "url": "https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/concentrations-of-credit/pub-ch-concentrations.pdf",
+     "date": "2026-09-30"
+    },
+    {
+     "publisher": "OCC",
+     "url": "https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/concentrations-of-credit/pub-ch-concentrations.pdf",
+     "date": "2026-09-30"
+    },
+    {
+     "publisher": "U.S. Government Publishing Office (govinfo)",
+     "url": "https://www.govinfo.gov/content/pkg/CFR-2023-title12-vol1/pdf/CFR-2023-title12-vol1-part32.pdf",
+     "date": "2023-01-01"
+    }
+   ]
+  },
+  {
+   "key": "vaulted-document-review-loop",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-22",
+   "title": "An email that says \"please resend\" can leave a borrower guessing which document, and what was wrong with it.",
+   "figures": [],
+   "sources": [
+    {
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "key": "personal-guarantee-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-22",
+   "title": "A $190,000 loan goes to an LLC that owns the property. The LLC defaults. Who owes it?",
+   "figures": [
+    "$190,000",
+    "$128,000",
+    "$62,000"
+   ],
+   "sources": [
+    {
+     "publisher": "Ward and Smith",
+     "url": "https://www.wardandsmith.com/article/look-before-you-sign-the-pitfalls-of-personal-guaranties",
+     "date": "2018-04-13"
+    },
+    {
+     "publisher": "University of Cincinnati (Cors & Bassett)",
+     "url": "https://www.uc.edu/news/articles/2023/02/n21151999.html",
+     "date": "2023-03-03"
+    },
+    {
+     "publisher": "FreshBooks",
+     "url": "https://freshbooks.com/hub/accounting/recourse-debt",
+     "date": "2025-05-01"
+    }
+   ]
+  },
+  {
+   "key": "nar-existing-home-sales-nov-2026",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-23",
+   "title": "How long might a flip sit after it is listed? NAR reported median time on market of 39 days in November 2026.",
+   "figures": [],
+   "sources": [
+    {
+     "publisher": "National Association of Realtors",
+     "url": "https://nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november",
+     "date": "2026-12-09"
+    },
+    {
+     "publisher": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/existing-home-sales-fall-november-2026/",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "key": "vaulted-condition-move-anyway",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-23",
+   "title": "Picture a loan about to move to the next stage while the title commitment is still open, and nobody is sure wh",
+   "figures": [
+    "title commitment, insurance binder, appraisal"
+   ],
+   "sources": [
+    {
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-12"
+    }
+   ]
+  },
+  {
+   "key": "fund-vs-balance-sheet-lending-basics",
+   "channels": [
+    "li"
+   ],
+   "date": "2026-12-23",
+   "title": "You have $1,000,000 to lend. Does it matter whether it is your own money or money pooled from investors?",
+   "figures": [
+    "$1,000,000 / four loans of $250,000"
+   ],
+   "sources": [
+    {
+     "publisher": "American Association of Private Lenders (AAPL)",
+     "url": "https://aaplonline.com/articles/featured/institutional-investors-vs-internal-funds/",
+     "date": "2025-03-24"
+    },
+    {
+     "publisher": "American Association of Private Lenders (AAPL)",
+     "url": "https://aaplonline.com/articles/featured/institutional-investors-vs-internal-funds/",
+     "date": "2025-03-24"
+    },
+    {
+     "publisher": "American Association of Private Lenders (AAPL)",
+     "url": "https://aaplonline.com/articles/featured/institutional-investors-vs-internal-funds/",
+     "date": "2025-03-24"
+    },
+    {
+     "publisher": "U.S. Securities and Exchange Commission",
+     "url": "https://www.sec.gov/about/starting-private-fund",
+     "date": "2024-06-21"
+    }
+   ]
+  },
+  {
+   "key": "maturity-ladder-example",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-23",
+   "title": "Four loans, four maturity dates. Where does the principal land?",
+   "figures": [
+    "$175,000, $310,000, $220,000, $145,000; 20, 28, 45, 75 days",
+    "$485,000",
+    "$850,000",
+    "bucket ranges 0 to 30, 31 to 60, 61 to 90 days; 90 days",
+    "four loans"
+   ],
+   "sources": [
+    {
+     "publisher": "Bank of England, Prudential Regulation Authority",
+     "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/regulatory-reporting/banking/pra110-instructions",
+     "date": "2018-02-01"
+    },
+    {
+     "publisher": "Socotra Capital",
+     "url": "https://socotracapital.com/blog/maturity-default",
+     "date": "2025-04-17"
+    },
+    {
+     "publisher": "Cole Schotz",
+     "url": "https://www.coleschotz.com/maturity-default/",
+     "date": "2009-03-03"
+    }
+   ]
+  },
+  {
+   "key": "loan-aging-report-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-24",
+   "title": "Twelve loans. Nine are current. Two are 1 to 30 days past due. One is 31 to 60 days past due.",
+   "figures": [
+    "12 loans; 9 current; 2 at 1-30; 1 at 31-60"
+   ],
+   "sources": [
+    {
+     "publisher": "Nortridge Software",
+     "url": "https://userguide.nortridge.com/reports-topics/reportsamples/6_loanportfolio/agingreport.pdf",
+     "date": "2022-10-05"
+    },
+    {
+     "publisher": "Vergent LMS",
+     "url": "https://www.vergentlms.com/glossary/loan-portfolio-reporting/",
+     "date": "2026-09-17"
+    },
+    {
+     "publisher": "Bryt Software",
+     "url": "https://www.brytsoftware.com/payment-waterfall-mistakes-corrupting-delinquency-reports/",
+     "date": "2026-05-01"
+    }
+   ]
+  },
+  {
+   "key": "vaulted-document-file-types",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-24",
+   "title": "A borrower sends a photo of a signed page. Another sends a spreadsheet. A third sends a Word file.",
+   "figures": [
+    "six",
+    "three borrowers (photo, spreadsheet, Word file)"
+   ],
+   "sources": [
+    {
+     "publisher": "Vaulted (vaultedonline.com)",
+     "url": "https://vaultedonline.com",
+     "date": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "key": "loan-tape-fields-basics",
+   "channels": [
+    "li"
+   ],
+   "date": "2026-12-24",
+   "title": "Two exports of the same loan can disagree. One writes 03/04/2026. Is that March 4 or April 3?",
+   "figures": [
+    "03/04/2026 read as March 4 or April 3"
+   ],
+   "sources": [
+    {
+     "publisher": "Clear Value Lending",
+     "url": "https://clearvaluelending.com/glossary/loan-tape",
+     "date": "2026-12-20"
+    },
+    {
+     "publisher": "KORE1",
+     "url": "https://www.kore1.com/loan-tape-cleanup-contract-data-team/",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "key": "yield-on-funded-vs-committed-example",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-24",
+   "title": "A lender commits $400,000 to a construction loan at 12 percent, but only $150,000 has been drawn. What is the ",
+   "figures": [
+    "$400,000 commitment, $150,000 funded, 12 percent",
+    "$18,000",
+    "4.5 percent",
+    "$250,000"
+   ],
+   "sources": [
+    {
+     "publisher": "Fortune",
+     "url": "https://fortune.com/article/construction-loans/",
+     "date": "2026-09-15"
+    },
+    {
+     "publisher": "GetBuilt",
+     "url": "https://getbuilt.com/blog/what-to-know-about-construction-loans-a-primer-for-lenders/",
+     "date": "2026-11-23"
+    }
+   ]
+  },
+  {
+   "key": "term-sheet-vs-commitment-letter-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-25",
+   "title": "A lender sends a term sheet for a $265,000 loan. Is the lender now committed to fund it?",
+   "figures": [
+    "$265,000"
+   ],
+   "sources": [
+    {
+     "publisher": "Poyner Spruill LLP",
+     "url": "https://www.poynerspruill.com/Publications/A-Refresher-on-Term-Sheets-and-Commitment-Letters",
+     "date": "2015-08-13"
+    },
+    {
+     "publisher": "PropertyMetrics",
+     "url": "https://propertymetrics.com/blog/term-sheet/",
+     "date": "2019-07-23"
+    }
+   ]
+  },
+  {
+   "key": "construction-completion-guarantee-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-25",
+   "title": "A rehab loan has a $480,000 budget. The borrower defaults with 60 percent of the work done. Who finishes the j",
+   "figures": [
+    "$480,000",
+    "60 percent",
+    "$192,000"
+   ],
+   "sources": [
+    {
+     "publisher": "Scotsman Guide",
+     "url": "https://www.scotsmanguide.com/commercial/completion-versus-repayment-guarantees/",
+     "date": "2024-06-10"
+    },
+    {
+     "publisher": "Sherin and Lodgen LLP via New England Real Estate Journal",
+     "url": "https://nerej.com/completion-guarantees-in-construction-development-loans-are-they-enforceable",
+     "date": "2025-05-09"
+    },
+    {
+     "publisher": "NASBP",
+     "url": "https://www.nasbp.org/wp-content/uploads/2024/11/Compare_bonds_complsvcagrmnt.pdf",
+     "date": "2024-11-20"
+    }
+   ]
+  },
+  {
+   "key": "freddie-mac-outlook-dec-2026",
+   "channels": [
+    "li"
+   ],
+   "date": "2026-12-25",
+   "title": "Fannie Mae Economic and Strategic Research published its December housing forecast on December 9, 2026. Three ",
+   "figures": [
+    "1.8 percent",
+    "+0.6 pts"
+   ],
+   "sources": [
+    {
+     "publisher": "Fannie Mae Economic and Strategic Research",
+     "url": "https://www.fanniemae.com/media/58686/display",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "key": "quarterly-file-review-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-25",
+   "title": "Some lenders review a sample of loan files on a regular schedule.",
+   "figures": [
+    "20 loans, sample 5",
+    "25 percent"
+   ],
+   "sources": [
+    {
+     "publisher": "FDIC",
+     "url": "https://fdic.gov/risk-management-manual-examination-policies/commercial-real-estate-lending",
+     "date": "2026-12-20"
+    },
+    {
+     "publisher": "FDIC",
+     "url": "https://fdic.gov/risk-management-manual-examination-policies/commercial-real-estate-lending",
+     "date": "2026-12-20"
+    },
+    {
+     "publisher": "FDIC",
+     "url": "https://fdic.gov/risk-management-manual-examination-policies/commercial-real-estate-lending",
+     "date": "2026-12-20"
+    },
+    {
+     "publisher": "FDIC",
+     "url": "https://fdic.gov/risk-management-manual-examination-policies/commercial-real-estate-lending",
+     "date": "2026-12-20"
+    },
+    {
+     "publisher": "NAIC",
+     "url": "https://content.naic.org/insurance-topics/lender-placed-insurance",
+     "date": "2025-06-02"
+    },
+    {
+     "publisher": "Jimerson Firm",
+     "url": "https://www.jimersonfirm.com/blog/2021/05/lenders-collateral-property-tax/",
+     "date": "2021-05-24"
+    },
+    {
+     "publisher": "Nelson Mullins",
+     "url": "https://www.nelsonmullins.com/insights/insights/tax-sale-investing-preventing-fallout-on-other-lienholders",
+     "date": "2020-05-13"
+    }
+   ]
+  },
+  {
+   "key": "fhfa-hpi-q3-2026",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-26",
+   "title": "FHFA reports U.S. house prices rose 2.5 percent from the third quarter of 2025 to the third quarter of 2026 (r",
+   "figures": [
+    "$300,000",
+    "$285,300",
+    "$307,500",
+    "$326,700",
+    "November 24, 2026"
+   ],
+   "sources": [
+    {
+     "publisher": "FHFA",
+     "url": "https://www.fhfa.gov/news/news-release/u.s.-house-prices-rise-2.5-percent-year-over-year-up-0.7-percent-quarter-over-quarter",
+     "date": "2026-11-24"
+    },
+    {
+     "publisher": "FHFA",
+     "url": "https://www.fhfa.gov/news/news-release/u.s.-house-prices-rise-2.5-percent-year-over-year-up-0.7-percent-quarter-over-quarter",
+     "date": "2026-11-24"
+    },
+    {
+     "publisher": "FHFA",
+     "url": "https://www.fhfa.gov/news/news-release/u.s.-house-prices-rise-2.5-percent-year-over-year-up-0.7-percent-quarter-over-quarter",
+     "date": "2026-11-24"
+    },
+    {
+     "publisher": "FHFA",
+     "url": "https://www.fhfa.gov/news/news-release/u.s.-house-prices-rise-2.5-percent-year-over-year-up-0.7-percent-quarter-over-quarter",
+     "date": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "key": "collateral-assignment-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-26",
+   "title": "A lender holds a $200,000 note. Can that note itself secure the lender's own borrowing?",
+   "figures": [
+    "$200,000"
+   ],
+   "sources": [
+    {
+     "publisher": "Berger Singerman",
+     "url": "https://bergersingerman.com/news-insights/considerations-warehouse-mortgage-lenders",
+     "date": "2016-09-07"
+    },
+    {
+     "publisher": "Cornell Legal Information Institute",
+     "url": "https://www.law.cornell.edu/ucc/9/9-313",
+     "date": "2026-12-20 (accessed; page undated)"
+    },
+    {
+     "publisher": "White & Case",
+     "url": "https://www.whitecase.com/sites/default/files/2025-06/lending-taking-security-united-states_overview.pdf",
+     "date": "2025-05-01"
+    },
+    {
+     "publisher": "Deeds.com",
+     "url": "https://www.deeds.com/forms/texas/collateral-assignment-of-note-and-liens-security-agreement/",
+     "date": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "key": "break-even-occupancy-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-26",
+   "title": "A rental property can only pay its loan if enough units are occupied. Break-even occupancy shows how many.",
+   "figures": [
+    "$9,600 / $3,100 / $4,200",
+    "$7,300",
+    "76 percent",
+    "24 percent",
+    "$2,300"
+   ],
+   "sources": [
+    {
+     "publisher": "Adventures in CRE",
+     "url": "https://www.adventuresincre.com/glossary/breakeven-occupancy/",
+     "date": "2025-07-02"
+    },
+    {
+     "publisher": "Wall Street Prep",
+     "url": "https://www.wallstreetprep.com/knowledge/breakeven-occupancy-ratio/",
+     "date": "2024-02-20"
+    },
+    {
+     "publisher": "LoopNet",
+     "url": "https://www.loopnet.com/cre-explained/investing/multifamily-break-even-analysis",
+     "date": "2026-12-20 (accessed; page undated)"
+    }
+   ]
+  },
+  {
+   "key": "redfin-market-nov-2026",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-27",
+   "title": "How long did a typical home take to go under contract in November? 52 days, the longest span in six years, acc",
+   "figures": [
+    "none"
+   ],
+   "sources": [
+    {
+     "publisher": "Redfin",
+     "url": "https://www.redfin.com/news/home-prices-sales-slip/",
+     "date": "2026-12-08"
+    },
+    {
+     "publisher": "Redfin",
+     "url": "https://www.redfin.com/news/home-prices-sales-slip/",
+     "date": "2026-12-08"
+    },
+    {
+     "publisher": "Redfin",
+     "url": "https://www.redfin.com/news/home-prices-sales-slip/",
+     "date": "2026-12-08"
+    },
+    {
+     "publisher": "Morningstar / PR Newswire (Redfin release)",
+     "url": "https://www.morningstar.com/news/pr-newswire/20261208de14458/home-prices-slip-as-sales-fall-to-lowest-level-in-over-a-decade",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "key": "default-vs-delinquency-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-27",
+   "title": "A $230,000 loan has a payment due on the 1st. The borrower pays on the 4th. Default?",
+   "figures": [
+    "$230,000",
+    "payment due on the 1st; paid on the 4th",
+    "5 day grace period",
+    "10 day cure period",
+    "4 step cards"
+   ],
+   "sources": [
+    {
+     "publisher": "Reed Smith LLP",
+     "url": "https://www.reedsmith.com/our-insights/blogs/real-estate-legal-update/102mm62/what-just-happened-a-default-or-an-event-of-default/",
+     "date": "2026-03-06"
+    },
+    {
+     "publisher": "Jenner & Block",
+     "url": "https://www.jenner.com/a/web/ghL9EoFuvTvY1VugfTRVJb/4SJiXb/kailus-salander-commercial-real-estate-loan-defaults-and-remedies-dec-2022.pdf",
+     "date": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "key": "borrower-financial-statement-review-basics",
+   "channels": [
+    "fb"
+   ],
+   "date": "2026-12-27",
+   "title": "A borrower's personal financial statement lists $60,000 in cash. The loan is $180,000. What can a lender check",
+   "figures": [
+    "$60,000 cash and $180,000 loan",
+    "33.3 percent"
+   ],
+   "sources": [
+    {
+     "publisher": "SitusAMC",
+     "url": "https://www.situsamc.com/resources-insights/articles/more-lenders-verifying-guarantor-assets-and-after-origination",
+     "date": "2025-06-01"
+    },
+    {
+     "publisher": "PropertyMetrics",
+     "url": "https://propertymetrics.com/blog/personal-financial-statement/",
+     "date": "2023-02-02"
+    }
+   ]
   }
  ]
 }
